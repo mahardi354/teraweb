@@ -970,6 +970,8 @@
   a.img-link:hover { transform: translateY(-4px); }
   a.img-link:focus-visible { outline: 3px solid var(--brand, #0f766e); outline-offset: 4px; border-radius: 14px; }
 
+  .click-hint { margin: 22px auto 0; max-width: 560px; text-align: center; font-size: 0.9rem; color: var(--ink-muted); }
+
   /* Kartu QR contoh */
   .qr-block { margin-top: 56px; padding-top: 44px; border-top: 1px dashed var(--line); text-align: center; }
   .qr-title { margin: 0 0 8px; font-size: clamp(1.2rem, 2.4vw, 1.5rem); line-height: 1.3; color: var(--ink); }
@@ -1126,6 +1128,7 @@
             <figcaption><strong>RM. Margasari</strong>Rumah makan</figcaption>
           </figure>
         </div>
+<p class="click-hint">&#128070; Klik gambar HP di atas untuk melihat tampilan menu yang sebenarnya.</p>
         <div class="qr-block">
           <h3 class="qr-title">Plus Kartu QR Siap Cetak untuk Tiap Meja</h3>
           <p class="qr-sub">Pembeli tinggal scan, menu langsung terbuka. Cukup cetak sekali, harga berubah pun QR tetap sama.</p>
@@ -1139,6 +1142,7 @@
               <figcaption><strong>RM. Margasari</strong>Kartu QR meja</figcaption>
             </figure>
           </div>
+<p class="click-hint">&#128070; Klik kartu QR untuk membuka menu yang sebenarnya, sama seperti saat pembeli scan.</p>
         </div>
       </div>
     </section>
@@ -1438,7 +1442,7 @@
        ========================================================================== */
     var CONFIG = {
       brandName: "WarungKlik",
-      waNumber: "0821-3777-3913",
+      waNumber: "082137773913",
       demoUrl: "", // Opsional: isi link URL halaman demo asli jika sudah di-upload
       priceHemat: "Rp 99.000",
       priceLengkap: "Rp 149.000"
