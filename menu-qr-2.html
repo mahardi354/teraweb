@@ -247,6 +247,14 @@
   }
   .price { font-size: 2rem; font-weight: 800; color: var(--primary); margin: 8px 0 4px; }
   .price small { font-size: 0.9rem; font-weight: 500; color: var(--ink-muted); }
+  .price-row { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+  .price-row[hidden] { display: none; }
+  .price-old { color: var(--ink-muted); font-size: 1.02rem; font-weight: 600; }
+  .price-off { background: #fee2e2; color: #b91c1c; font-size: 0.74rem; font-weight: 800; padding: 2px 10px; border-radius: 999px; }
+  .price-promo { font-size: 0.8rem; color: var(--ink-muted); margin: 0 0 8px; }
+  .price-promo[hidden] { display: none; }
+  .price-note { font-size: 0.88rem; font-weight: 700; color: var(--primary); margin: 0 0 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
   .plist { list-style: none; padding: 0; margin: 18px 0 24px; flex: 1; }
   .plist li { padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 0.95rem; }
   .plist li:last-child { border-bottom: 0; }
@@ -565,11 +573,15 @@
     <div class="grid-2" style="max-width:860px;margin:0 auto">
       <div class="card price-card">
         <h3>Paket Warung Sat-Set</h3>
+        <div class="price-row" id="off-1"><span class="sr-only">Harga normal</span><s class="price-old" id="old-1">Rp 350.000</s><span class="price-off" id="pct-1">Hemat 72%</span></div>
         <div class="price" id="price-1">Rp 99.000 <small>/ sekali bayar</small></div>
-        <p>Cocok untuk warung makan, angkringan, atau kedai dengan menu ringkas.</p>
+        <p class="price-promo" id="promo-1">Harga promo saat ini, bisa berubah sewaktu-waktu.</p>
+        <p class="price-note">Tanpa biaya bulanan &bull; Tanpa komisi per transaksi</p>
+        <p>Cocok untuk warung makan, angkringan, atau kedai dengan menu ringkas, sudah bisa terima pesanan Antar (DO / COD).</p>
         <ul class="plist">
           <li>✓ Input hingga 25 item menu</li>
           <li>✓ Keranjang &amp; hitung total otomatis</li>
+          <li>✓ Mode <strong>Antar (DO / COD)</strong> (nama, alamat &amp; info antar)</li>
           <li>✓ Link menu online aktif &amp; ringan</li>
           <li>✓ Integrasi langsung ke nomor WA warung</li>
           <li>✓ Gratis 1x revisi daftar menu</li>
@@ -579,17 +591,23 @@
 
       <div class="card price-card pop">
         <span class="pop-tag">PALING LARIS</span>
-        <h3>Paket Juragan COD</h3>
+        <h3>Paket Juragan Lengkap</h3>
+        <div class="price-row" id="off-2"><span class="sr-only">Harga normal</span><s class="price-old" id="old-2">Rp 499.000</s><span class="price-off" id="pct-2">Hemat 70%</span></div>
         <div class="price" id="price-2">Rp 149.000 <small>/ sekali bayar</small></div>
-        <p>Lengkap untuk jualan makan di tempat sekaligus terima pesanan Antar / COD.</p>
+        <p class="price-promo" id="promo-2">Harga promo saat ini, bisa berubah sewaktu-waktu.</p>
+        <p class="price-note">Tanpa biaya bulanan &bull; Tanpa komisi per transaksi</p>
+        <p>Untuk usaha yang makin ramai: pesanan lebih rapi, pembayaran jelas &amp; tampilan lebih lengkap.</p>
         <ul class="plist">
-          <li>✓ Input hingga 60 item menu + varian/level</li>
-          <li>✓ Keranjang + Mode <strong>Antar (DO / COD)</strong></li>
+          <li>✓ <strong>Semua fasilitas Paket Sat-Set</strong> (hingga 60 item menu + varian/level)</li>
+          <li>✓ <strong>Catatan per item</strong> di keranjang (contoh: &quot;tanpa pedas&quot;)</li>
+          <li>✓ <strong>Pilihan pembayaran</strong>: Tunai, Transfer, atau QRIS</li>
+          <li>✓ <strong>Keranjang tersimpan</strong> otomatis walau halaman di-refresh</li>
+          <li>✓ Tombol <strong>&quot;Kosongkan keranjang&quot;</strong> untuk mulai pesanan dari awal</li>
           <li>✓ Link menu + <strong>File QR Code Siap Cetak</strong></li>
           <li>✓ Pasang foto header &amp; foto tiap menu</li>
           <li>✓ <strong>Gratis 3x update harga / menu</strong></li>
         </ul>
-        <a id="cta-p2" href="#" target="_blank" rel="noopener" class="btn btn-accent" style="width:100%">Pilih Paket Juragan COD</a>
+        <a id="cta-p2" href="#" target="_blank" rel="noopener" class="btn btn-accent" style="width:100%">Pilih Paket Juragan</a>
       </div>
     </div>
   </div>
@@ -641,8 +659,11 @@
     demoLiveUrl: "", // Isi link halaman menu demo asli jika sudah ada, misal: "https://warungcontoh.pages.dev"
     paket1Nama: "Paket Warung Sat-Set",
     paket1Harga: "Rp 99.000",
-    paket2Nama: "Paket Juragan COD",
+    paket1Coret: "Rp 350.000", // Harga normal (dicoret). Kosongkan untuk menyembunyikan.
+    paket2Nama: "Paket Juragan Lengkap",
     paket2Harga: "Rp 149.000",
+    paket2Coret: "Rp 499.000", // Harga normal (dicoret). Kosongkan untuk menyembunyikan.
+    promoNote: "Harga promo saat ini, bisa berubah sewaktu-waktu.", // Kosongkan untuk menyembunyikan.
     footerText: "MenuKilat WA — Solusi Menu Digital & Order WhatsApp Praktis untuk UMKM"
   };
 
@@ -656,6 +677,24 @@
   document.getElementById("footer-text").textContent = CFG.footerText;
   document.getElementById("price-1").innerHTML = CFG.paket1Harga + ' <small>/ sekali bayar</small>';
   document.getElementById("price-2").innerHTML = CFG.paket2Harga + ' <small>/ sekali bayar</small>';
+
+  function priceNum(str) {
+    return parseInt(String(str || "").replace(/\D/g, ""), 10) || 0;
+  }
+  [["1", CFG.paket1Harga, CFG.paket1Coret], ["2", CFG.paket2Harga, CFG.paket2Coret]].forEach(function (p) {
+    var row = document.getElementById("off-" + p[0]);
+    var promo = document.getElementById("promo-" + p[0]);
+    var now = priceNum(p[1]), old = priceNum(p[2]);
+    if (old > now && now > 0) {
+      document.getElementById("old-" + p[0]).textContent = p[2];
+      document.getElementById("pct-" + p[0]).textContent = "Hemat " + Math.round((1 - now / old) * 100) + "%";
+      row.hidden = false;
+    } else {
+      row.hidden = true;
+    }
+    promo.textContent = CFG.promoNote || "";
+    promo.hidden = row.hidden || !CFG.promoNote;
+  });
 
   document.getElementById("cta-p1").href = waLink("Halo, saya tertarik pesan " + CFG.paket1Nama + " (" + CFG.paket1Harga + ")");
   document.getElementById("cta-p2").href = waLink("Halo, saya tertarik pesan " + CFG.paket2Nama + " (" + CFG.paket2Harga + ")");
@@ -732,18 +771,15 @@
       const nama = document.getElementById("in-nama").value.trim() || "(Nama penerima)";
       const alamat = document.getElementById("in-alamat").value.trim() || "(Alamat lengkap)";
       msg = `Halo Admin Warung Makan Barokah, saya mau pesan DO (Delivery Order):
-${lines.join("
-")}
+${lines.join("\n")}
 Estimasi Total Item: ${rp(total)} (belum termasuk ongkir)
 Nama: ${nama}
 Alamat: ${alamat}`;
     } else {
       const meja = document.getElementById("in-meja").value.trim();
       msg = `Halo Admin Warung Makan Barokah, saya mau pesan:
-${lines.join("
-")}
-Estimasi Total: ${rp(total)}${meja ? "
-Nama/Meja: " + meja : ""}`;
+${lines.join("\n")}
+Estimasi Total: ${rp(total)}${meja ? "\nNama/Meja: " + meja : ""}`;
     }
     out.innerHTML = msg.replace(/&/g, "&amp;").replace(/</g, "&lt;") + '<span class="wa-time">12.14 ✓✓</span>';
   }

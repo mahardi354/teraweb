@@ -728,9 +728,55 @@
       margin-bottom: 4px;
     }
 
-    .price-note {
-      font-size: 0.82rem;
+    .price-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 2px;
+    }
+
+    .price-row[hidden] {
+      display: none;
+    }
+
+    .price-old {
       color: var(--ink-muted);
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+
+    .price-off {
+      background: var(--danger-soft);
+      color: var(--danger);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    .price-promo {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+
+    .price-promo[hidden] {
+      display: none;
+    }
+
+    .price-note {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
       margin-bottom: 22px;
     }
 
@@ -1340,12 +1386,15 @@
           <!-- Paket Warung Sat-Set -->
           <div class="price-card">
             <h3>Paket Warung Sat-Set</h3>
-            <p class="price-sub">Cocok untuk warung makan, angkringan &amp; kedai ringkas</p>
+            <p class="price-sub">Cocok untuk warung makan, angkringan &amp; kedai ringkas, sudah bisa terima pesanan Antar (COD/DO)</p>
+            <div class="price-row" data-off="priceHemat,priceHematCoret"><span class="sr-only">Harga normal</span><s class="price-old" data-bind="priceHematCoret">Rp 350.000</s><span class="price-off">Hemat 72%</span></div>
             <div class="price-val" data-bind="priceHemat">Rp 99.000</div>
-            <div class="price-note">Sekali bayar &bull; Tanpa biaya bulanan wajib</div>
+            <p class="price-promo" data-bind="promoNote">Harga promo saat ini, bisa berubah sewaktu-waktu.</p>
+            <div class="price-note">Sekali bayar &bull; Tanpa biaya bulanan &bull; Tanpa komisi per transaksi</div>
             <ul class="price-list">
               <li><span class="check-ico">&#10003;</span> Pembuatan halaman menu digital (hingga 30 menu)</li>
               <li><span class="check-ico">&#10003;</span> Keranjang pesanan &amp; hitung total otomatis ke WA</li>
+              <li><span class="check-ico">&#10003;</span> Aktifkan mode <strong>Antar (DO / COD)</strong> (nama, alamat &amp; info antar)</li>
               <li><span class="check-ico">&#10003;</span> Link menu online aktif &amp; ringan dibuka di HP</li>
               <li><span class="check-ico">&#10003;</span> File gambar QR Code siap cetak (PNG resolusi tinggi)</li>
               <li><span class="check-ico">&#10003;</span> Gratis 1x revisi / update daftar menu</li>
@@ -1353,21 +1402,26 @@
             <button type="button" class="btn btn-outline" data-order-pkg="Paket Warung Sat-Set">Pilih Paket Sat-Set via WA</button>
           </div>
 
-          <!-- Paket Juragan COD -->
+          <!-- Paket Juragan Lengkap -->
           <div class="price-card featured">
             <span class="popular-tag">&#11088; PALING LARIS</span>
-            <h3>Paket Juragan COD + Stiker QR</h3>
-            <p class="price-sub">Lengkap untuk makan di tempat &amp; terima pesanan Antar (COD/DO)</p>
+            <h3>Paket Juragan Lengkap + Stiker QR</h3>
+            <p class="price-sub">Untuk usaha yang makin ramai: pesanan lebih rapi, pembayaran jelas &amp; tampilan lebih lengkap</p>
+            <div class="price-row" data-off="priceLengkap,priceLengkapCoret"><span class="sr-only">Harga normal</span><s class="price-old" data-bind="priceLengkapCoret">Rp 499.000</s><span class="price-off">Hemat 70%</span></div>
             <div class="price-val" data-bind="priceLengkap">Rp 149.000</div>
-            <div class="price-note">Sekali bayar &bull; Siap pakai &amp; siap tempel</div>
+            <p class="price-promo" data-bind="promoNote">Harga promo saat ini, bisa berubah sewaktu-waktu.</p>
+            <div class="price-note">Sekali bayar &bull; Tanpa biaya bulanan &bull; Tanpa komisi per transaksi</div>
             <ul class="price-list">
               <li><span class="check-ico">&#10003;</span> Semua fasilitas Paket Sat-Set (hingga 60 menu + varian/level)</li>
-              <li><span class="check-ico">&#10003;</span> Aktifkan mode <strong>Antar (DO / COD)</strong> (nama, alamat &amp; info antar)</li>
+              <li><span class="check-ico">&#10003;</span> <strong>Catatan per item</strong> di keranjang (contoh: &quot;tanpa pedas&quot;)</li>
+              <li><span class="check-ico">&#10003;</span> <strong>Pilihan pembayaran</strong>: Tunai, Transfer, atau QRIS</li>
+              <li><span class="check-ico">&#10003;</span> <strong>Keranjang tersimpan</strong> otomatis walau halaman di-refresh</li>
+              <li><span class="check-ico">&#10003;</span> Tombol <strong>&quot;Kosongkan keranjang&quot;</strong> untuk mulai pesanan dari awal</li>
               <li><span class="check-ico">&#10003;</span> Pasang foto header warung &amp; foto menu (bisa di-zoom)</li>
               <li><span class="check-ico">&#10003;</span> Desain QR Code siap cetak pakai nama warung + opsi Google Sheets</li>
               <li><span class="check-ico">&#10003;</span> <strong>Gratis 3x update harga / menu</strong> &amp; bantuan teknis prioritas</li>
             </ul>
-            <button type="button" class="btn btn-primary" data-order-pkg="Paket Juragan COD + Stiker QR">Pesan Paket Juragan COD via WA</button>
+            <button type="button" class="btn btn-primary" data-order-pkg="Paket Juragan Lengkap + Stiker QR">Pesan Paket Juragan via WA</button>
           </div>
         </div>
       </div>
@@ -1445,7 +1499,10 @@
       waNumber: "085853610929",
       demoUrl: "", // Opsional: isi link URL halaman demo asli jika sudah di-upload
       priceHemat: "Rp 99.000",
-      priceLengkap: "Rp 149.000"
+      priceHematCoret: "Rp 350.000", // Harga normal (dicoret). Kosongkan untuk menyembunyikan.
+      priceLengkap: "Rp 149.000",
+      priceLengkapCoret: "Rp 499.000", // Harga normal (dicoret). Kosongkan untuk menyembunyikan.
+      promoNote: "Harga promo saat ini, bisa berubah sewaktu-waktu." // Kosongkan untuk menyembunyikan.
     };
 
     (function () {
@@ -1459,6 +1516,23 @@
       document.querySelectorAll("[data-bind]").forEach(function (el) {
         var key = el.getAttribute("data-bind");
         if (CONFIG[key]) el.textContent = CONFIG[key];
+      });
+
+      function priceNum(str) {
+        return parseInt(String(str || "").replace(/\D/g, ""), 10) || 0;
+      }
+
+      document.querySelectorAll("[data-off]").forEach(function (row) {
+        var keys = row.getAttribute("data-off").split(",");
+        var now = priceNum(CONFIG[keys[0]]);
+        var old = priceNum(CONFIG[keys[1]]);
+        if (old > now && now > 0) {
+          row.querySelector(".price-off").textContent = "Hemat " + Math.round((1 - now / old) * 100) + "%";
+        } else {
+          row.hidden = true;
+        }
+        var promo = row.parentNode.querySelector(".price-promo");
+        if (promo) promo.hidden = row.hidden || !CONFIG.promoNote;
       });
 
       if (CONFIG.demoUrl) {
