@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan Mitra | TeraWeb.id</title><meta name="description" content="Panduan internal untuk mitra TeraWeb.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#011947">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A1A45;--mute:#46567F;--blue:#0049FC;--azure:#0A7CFF;--deep:#011947;--soft:#EAF3FF;--line:#D3E1F7;--ok:#0f7a4a;--cy:#19E3FF;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.65 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}.w{max-width:1000px;margin:0 auto;padding:0 20px}section{padding:60px 0}
+h1,h2,h3{font-family:Lexend,"Trebuchet MS",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.2;margin:0}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;margin-bottom:10px}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 28px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.brand{font:800 1.25rem Lexend,sans-serif;text-decoration:none;color:#fff}.brand i{font-style:normal;color:var(--cy)}
+.btn{display:inline-block;padding:14px 22px;border-radius:99px;font:600 1rem Figtree,sans-serif;text-decoration:none;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btn.alt{background:transparent;color:var(--blue)}
+:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.hero{background:linear-gradient(120deg,#011947,#022A8A);color:#fff;padding:0 0 96px;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),0 100%)}
+.hero nav .btn{padding:9px 16px;font-size:.92rem;background:#fff;color:var(--deep);border-color:#fff}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);font-weight:800;max-width:20ch;margin:34px 0 16px}
+.hero p{color:#c9d7ff;max-width:58ch;margin:0 0 26px;font-size:1.08rem}
+.hero .btn,.final .btn{background:var(--cy);border-color:var(--cy);color:var(--deep)}
+.hero .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.forwho{display:inline-block;margin-top:30px;background:var(--cy);color:var(--deep);font-weight:800;font-size:.9rem;padding:6px 14px;border-radius:99px}.forwho+h1{margin-top:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:38px}
+.stats div{border:1px solid #37579f;border-radius:14px;padding:14px}.stats b{display:block;font:700 1.1rem Lexend,sans-serif}.stats span{color:#b9c9f5;font-size:.9rem}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff}
+.card h3{font-size:1.02rem;margin-bottom:6px}.card p{margin:0;color:var(--mute);font-size:.96rem}
+.pain .card{border-left:4px solid var(--azure)}.alt-bg{background:var(--soft)}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;margin-bottom:8px;font-weight:700}
+ul.tick{list-style:none;padding:0;margin:12px 0 0}ul.tick li{padding-left:28px;position:relative;margin-bottom:8px;font-size:.95rem}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.price{border:2px solid var(--line);border-radius:18px;padding:22px;background:#fff;position:relative}.price.hot{border-color:var(--blue)}
+.tag{position:absolute;top:-12px;left:18px;background:var(--blue);color:#fff;font-size:.8rem;font-weight:600;padding:3px 12px;border-radius:99px}
+.price h3{font-size:1.2rem}.price .p1{font:800 2rem Lexend,sans-serif;color:var(--blue);margin:8px 0 0;display:block}
+small,.note{color:var(--mute)}.note{font-size:.85rem;margin-top:12px}
+.sugg{background:var(--soft);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:.92rem}
+.bonus{margin-top:22px;border:2px dashed var(--blue);border-radius:18px;padding:20px;background:#fff}
+.bonus h3{font-size:1.15rem;margin-bottom:8px}.bonus p{margin:0 0 10px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.links a{font-weight:600;font-size:.93rem;color:var(--blue);border:1px solid var(--line);border-radius:99px;padding:7px 14px;text-decoration:none;background:#fff}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+label{display:block;font-size:.88rem;color:var(--mute);margin:12px 0 4px}label:first-child{margin-top:0}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+.res{background:var(--deep);color:#fff;border-radius:18px;padding:22px}.res small{color:#b9c9f5}
+.res .big{font:800 2rem Lexend,sans-serif;display:block}.res .row{display:flex;justify-content:space-between;border-top:1px solid #37579f;padding:10px 0;gap:10px}
+.copyb{border:1px solid var(--line);border-radius:18px;background:#fff;margin-bottom:12px;overflow:hidden}
+.copyb header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-weight:600}
+.copyb button{padding:6px 14px;border:1px solid var(--blue);border-radius:99px;background:transparent;color:var(--blue);font:inherit;font-size:.9rem;cursor:pointer;flex:none}
+.copyb button.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.copyb pre{margin:0;padding:14px;white-space:pre-wrap;word-wrap:break-word;font:inherit;font-size:.93rem}
+.when{font-weight:400;color:var(--mute);font-size:.85rem;display:block}
+details{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;background:#fff}
+summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;color:var(--mute)}
+.final{background:linear-gradient(120deg,#011947,#022A8A);color:#fff;text-align:center;clip-path:polygon(0 40px,100% 0,100% 100%,0 100%);margin-top:-40px;padding-top:100px}
+.final p{color:#c9d7ff;margin:0 auto 24px;max-width:52ch}
+footer{padding:24px 0 84px;color:var(--mute);font-size:.9rem;text-align:center}
+.wa{position:fixed;right:16px;bottom:16px;z-index:5;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.g2,.g4,.calc{grid-template-columns:1fr}section{padding:44px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.gh{margin:30px 0 12px;font-size:1.15rem}
+ul.no{list-style:none;padding:0;margin:12px 0 0}ul.no li{padding-left:28px;position:relative;margin-bottom:8px;font-size:.95rem}
+ul.no li:before{content:"✕";position:absolute;left:0;color:#b42318;font-weight:800}
+details .copyb{margin:12px 0 0}details p b{color:var(--ink)}
+.hero .links a{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+</style></head><body>
+
+<header class="hero"><div class="w">
+<nav><a class="brand" href="#">TeraWeb<i>.id</i></a><a class="btn wa-link" href="#tanya">Tanya kami</a></nav>
+<h1>Panduan mitra: dari chat pertama sampai klien bayar DP</h1>
+<p>Simpan halaman ini dan buka kapan saja saat klien bertanya atau ragu. Isinya alur penjualan, prinsip menjawab, naskah salin, dan batas janji yang aman.</p>
+<div class="links"><a href="#alur">Alur penjualan</a><a href="#prinsip">Prinsip menjawab</a><a href="#janji">Yang tidak boleh dijanjikan</a><a href="#naskah">Naskah salin</a><a href="#data">Meneruskan data</a></div>
+</div></header>
+
+<section id="alur"><div class="w"><h2>Alur dari chat pertama sampai tayang</h2><p class="lead">Urutannya penting. Terutama: terima DP dari klien sebelum meneruskan data ke kami.</p>
+<div class="grid g2">
+<div class="card"><span class="n">1</span><h3>Buka percakapan</h3><p>Kirim chat pembuka atau tautan halaman penjualan Anda. Tujuannya satu: klien mau melihat contoh.</p></div>
+<div class="card"><span class="n">2</span><h3>Kirim contoh yang mirip usahanya</h3><p>Pilih demo yang sebidang. Contoh yang dekat dengan usahanya lebih meyakinkan daripada penjelasan panjang.</p></div>
+<div class="card"><span class="n">3</span><h3>Dengar pertanyaan dan keberatan</h3><p>Jawab dengan naskah di bawah. Kalau klien ragu, tawarkan Landing Page sebagai langkah awal.</p></div>
+<div class="card"><span class="n">4</span><h3>Sepakati paket dan harga</h3><p>Tulis ringkasannya: paket, harga, bonus, estimasi 3-5 hari kerja, biaya domain terpisah.</p></div>
+<div class="card"><span class="n">5</span><h3>Terima DP, minta data usaha</h3><p>Setelah DP masuk, minta data klien memakai naskah “minta data usaha”. Teruskan ke kami bersama logo dan foto, lalu bayar DP harga partner.</p></div>
+<div class="card"><span class="n">6</span><h3>Cek draf, lunasi, tayang</h3><p>Draf kami kirim ke Anda. Kumpulkan revisi klien sekaligus. Pelunasan dari klien Anda terima sebelum tayang, lalu bayar pelunasan harga partner.</p></div>
+</div></div></section>
+
+<section class="alt-bg" id="prinsip"><div class="w"><h2>Lima prinsip menjawab calon klien</h2><div class="grid g2 pain" style="margin-top:20px">
+<div class="card"><h3>Dengarkan dulu</h3><p>Keberatan sering menutupi hal lain. “Mahal” bisa berarti belum yakin manfaatnya. Tanya apa yang jadi pertimbangan sebelum menjawab.</p></div>
+<div class="card"><h3>Akui, jangan membantah</h3><p>Kalimat pembuka yang aman: “Saya paham, Pak/Bu.” Klien yang merasa dibantah akan bertahan pada pendapatnya.</p></div>
+<div class="card"><h3>Jawab jujur</h3><p>Janji berlebihan akan kembali sebagai komplain, dan komplainnya sampai ke Anda lebih dulu.</p></div>
+<div class="card"><h3>Tawarkan jalan tengah, bukan diskon</h3><p>Kalau budget belum pas, tawarkan Landing Page. Diskon menggerus margin Anda dan membuat harga terasa bisa ditawar.</p></div>
+<div class="card"><h3>Jangan buat urgensi palsu</h3><p>“Promo hari ini saja” merusak kepercayaan. Klien yang butuh waktu, beri waktu dan hubungi lagi dengan sopan.</p></div>
+</div></div></section>
+
+<section id="janji"><div class="w"><h2>Yang tidak boleh dijanjikan ke klien</h2><p class="lead">Kalau klien meminta hal di luar daftar paket, konfirmasi ke kami dulu sebelum menjawab “bisa”.</p>
+<div class="card"><ul class="no" style="margin-top:0">
+<li><b>Peringkat 1 Google</b>, jumlah pengunjung, atau kenaikan omzet tertentu.</li>
+<li><b>Dashboard</b> atau fitur edit sendiri. Websitenya statis, perubahan lewat Anda ke kami.</li>
+<li><b>Toko online, sistem booking, login, atau fitur custom.</b> Itu di luar paket.</li>
+<li><b>Revisi tanpa batas.</b> Yang berlaku: 2 kali sebelum tayang, perbaikan kecil gratis 14 hari sesudahnya.</li>
+<li><b>Domain gratis.</b> Domain dibayar terpisah, sekitar Rp300.000-400.000.</li>
+<li><b>Tayang kurang dari 3 hari kerja</b>, atau tayang sebelum data lengkap.</li>
+<li><b>Garansi uang kembali</b> atau syarat lain yang tidak tertulis di halaman penawaran.</li></ul></div>
+</div></section>
+
+<section class="alt-bg" id="naskah"><div class="w"><h2>Naskah salin</h2>
+<p class="lead">Buka tiap judul untuk melihat kapan dipakai, naskahnya, dan yang perlu dihindari. Ganti bagian dalam kurung dan sesuaikan dengan gaya bicara Anda, jangan dikirim mentah-mentah.</p>
+<div id="naskahBox"></div></div></section>
+
+<section id="data"><div class="w"><h2>Meneruskan data klien ke kami</h2><p class="lead">Data yang lengkap di awal adalah penentu utama jadwal 3-5 hari kerja.</p>
+<div class="grid g2"><div class="card"><h3>Checklist sebelum dikirim</h3><ul class="tick">
+<li>DP dari klien sudah Anda terima</li><li>Nama usaha dan tagline</li><li>Logo dan warna yang diinginkan</li><li>Daftar layanan atau produk dengan penjelasan singkat</li><li>Foto usaha, produk, atau tim</li><li>Alamat lengkap dan tautan Google Maps</li><li>WhatsApp, email, dan media sosial</li><li>Nama domain yang diinginkan</li></ul></div>
+<div class="card"><h3>Supaya prosesnya lancar</h3><ul class="tick">
+<li>Kirim semuanya sekaligus lewat WhatsApp, bukan sepotong-sepotong.</li><li>Jadwal dihitung sejak data lengkap, jadi kabari klien soal ini sejak awal.</li><li>Draf dikirim ke Anda, bukan ke klien. Anda yang meneruskan.</li><li>Kumpulkan revisi klien menjadi satu pesan. Dua kali revisi lebih efektif kalau tiap kali lengkap.</li><li>Kami tidak menghubungi klien Anda langsung.</li></ul></div></div>
+</div></section>
+
+<section class="final" id="tanya"><div class="w"><h2>Ada pertanyaan yang belum terjawab?</h2>
+<p>Kalau klien menanyakan hal yang tidak ada di panduan ini, kabari kami sebelum menjawab. Pertanyaan barunya kami tambahkan ke panduan.</p>
+<a class="btn wa-link" href="#" target="_blank" rel="noopener">Tanya lewat WhatsApp</a></div></section>
+<footer>Panduan mitra TeraWeb.id | khusus mitra, mohon tidak dibagikan ke klien</footer>
+<a class="btn wa wa-link" href="#" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+(function(){
+var WA="6285227272999";
+var COPIES=[
+{t:"Chat pembuka ke pemilik usaha",w:"Pesan pertama",x:`Halo Bapak/Ibu [nama], saya [nama Anda]. Saya lihat usaha [nama usaha] sudah aktif di [Instagram/Google Maps], tapi belum menemukan websitenya.
+
+Sekarang calon pelanggan biasanya cek Google dulu sebelum menghubungi. Kami bantu membuatkan website yang rapi di HP, ada tombol WhatsApp dan peta lokasi, tayang 3-5 hari kerja.
+
+Boleh saya kirimkan contoh yang sesuai dengan bidang usaha Bapak/Ibu? Tidak ada kewajiban.`},
+{t:"Deskripsi paket untuk katalog atau status",w:"Untuk dibagikan",x:`PAKET WEBSITE USAHA
+
+Website 4 Halaman (Beranda, Layanan, Tentang Kami, Kontak)
+- Rapi di HP dan komputer
+- Tombol WhatsApp, Google Maps, HTTPS, SEO on-page
+- BONUS Company Profile PDF senilai Rp250.000
+Harga: Rp[harga Anda]
+
+Landing Page (1 halaman, 1 tujuan: chat WhatsApp)
+Harga: Rp[harga Anda]
+
+Tayang 3-5 hari kerja setelah data lengkap. Revisi 2 kali sebelum tayang, perbaikan kecil gratis 14 hari setelah tayang. Hosting gratis. Domain .com atau .net sekitar Rp300.000-400.000, nama domain milik Bapak/Ibu sendiri.`},
+{t:"Follow-up kalau belum dibalas",w:"2-3 hari setelah chat pembuka",x:`Halo Bapak/Ibu [nama], saya [nama Anda] yang kemarin menawarkan website untuk [nama usaha]. Saya kirimkan contoh yang sesuai: [link demo].
+
+Kalau sedang sibuk tidak apa-apa. Kapan pun Bapak/Ibu butuh, kabari saja ya.`},
+{t:"Keberatan: “Mahal”",w:"Jangan langsung diskon",x:`Saya paham, Pak/Bu. Boleh saya tahu pembandingnya apa? Kalau pembandingnya website murah yang templatenya sama untuk semua orang, memang bisa jauh lebih murah.
+
+Yang Bapak/Ibu dapat di sini: teks usaha ditulis rapi, tampilan HP, tombol WhatsApp, peta, HTTPS, hosting gratis tanpa biaya perpanjangan, dan semua file jadi milik Bapak/Ibu. Draf juga bisa dicek dulu sebelum tayang.
+
+Kalau budget belum pas, ada Landing Page 1 halaman dengan harga lebih ringan, dan bisa ditingkatkan nanti.`},
+{t:"Keberatan: “Instagram atau WhatsApp sudah cukup”",w:"Jangan meremehkan yang sudah dipakai",x:`Betul, Pak/Bu, Instagram dan WhatsApp tetap penting dan jangan ditinggalkan. Website melengkapinya.
+
+Bedanya: website bisa ditemukan orang yang mengetik di Google tapi belum kenal usaha Bapak/Ibu, dan terlihat lebih meyakinkan untuk calon pelanggan atau mitra yang ingin memastikan usahanya benar-benar ada. Akun media sosial bisa berubah aturan atau terkunci, website adalah milik Bapak/Ibu sendiri.
+
+Saya tidak menjanjikan peringkat 1 di Google, tapi dengan website, usaha Bapak/Ibu punya peluang yang tidak dimiliki kalau hanya mengandalkan media sosial.`},
+{t:"Keberatan: “Bikin sendiri saja pakai Wix, Canva, atau AI”",w:"Akui bahwa itu pilihan yang wajar",x:`Bisa banget, Pak/Bu, dan itu pilihan yang wajar kalau Bapak/Ibu punya waktu untuk mengurusnya.
+
+Yang kami tawarkan itu terima beres: Bapak/Ibu cukup kirim logo, foto, dan info usaha, sisanya kami kerjakan, termasuk teks, tampilan HP, tombol WhatsApp, peta, dan pengaturan dasar agar mudah ditemukan. Hosting gratis dan domain atas nama Bapak/Ibu sendiri.
+
+Kalau lebih nyaman mengerjakan sendiri, silakan. Kalau mau fokus ke usaha saja, kami siap bantu.`},
+{t:"Keberatan: “Nanti dulu, saya pikir-pikir”",w:"Tanyakan yang mengganjal, jangan buat urgensi palsu",x:`Baik, Pak/Bu, silakan dipikirkan dulu. Supaya saya bisa bantu, kira-kira yang masih jadi pertimbangan itu apa: harga, waktu, atau belum yakin hasilnya cocok?
+
+Kalau soal hasil, saya bisa kirimkan contoh lain yang lebih mirip dengan usaha Bapak/Ibu. Kalau soal harga, kita bisa mulai dari Landing Page dulu.`},
+{t:"Keberatan: “Belum kenal, takut ditipu”",w:"Wajar, jawab dengan hal yang bisa dicek",x:`Wajar sekali Pak/Bu kalau berhati-hati. Beberapa hal yang bisa Bapak/Ibu pegang:
+
+- Bapak/Ibu bisa lihat contoh hasil dulu: [link demo]
+- Draf lengkap bisa dicek sebelum website tayang
+- Pembayaran bertahap: DP di awal, pelunasan sebelum tayang
+- Nama domain atas nama Bapak/Ibu sendiri dan semua file diserahkan
+
+Kalau mau, kita mulai dari Landing Page dulu supaya Bapak/Ibu bisa menilai hasilnya.`},
+{t:"Jawaban: bisa edit sendiri, domain, hosting",w:"Pertanyaan yang sering muncul setelah klien tertarik",x:`Bisa edit sendiri? Websitenya statis (tanpa dashboard), jadi cepat dan hampir tanpa perawatan. Kalau mau ganti teks atau foto, kirim ke kami dan kami yang mengerjakan. Revisi kecil gratis 14 hari setelah tayang.
+
+Domain dan hosting? Hosting gratis, perpanjangannya juga gratis. Domain .com atau .net sekitar Rp300.000-400.000, dan nama domainnya milik Bapak/Ibu sendiri.`},
+{t:"Setelah klien setuju: minta data usaha",w:"Kirim setelah DP diterima",x:`Terima kasih Pak/Bu, kita mulai ya. Mohon kirimkan data berikut:
+
+1. Nama usaha dan tagline (kalau ada)
+2. Logo dan warna yang diinginkan
+3. Daftar layanan atau produk, beserta penjelasan singkat
+4. Foto usaha, produk, atau tim (semakin jelas semakin bagus)
+5. Alamat lengkap dan tautan Google Maps
+6. Nomor WhatsApp, email, dan akun media sosial
+7. Nama domain yang diinginkan (contoh: namausaha.com)
+
+Setelah data lengkap, pengerjaan 3-5 hari kerja dan Bapak/Ibu bisa cek draf sebelum tayang.`}
+,
+{t:"Keberatan: “Ada yang menawarkan lebih murah”",x:`Betul Pak/Bu, ada yang lebih murah dan itu wajar. Boleh saya tahu yang ditawarkan sudah termasuk apa saja?
+
+Yang perlu dibandingkan bukan hanya harga: apakah teks usaha ditulis, apakah ada hosting tanpa biaya perpanjangan, apakah domain atas nama Bapak/Ibu, apakah file diserahkan, dan berapa kali revisi. Di paket kami semuanya sudah termasuk.
+
+Kalau yang Bapak/Ibu butuhkan hanya satu halaman sederhana, Landing Page bisa jadi pilihan yang lebih ringan.`},
+{t:"Keberatan: “Saya tanya suami/istri/atasan dulu”",x:`Tentu Pak/Bu, silakan. Supaya mudah dijelaskan, saya kirimkan ringkasannya ya: paket, harga, apa saja yang didapat, dan contoh hasilnya [link demo].
+
+Kalau ada pertanyaan dari beliau, kabari saya, nanti saya bantu jawab.`},
+{t:"Pertanyaan: “Bisa dijamin muncul di halaman pertama Google?”",x:`Tidak ada yang bisa menjamin itu, Pak/Bu, karena peringkat ditentukan Google. Yang kami siapkan: website cepat, rapi, dan terstruktur, plus peta lokasi, sehingga punya peluang ditemukan.
+
+Hasilnya biasanya lebih baik kalau alamat websitenya juga dipasang di profil Instagram dan Google Maps, serta dibagikan ke pelanggan.`}
+];
+var EXTRA=[
+{m:"Pesan pertama ke pemilik usaha yang baru Anda kenal atau belum pernah dihubungi.",a:"Mengirim pesan panjang berisi semua harga. Cukup buka percakapan dan tawarkan contoh."},
+{m:"Saat klien meminta rincian paket, atau untuk dipasang di status dan katalog Anda.",a:"Menambah janji di luar paket, seperti toko online atau dashboard edit sendiri."},
+{m:"Dua sampai tiga hari setelah chat pembuka tidak dibalas. Cukup sekali, maksimal dua kali.",a:"Follow-up setiap hari. Itu membuat klien menjauh."},
+{m:"Biasanya bukan soal angka, melainkan klien belum melihat nilainya atau membandingkan dengan yang jauh lebih murah.",a:"Langsung memberi diskon. Tanya dulu pembandingnya, lalu tawarkan Landing Page."},
+{m:"Klien merasa media sosial sudah menghasilkan, jadi website terasa tidak perlu.",a:"Meremehkan media sosial, atau menjanjikan website pasti menaikkan penjualan."},
+{m:"Klien tahu ada Wix, Canva, atau AI dan merasa bisa mengerjakannya sendiri.",a:"Menjelekkan alat-alat itu. Akui bahwa itu pilihan sah, lalu jelaskan keunggulan terima beres."},
+{m:"Klien belum yakin, belum jadi prioritas, atau sungkan menolak.",a:"Urgensi palsu seperti “promo hari ini saja”."},
+{m:"Klien belum mengenal Anda atau pernah punya pengalaman buruk dengan vendor web.",a:"Tersinggung atau memaksa. Beri hal yang bisa dicek: contoh, draf, pembayaran bertahap."},
+{m:"Setelah klien tertarik dan mulai bertanya hal teknis.",a:"Menjanjikan klien bisa mengedit sendiri. Tidak ada dashboard."},
+{m:"Setelah klien setuju dan DP diterima.",a:"Meneruskan permintaan ke kami sebelum data cukup lengkap. Itu memperlambat jadwal."},
+{m:"Klien menemukan jasa murah Rp300-500 ribuan atau website builder.",a:"Ikut menurunkan harga sampai margin Anda habis."},
+{m:"Keputusan ada di tangan orang lain.",a:"Menekan klien untuk memutuskan saat itu juga."},
+{m:"Klien pernah mendengar soal SEO atau “nomor 1 Google”.",a:"Menjanjikan peringkat, jumlah pengunjung, atau kenaikan omzet."}
+];
+var G=[{h:"Membuka percakapan",ids:[0,1,2]},{h:"Menjawab keberatan dan pertanyaan",ids:[3,4,5,10,6,11,7,12]},{h:"Setelah klien tertarik",ids:[8,9]}];
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function lp(l,x){var p=el("p");p.appendChild(el("b",null,l+" "));p.appendChild(document.createTextNode(x));return p}
+function copy(txt,b){var ok=function(){b.textContent="Tersalin";b.className="done";setTimeout(function(){b.textContent="Salin";b.className=""},1800)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,function(){})}else{var t=document.createElement("textarea");t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand("copy");ok()}catch(e){}document.body.removeChild(t)}}
+var root=document.getElementById("naskahBox");
+G.forEach(function(g){root.appendChild(el("h3","gh",g.h));
+g.ids.forEach(function(i){var c=COPIES[i],e=EXTRA[i],d=el("details");d.appendChild(el("summary",null,c.t));d.appendChild(lp("Kapan dipakai:",e.m));
+var box=el("div","copyb"),h=el("header"),b=el("button",null,"Salin");b.type="button";h.appendChild(el("span",null,"Naskah salin"));h.appendChild(b);box.appendChild(h);box.appendChild(el("pre",null,c.x));d.appendChild(box);
+d.appendChild(lp("Hindari:",e.a));root.appendChild(d);b.addEventListener("click",function(){copy(c.x,b)})})});
+var msg="Halo TeraWeb, saya mitra dan ada pertanyaan soal klien saya.";
+[].forEach.call(document.querySelectorAll("a.wa-link"),function(a){if(a.getAttribute("href")==="#tanya")return;a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg)});
+})();
+</script></body></html>
