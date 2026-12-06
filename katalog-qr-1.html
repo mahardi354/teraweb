@@ -47,6 +47,37 @@ details{background:var(--card);border:1px solid var(--line);border-radius:12px;p
 summary{font-weight:700;cursor:pointer}details p{margin:10px 0 0;color:var(--mut)}
 .cta{background:var(--p);color:#fff;text-align:center}.cta h2{color:#fff}.cta .sub{color:#cdeae8}
 footer{padding:24px 0;text-align:center;color:var(--mut);font-size:.85rem}
+.sm-wrap{display:flex;flex-direction:column;align-items:center}
+.sm-hint{font-size:.82rem;font-weight:700;color:var(--p);background:var(--ps);padding:5px 14px;border-radius:999px;margin-bottom:12px;text-align:center}
+.sm-phone{width:100%;max-width:360px;background:#fff;border:8px solid #162635;border-radius:32px;box-shadow:0 18px 40px rgba(16,40,58,.18);overflow:hidden;display:flex;flex-direction:column;text-align:left}
+.sm-top{background:linear-gradient(135deg,var(--p),#094a47);color:#fff;padding:16px 16px 14px}
+.sm-notch{width:84px;height:5px;background:rgba(255,255,255,.28);border-radius:99px;margin:0 auto 10px}
+.sm-top h3{font-size:1.08rem;margin:0 0 2px}.sm-top p{font-size:.78rem;margin:0;opacity:.9}
+.sm-body{padding:12px 14px}
+.sm-cat{font-size:.78rem;font-weight:700;color:var(--p);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.sm-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #edf1f4}.sm-item:last-child{border-bottom:0}
+.sm-name{font-weight:600;font-size:.9rem;line-height:1.3}
+.sm-badge{display:inline-block;font-size:.65rem;font-weight:700;background:#fdf1d6;color:#7a5600;padding:1px 7px;border-radius:999px;margin-left:4px;vertical-align:middle}
+.sm-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.sm-chip{border:1.5px solid var(--line);background:#fff;color:var(--mut);border-radius:999px;padding:2px 10px;font-family:inherit;font-size:.74rem;font-weight:600;cursor:pointer}
+.sm-chip.on{border-color:var(--p);background:var(--ps);color:var(--pd)}
+.sm-price{font-size:.85rem;font-weight:700;color:var(--p);margin-top:4px}.sm-price s{color:var(--mut);font-weight:500;margin-right:4px}
+.sm-ctrl{display:inline-flex;align-items:center;gap:6px;flex:none}
+.sm-ctrl button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--p);background:#fff;color:var(--p);font-size:1.05rem;font-weight:700;line-height:1;cursor:pointer;padding:0}
+.sm-ctrl .plus{background:var(--p);color:#fff}
+.sm-qty{min-width:18px;text-align:center;font-weight:700;font-size:.88rem}
+.sm-cart{background:#f8fafb;border-top:1px solid var(--line);padding:12px 14px 14px}
+.sm-sum{display:flex;justify-content:space-between;font-size:.88rem;margin-bottom:8px}
+.sm-mode{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#e6ecf0;padding:3px;border-radius:10px;margin-bottom:8px}
+.sm-mode button{border:0;background:transparent;border-radius:8px;padding:6px;font-family:inherit;font-size:.78rem;font-weight:600;color:var(--mut);cursor:pointer}
+.sm-mode .on{background:#fff;color:var(--p);box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.sm-in{width:100%;font-family:inherit;font-size:.8rem;padding:7px 10px;border:1.5px solid var(--line);border-radius:8px;margin-bottom:8px;background:#fff;color:var(--ink)}
+.sm-go{width:100%;background:var(--p);color:#fff;border:0;border-radius:10px;padding:10px;font-family:inherit;font-size:.85rem;font-weight:700;cursor:pointer}.sm-go:hover{background:var(--pd)}
+.sm-modal{position:fixed;inset:0;z-index:60;background:rgba(16,40,58,.72);display:flex;align-items:center;justify-content:center;padding:20px}
+.sm-card{background:#fff;border-radius:var(--r);max-width:440px;width:100%;padding:24px;text-align:left}
+.sm-card h3{margin:0 0 6px;font-size:1.1rem}.sm-card p{color:var(--mut);font-size:.9rem;margin:0 0 14px}
+.sm-bub{background:#dcf8c6;color:#111b21;border-radius:14px;padding:14px 16px;font-size:.9rem;line-height:1.48;white-space:pre-wrap;margin-bottom:18px;border:1px solid #c5e8a8}
+.sm-act{display:flex;gap:10px;justify-content:flex-end}
 </style>
 </head>
 <body>
@@ -56,9 +87,34 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:.85rem}
 <div class="hero"><div class="w">
   <h1>Jualan Skincare, Fashion &amp; Produk Apa Pun Jadi Lebih Rapi dengan Katalog Online + Order WhatsApp</h1>
   <p>Berhenti kirim foto dan daftar harga satu per satu. Bagikan 1 link atau QR Code, pembeli lihat semua produkmu, pilih varian, lalu pesan langsung ke WhatsApp-mu.</p>
-  <div class="row"><a class="btn btn-wa" href="#paket">Lihat Paket</a><a class="btn btn-o" data-wa>Konsultasi Gratis</a></div>
+  <div class="row"><a class="btn btn-wa" href="#demo">Coba Simulasi</a><a class="btn btn-o" href="#paket">Lihat Paket</a><a class="btn btn-o" data-wa>Konsultasi Gratis</a></div>
   <div class="row chips"><span>Skincare</span><span>Fashion &amp; Hijab</span><span>Aksesori</span><span>Makanan Kemasan</span><span>Perlengkapan Rumah</span><span>Dan produk lainnya</span></div>
 </div></div>
+
+<section class="alt" id="demo"><div class="w">
+  <h2>Coba Simulasinya Langsung</h2>
+  <p class="sub">Ini contoh tampilan katalog yang dilihat pembelimu. Pilih varian, atur jumlah, lalu lihat pesan yang masuk ke WhatsApp-mu.</p>
+  <div class="sm-wrap">
+    <span class="sm-hint">&#128071; Coba pilih varian, klik + / − &amp; ganti mode Kirim</span>
+    <div class="sm-phone" role="region" aria-label="Simulasi katalog produk">
+      <div class="sm-top"><div class="sm-notch"></div><h3>Rara Beauty &amp; Fashion</h3><p>Skincare • Hijab • Fashion • Siap Kirim</p></div>
+      <div class="sm-body" id="sm-items"></div>
+      <div class="sm-cart">
+        <div class="sm-sum"><strong id="sm-count"></strong><strong id="sm-total" style="color:var(--p)"></strong></div>
+        <div class="sm-mode"><button type="button" class="on" data-m="k">Kirim</button><button type="button" data-m="t">Ambil di toko</button></div>
+        <div id="sm-f-k"><input type="text" class="sm-in" id="sm-nm" value="Sari" placeholder="Nama penerima" aria-label="Nama penerima"><input type="text" class="sm-in" id="sm-ad" value="Jl. Mawar No. 7, RT 02/RW 03" placeholder="Alamat pengiriman" aria-label="Alamat pengiriman"></div>
+        <div id="sm-f-t" hidden><input type="text" class="sm-in" id="sm-nm2" value="Sari" placeholder="Nama pengambil" aria-label="Nama pengambil"></div>
+        <button type="button" class="sm-go" id="sm-go">Lihat Contoh Pesan ke WA &rarr;</button>
+      </div>
+    </div>
+  </div>
+  <div class="sm-modal" id="sm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="sm-mt"><div class="sm-card">
+    <h3 id="sm-mt">Seperti Ini Pesan yang Masuk ke WA Kamu:</h3>
+    <p>Rapi, jelas, dan sudah terhitung otomatis tanpa perlu menanyakan ulang ke pembeli.</p>
+    <div class="sm-bub" id="sm-bub"></div>
+    <div class="sm-act"><button type="button" class="btn btn-o btn-s" id="sm-close">Tutup</button><button type="button" class="btn btn-wa btn-s" id="sm-order">Bikin yang Seperti Ini</button></div>
+  </div></div>
+</div></section>
 
 <section><div class="w">
   <h2>Capek Jawab Chat yang Itu-Itu Saja?</h2>
@@ -169,6 +225,80 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:.85rem}
     $("m" + i).textContent = C.promo || ""; $("m" + i).hidden = !show || !C.promo;
     $("b" + i).href = link("Halo, saya tertarik pesan " + p.n + " (" + rp(p.h) + ") untuk katalog produk jualan saya.");
   });
+
+  // ===== Simulasi katalog interaktif =====
+  var SM_STORE = "Rara Beauty & Fashion";
+  var P = [
+    { n: "Serum Niacinamide 10%", t: "Terlaris", v: [{ n: "", p: 89000, o: 119000 }] },
+    { n: "Hijab Pashmina Voal", t: "3 warna", v: [{ n: "Dusty Pink", p: 45000 }, { n: "Hitam", p: 45000 }, { n: "Sage", p: 45000 }] },
+    { n: "Kaos Oversize Cotton", t: "4 ukuran", v: [{ n: "S", p: 75000 }, { n: "M", p: 75000 }, { n: "L", p: 75000 }, { n: "XL", p: 85000 }] }
+  ];
+  var S = [0, 0, 0], Q = { "0:0": 1, "1:0": 1 }, smMode = "k";
+  function smRender() {
+    var h = '<div class="sm-cat">Produk Pilihan</div>', n = 0, t = 0, k;
+    P.forEach(function (p, pi) {
+      var vi = S[pi], v = p.v[vi], key = pi + ":" + vi, q = Q[key] || 0;
+      h += '<div class="sm-item"><div><div class="sm-name">' + p.n + (p.t ? '<span class="sm-badge">' + p.t + '</span>' : "") + '</div>';
+      if (p.v.length > 1) {
+        h += '<div class="sm-chips">' + p.v.map(function (x, j) {
+          return '<button type="button" class="sm-chip' + (j === vi ? " on" : "") + '" data-pi="' + pi + '" data-vi="' + j + '">' + x.n + '</button>';
+        }).join("") + '</div>';
+      }
+      h += '<div class="sm-price">' + (v.o ? "<s>" + rp(v.o) + "</s>" : "") + rp(v.p) + '</div></div>' +
+        '<div class="sm-ctrl"><button type="button" data-k="' + key + '" data-d="-1" aria-label="Kurangi ' + p.n + '">&minus;</button>' +
+        '<span class="sm-qty">' + q + '</span>' +
+        '<button type="button" class="plus" data-k="' + key + '" data-d="1" aria-label="Tambah ' + p.n + '">+</button></div></div>';
+    });
+    for (k in Q) { var a = k.split(":"); n += Q[k]; t += Q[k] * P[a[0]].v[a[1]].p; }
+    $("sm-items").innerHTML = h;
+    $("sm-count").textContent = n + " item dipilih";
+    $("sm-total").textContent = rp(t);
+  }
+  $("sm-items").addEventListener("click", function (e) {
+    var c = e.target.closest(".sm-chip"), b = e.target.closest("button[data-k]");
+    if (c) { S[+c.getAttribute("data-pi")] = +c.getAttribute("data-vi"); smRender(); return; }
+    if (b) {
+      var k = b.getAttribute("data-k"), q = Math.max(0, (Q[k] || 0) + (+b.getAttribute("data-d")));
+      if (q) Q[k] = q; else delete Q[k];
+      smRender();
+    }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".sm-mode button"), function (tab) {
+    tab.addEventListener("click", function () {
+      smMode = tab.getAttribute("data-m");
+      Array.prototype.forEach.call(document.querySelectorAll(".sm-mode button"), function (x) { x.className = x === tab ? "on" : ""; });
+      $("sm-f-k").hidden = smMode !== "k";
+      $("sm-f-t").hidden = smMode !== "t";
+    });
+  });
+  var smModal = $("sm-modal");
+  $("sm-go").addEventListener("click", function () {
+    var L = [], T = 0;
+    P.forEach(function (p, pi) {
+      p.v.forEach(function (v, vi) {
+        var q = Q[pi + ":" + vi] || 0;
+        if (q > 0) { L.push("• " + q + "x " + p.n + (v.n ? " - " + v.n : "") + " (@" + rp(v.p) + ") = " + rp(q * v.p)); T += q * v.p; }
+      });
+    });
+    if (!L.length) { L.push("• 1x " + P[0].n + " (@" + rp(P[0].v[0].p) + ") = " + rp(P[0].v[0].p)); T = P[0].v[0].p; }
+    var m;
+    if (smMode === "k") {
+      m = "Halo Admin " + SM_STORE + ", saya mau pesan (Kirim):\n" + L.join("\n") + "\nEstimasi Total Item: " + rp(T) + " (belum termasuk ongkir)\nNama: " +
+        ($("sm-nm").value.trim() || "Sari") + "\nAlamat: " + ($("sm-ad").value.trim() || "Jl. Mawar No. 7");
+    } else {
+      m = "Halo Admin " + SM_STORE + ", saya mau pesan (Ambil di toko):\n" + L.join("\n") + "\nEstimasi Total: " + rp(T) + "\nNama: " + ($("sm-nm2").value.trim() || "Sari");
+    }
+    $("sm-bub").textContent = m;
+    smModal.hidden = false;
+  });
+  $("sm-close").addEventListener("click", function () { smModal.hidden = true; });
+  smModal.addEventListener("click", function (e) { if (e.target === smModal) smModal.hidden = true; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") smModal.hidden = true; });
+  $("sm-order").addEventListener("click", function () {
+    smModal.hidden = true;
+    window.open(link("Halo, saya sudah coba simulasi katalognya dan tertarik membuat katalog online untuk produk jualan saya."), "_blank", "noopener");
+  });
+  smRender();
 })();
 </script>
 </body>
