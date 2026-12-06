@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Daftar Isi Halaman | TeraWeb.id</title>
+<meta name="description" content="Daftar isi halaman penawaran, rekrutmen, dan panduan mitra TeraWeb.id.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A1A45;--mute:#46567F;--blue:#0049FC;--deep:#011947;--soft:#EAF3FF;--line:#D3E1F7;--ok:#0f7a4a;--cy:#19E3FF;--bg:#fff;--card:#fff;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--ink:#E8EEFF;--mute:#A8B6DA;--blue:#6C9BFF;--deep:#011947;--soft:#0F1D45;--line:#24356B;--ok:#4ADE9A;--bg:#06102B;--card:#0B1838}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);color:#fff;padding:34px 0 30px}
+.brand{font:700 1.15rem Lexend,sans-serif}.brand i{font-style:normal;color:var(--cy)}
+h1{font:700 clamp(1.6rem,5vw,2.1rem)/1.2 Lexend,sans-serif;margin:14px 0 6px}
+header p{margin:0;color:#c9d8ff}
+main{padding:26px 0 50px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.jump a{font-weight:600;font-size:.9rem;color:var(--blue);border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;background:var(--card)}
+h2{font:700 1.2rem Lexend,sans-serif;margin:30px 0 10px;scroll-margin-top:12px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.t{flex:1;min-width:0}
+.t b{display:block;font-weight:600;line-height:1.35}
+.t span{display:block;font-size:.85rem;color:var(--mute);overflow-wrap:anywhere}
+.a{display:flex;gap:8px;flex:none}
+.a a,.a button{font:600 .9rem Figtree,sans-serif;border-radius:99px;padding:8px 14px;cursor:pointer;text-decoration:none;border:2px solid var(--blue);line-height:1.2}
+.a a{background:var(--card);color:var(--blue)}
+.a button{background:var(--blue);color:#fff;min-width:92px}
+.a button.done{background:var(--ok);border-color:var(--ok)}
+.a a:hover{background:var(--soft)}
+.a :focus-visible,.jump a:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+footer{padding:0 0 40px;color:var(--mute);font-size:.88rem;text-align:center}
+@media (max-width:540px){li{flex-wrap:wrap}.a{width:100%}.a a,.a button{flex:1;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="brand">TeraWeb<i>.id</i></div><h1>Daftar Isi Halaman</h1><p>Semua halaman penawaran, rekrutmen, dan panduan mitra dalam satu tempat. Ketuk “Salin link” untuk membagikannya.</p></div></header>
+<main><div class="w">
+<nav class="jump" id="jump" aria-label="Loncat ke bagian"></nav>
+<div id="toc"></div>
+</div></main>
+<footer><div class="w">Halaman internal TeraWeb.id | mohon tidak dibagikan ke klien</div></footer>
+<script>
+(function () {
+  var BASE = "https://teraweb.id";
+  var TOC = [
+    { h: "Menu QR", items: [
+      ["Penawaran Menu QR 99-149", "/menu-qr-1.html"],
+      ["Penawaran Menu QR 149-199", "/menu-qr.html"],
+      ["Rekrutmen Marketer Menu QR 99-149", "/marketer-1.html"],
+      ["Rekrutmen Marketer Menu QR 149-199", "/marketer-2.html"],
+      ["Skrip Marketer Menu QR 99-149", "/skrip-marketer-warungklik-1.html"],
+      ["Skrip Marketer Menu QR 149-199", "/skrip-marketer-warungklik-2.html"]
+    ]},
+    { h: "Katalog QR", items: [
+      ["Penawaran Katalog QR 99-149", "/katalog-qr-1.html"],
+      ["Penawaran Katalog QR 149-199", "/katalog-qr-2.html"]
+    ]},
+    { h: "Mitra Referral", items: [
+      ["Penawaran Mitra Referral", "/mitra-referral.html"],
+      ["Tools Mitra Referral", "/panduan-mitra-referral.html"]
+    ]},
+    { h: "Mitra Reseller", items: [
+      ["Mitra Reseller", "/mitra-reseller.html"],
+      ["Tools Mitra Reseller", "/panduan-mitra-reseller.html"]
+    ]},
+    { h: "Mitra Perizinan", items: [["Mitra Perizinan", "/mitra-perizinan.html"]] },
+    { h: "Mitra Agency Iklan", items: [["Mitra Agency Iklan", "/mitra-agency-iklan.html"]] }
+  ];
+
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; }
+
+  function copy(txt, b) {
+    function ok() {
+      b.textContent = "Tersalin"; b.className = "done";
+      setTimeout(function () { b.textContent = "Salin link"; b.className = ""; }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(ok, function () { fallback(); });
+    } else { fallback(); }
+    function fallback() {
+      var t = document.createElement("textarea");
+      t.value = txt; t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { if (document.execCommand("copy")) ok(); } catch (e) {}
+      document.body.removeChild(t);
+    }
+  }
+
+  var toc = document.getElementById("toc"), jump = document.getElementById("jump");
+  TOC.forEach(function (g, gi) {
+    var id = "g" + gi;
+    var a = el("a", null, g.h); a.href = "#" + id; jump.appendChild(a);
+    var h = el("h2", null, g.h); h.id = id; toc.appendChild(h);
+    var ul = el("ul");
+    g.items.forEach(function (it) {
+      var url = BASE + it[1];
+      var li = el("li"), t = el("div", "t");
+      t.appendChild(el("b", null, it[0])); t.appendChild(el("span", null, "teraweb.id" + it[1]));
+      var act = el("div", "a");
+      var open = el("a", null, "Buka"); open.href = url; open.target = "_blank"; open.rel = "noopener";
+      var btn = el("button", null, "Salin link"); btn.type = "button";
+      btn.setAttribute("aria-label", "Salin link " + it[0]);
+      btn.addEventListener("click", function () { copy(url, btn); });
+      act.appendChild(open); act.appendChild(btn);
+      li.appendChild(t); li.appendChild(act); ul.appendChild(li);
+    });
+    toc.appendChild(ul);
+  });
+})();
+</script>
+</body>
+</html>

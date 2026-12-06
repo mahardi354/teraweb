@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posting Facebook Partner Referral</title><meta name="description" content="Alat internal untuk menyusun posting Facebook partner referral jasa website.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#011947">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A1A45;--mute:#46567F;--blue:#0049FC;--azure:#0A7CFF;--deep:#011947;--soft:#EAF3FF;--line:#D3E1F7;--ok:#0f7a4a;--cy:#19E3FF;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.65 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}.w{max-width:1000px;margin:0 auto;padding:0 20px}section{padding:60px 0}
+h1,h2,h3{font-family:Lexend,"Trebuchet MS",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.2;margin:0}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;margin-bottom:10px}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 28px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.brand{font:800 1.25rem Lexend,sans-serif;text-decoration:none;color:#fff}.brand i{font-style:normal;color:var(--cy)}
+.btn{display:inline-block;padding:14px 22px;border-radius:99px;font:600 1rem Figtree,sans-serif;text-decoration:none;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btn.alt{background:transparent;color:var(--blue)}
+:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.hero{background:linear-gradient(120deg,#011947,#022A8A);color:#fff;padding:0 0 96px;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),0 100%)}
+.hero nav .btn{padding:9px 16px;font-size:.92rem;background:#fff;color:var(--deep);border-color:#fff}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);font-weight:800;max-width:20ch;margin:34px 0 16px}
+.hero p{color:#c9d7ff;max-width:58ch;margin:0 0 26px;font-size:1.08rem}
+.hero .btn,.final .btn{background:var(--cy);border-color:var(--cy);color:var(--deep)}
+.hero .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.forwho{display:inline-block;margin-top:30px;background:var(--cy);color:var(--deep);font-weight:800;font-size:.9rem;padding:6px 14px;border-radius:99px}.forwho+h1{margin-top:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:38px}
+.stats div{border:1px solid #37579f;border-radius:14px;padding:14px}.stats b{display:block;font:700 1.1rem Lexend,sans-serif}.stats span{color:#b9c9f5;font-size:.9rem}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff}
+.card h3{font-size:1.02rem;margin-bottom:6px}.card p{margin:0;color:var(--mute);font-size:.96rem}
+.pain .card{border-left:4px solid var(--azure)}.alt-bg{background:var(--soft)}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;margin-bottom:8px;font-weight:700}
+ul.tick{list-style:none;padding:0;margin:12px 0 0}ul.tick li{padding-left:28px;position:relative;margin-bottom:8px;font-size:.95rem}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.price{border:2px solid var(--line);border-radius:18px;padding:22px;background:#fff;position:relative}.price.hot{border-color:var(--blue)}
+.tag{position:absolute;top:-12px;left:18px;background:var(--blue);color:#fff;font-size:.8rem;font-weight:600;padding:3px 12px;border-radius:99px}
+.price h3{font-size:1.2rem}.price .p1{font:800 2rem Lexend,sans-serif;color:var(--blue);margin:8px 0 0;display:block}
+small,.note{color:var(--mute)}.note{font-size:.85rem;margin-top:12px}
+.sugg{background:var(--soft);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:.92rem}
+.bonus{margin-top:22px;border:2px dashed var(--blue);border-radius:18px;padding:20px;background:#fff}
+.bonus h3{font-size:1.15rem;margin-bottom:8px}.bonus p{margin:0 0 10px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.links a{font-weight:600;font-size:.93rem;color:var(--blue);border:1px solid var(--line);border-radius:99px;padding:7px 14px;text-decoration:none;background:#fff}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+label{display:block;font-size:.88rem;color:var(--mute);margin:12px 0 4px}label:first-child{margin-top:0}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+.res{background:var(--deep);color:#fff;border-radius:18px;padding:22px}.res small{color:#b9c9f5}
+.res .big{font:800 2rem Lexend,sans-serif;display:block}.res .row{display:flex;justify-content:space-between;border-top:1px solid #37579f;padding:10px 0;gap:10px}
+.copyb{border:1px solid var(--line);border-radius:18px;background:#fff;margin-bottom:12px;overflow:hidden}
+.copyb header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-weight:600}
+.copyb button{padding:6px 14px;border:1px solid var(--blue);border-radius:99px;background:transparent;color:var(--blue);font:inherit;font-size:.9rem;cursor:pointer;flex:none}
+.copyb button.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.copyb pre{margin:0;padding:14px;white-space:pre-wrap;word-wrap:break-word;font:inherit;font-size:.93rem}
+.when{font-weight:400;color:var(--mute);font-size:.85rem;display:block}
+details{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;background:#fff}
+summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;color:var(--mute)}
+.final{background:linear-gradient(120deg,#011947,#022A8A);color:#fff;text-align:center;clip-path:polygon(0 40px,100% 0,100% 100%,0 100%);margin-top:-40px;padding-top:100px}
+.final p{color:#c9d7ff;margin:0 auto 24px;max-width:52ch}
+footer{padding:24px 0 84px;color:var(--mute);font-size:.9rem;text-align:center}
+.wa{position:fixed;right:16px;bottom:16px;z-index:5;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.g2,.g4,.calc{grid-template-columns:1fr}section{padding:44px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero{padding-bottom:80px}.hero h1{max-width:24ch}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}.f .full{grid-column:1/-1}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;color:var(--ink);font-size:.93rem}.chk input{width:auto;margin-top:5px}
+.warn{display:block;font-weight:400;font-size:.82rem;color:#9a4b00}.ok2{display:block;font-weight:400;font-size:.82rem;color:var(--ok)}
+.copyb header span{display:block}.hint{font-size:.85rem;color:var(--mute);margin:8px 0 0}
+@media(max-width:760px){.f{grid-template-columns:1fr}}
+</style></head><body>
+
+<header class="hero"><div class="w"><nav><span class="brand">TeraWeb<i>.id</i></span></nav>
+<h1>Posting Facebook: partner referral jasa website</h1>
+<p>Tiga gaya posting siap salin. Isi data di bawah, angka komisi dan nomor WhatsApp terisi otomatis di semua teks.</p></div></header>
+<section style="padding-top:20px"><div class="w">
+<div class="panel"><div class="f">
+<div><label for="wa">Nomor WhatsApp Anda</label><input id="wa" inputmode="tel" autocomplete="off" placeholder="mis. 0812xxxxxxxx"></div>
+<div><label for="jml">Jumlah partner yang dicari (Opsi 3)</label><input id="jml" autocomplete="off" placeholder="5-10"></div>
+<div><label for="kweb">Komisi website 4 halaman (Rp)</label><input id="kweb" inputmode="numeric" autocomplete="off" placeholder="250000"></div>
+<div><label for="klp">Komisi landing page (Rp)</label><input id="klp" inputmode="numeric" autocomplete="off" placeholder="200000"></div>
+<div><label for="hlp">Harga landing page (Rp)</label><input id="hlp" inputmode="numeric" autocomplete="off" placeholder="800000"></div>
+<div><label for="hweb">Harga website 4 halaman (Rp)</label><input id="hweb" inputmode="numeric" autocomplete="off" placeholder="1050000"></div>
+<div><label for="cair">Komisi cair setelah klien</label><select id="cair"><option>membayar DP</option><option>melunasi pembayaran</option></select></div>
+<div><label for="link">Tautan halaman info (dipakai di pesan WhatsApp pertama)</label><input id="link" type="url" autocomplete="off" placeholder="https://..."></div>
+</div>
+<label class="chk"><input type="checkbox" id="slot"><span>Tambahkan kalimat “slot terbatas” di Opsi 1 dan poster. Centang <b>hanya jika memang benar</b> dibatasi.</span></label>
+<p class="hint">Isi komisi sesuai yang benar-benar Anda sanggup bayar. Kolom yang kosong memakai komisi Rp250 ribu (website 4 halaman) dan Rp200 ribu (landing page), serta harga Rp1,05 juta dan Rp800 ribu (sudah termasuk domain). Data tersimpan di browser ini saja.</p></div>
+<p class="hint" style="margin-top:14px"><b>Alur:</b> poster dan posting grup, lalu komen “MAU/GAS/INFO”, balasan komentar, pesan WhatsApp pertama, mereka membalas “SIAP”, lalu pesan kit siap pakai.</p>
+<div id="out" style="margin-top:20px"></div>
+<h2 style="margin-top:34px">Sebelum memposting</h2>
+<div class="card"><ul class="tick" style="margin-top:0">
+<li>Siapkan gambar brosur dan halaman info sebelum memposting. Pesan WhatsApp pertama dan pesan “SIAP” merujuk keduanya.</li>
+<li>Facebook tidak membaca tanda bintang untuk huruf tebal. Teks di sini sengaja polos supaya tidak muncul tulisan ** di grup.</li>
+<li>Baca aturan tiap grup: sebagian melarang postingan rekrutmen, nomor telepon, atau tautan.</li>
+<li>Jangan menempel teks yang sama ke banyak grup sekaligus. Ganti opsi dan beri jeda.</li>
+<li>Balas komentar dengan cepat dan ajak lanjut lewat inbox atau WhatsApp. Komentar yang ramai membantu postingan tetap terlihat.</li>
+<li>Pastikan aturan referral sudah jelas sebelum ada yang bergabung: cara mencatat klien siapa, kapan komisi cair, dan siapa yang berhubungan dengan klien.</li>
+<li>Pakai satu gambar jika bisa, misalnya tangkapan layar demo website atau poster dari teks poster di bawah.</li></ul></div>
+</div></section>
+<footer>Alat internal | mohon tidak dibagikan</footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},K="referral.v1",IDS=["wa","jml","kweb","klp","hlp","hweb","cair","link"];
+try{var s=JSON.parse(localStorage.getItem(K)||"{}");IDS.forEach(function(i){if(s[i])$(i).value=s[i]});if(s.slot)$("slot").checked=true}catch(e){}
+function v(i,ph){var x=$(i).value.replace(/\s+/g," ").trim();return x||"["+ph+"]"}
+function jt(n){return n>=1e6?(Math.round(n/1e4)/100).toString().replace(".",",")+" juta":Math.round(n/1000)+" ribu"}
+function num(i,d){var n=parseInt($(i).value.replace(/\D/g,""),10);return n>0?n:d}
+function paket(){return "landing page Rp"+jt(num("hlp",800000))+" dan website 4 halaman Rp"+jt(num("hweb",1050000))+", sudah termasuk domain .com atau .id"}
+function kw(){return num("kweb",250000)}function kl(){return num("klp",200000)}
+function kom(){var a=kl(),b=kw();if(a===b)return "Rp"+jt(a);if(b<a){var t=a;a=b;b=t}return "Rp"+jt(a)+" - Rp"+jt(b)}
+function komD(){return kw()===kl()?"Rp"+jt(kw())+" per klien":"Rp"+jt(kw())+" per website 4 halaman dan Rp"+jt(kl())+" per landing page"}
+function cair(){return $("cair").value}
+function setuju(){return cair()==="membayar DP"?"setuju dan membayar DP":"setuju dan melunasi pembayaran"}
+var M=[
+{t:"Opsi 1: Uangkan relasi",w:"Untuk orang yang banyak kenal pemilik usaha, kontraktor, atau sales lapangan. Pancingan komentar: “MAU”",f:function(){return `Banyak kenalan pemilik usaha, tapi cuma jadi kontak di HP? Ubah jadi komisi ${kom()} per klien 💸
+
+Di sekitar Anda pasti ada teman, tetangga, atau kenalan yang punya usaha: bengkel, klinik, toko bangunan, kontraktor, katering, atau kantor jasa.
+
+Banyak dari mereka sebenarnya butuh website supaya usahanya terlihat meyakinkan dan mudah dicari di Google, tapi bingung mulai dari mana.
+
+Tugas Anda sederhana: kenalkan jasa pembuatan website kami ke relasi Anda, lalu sambungkan ke tim kami. Tidak perlu paham IT, tidak perlu modal.
+
+Paketnya terjangkau dan terima beres: ${paket()}.
+
+Begitu klien yang Anda sambungkan ${setuju()}, komisi ${komD()} kami kirim ke rekening Anda.
+
+🔥 Kami yang follow-up, presentasi, dan closing. Anda cukup membuka jalan.
+🔥 Brosur digital, daftar harga, dan contoh website sudah kami siapkan. Tinggal forward ke WhatsApp calon klien.
+🔥 Tanpa target bulanan, tanpa biaya daftar, bebas dikerjakan kapan saja.
+
+Komisi hanya dibayarkan untuk klien yang jadi, jadi penghasilan bergantung pada seberapa banyak relasi yang Anda sambungkan.${$("slot").checked?"\n\nSlot partner terbatas supaya kami tetap fokus mendampingi.":""}
+
+Ketik "MAU" di komentar, atau WhatsApp ${v("wa","nomor WhatsApp")} untuk lihat skema komisinya.`}},
+{t:"Opsi 2: Sampingan tanpa ribet",w:"Menonjolkan kerja ringan dengan hasil yang jelas. Pancingan komentar: “GAS”",f:function(){return `DICARI: Partner Referral Jasa Website. Komisi ${kom()} per klien, tanpa modal dan tanpa coding 🚀
+
+Pernah kepikiran menjual sesuatu yang tidak perlu stok barang dan packing? Coba kenalkan jasa pembuatan website ke UMKM, toko, atau perusahaan di sekitar Anda.
+
+Bagaimana kalau saya tidak paham IT? Tidak masalah. Anda cukup jadi pembuka jalan:
+
+1. Kenalkan atau tawarkan ke calon klien (brosur dan contoh website sudah kami siapkan).
+2. Klien mulai berminat atau bertanya detail? Sambungkan ke tim kami. Kami yang menjelaskan dan follow-up sampai deal.
+3. Website kami kerjakan sampai selesai.
+4. Klien ${cair()}, komisi kami kirim ke Anda.
+
+Paket yang dikenalkan terjangkau dan terima beres: ${paket()}.
+
+Cocok untuk:
+✅ Yang terbiasa menawarkan produk atau jasa, offline maupun online
+✅ Pemilik usaha percetakan, desain grafis, atau konsultan yang sering bertemu pemilik bisnis
+✅ Siapa saja yang mau penghasilan tambahan tanpa mengganggu pekerjaan utama
+
+Tidak ada biaya pendaftaran, tidak ada target, dan tidak ada modal yang Anda keluarkan. Komisi hanya untuk klien yang jadi.
+
+Penasaran skema dan hitungan komisinya? Komen "GAS" atau langsung WhatsApp: ${v("wa","nomor WhatsApp")}`}},
+{t:"Opsi 3: Singkat seperti status teman",w:"Santai dan langsung ke poin. Cocok dengan latar warna Facebook. Pancingan komentar: “INFO”",f:function(){return `Lagi cari ${v("jml","jumlah")} orang partner referral yang jago bangun relasi atau biasa menawarkan produk/jasa ke kantor, toko, dan pemilik usaha.
+
+Kami punya tim pembuat website, dan sedang membuka kerja sama komisi referral untuk yang bisa mengenalkan dan menyambungkan calon klien website atau landing page.
+
+Simpelnya:
+- Tidak perlu paham coding, kami yang mengerjakan 100%
+- Ada yang berminat atau bertanya? Sambungkan ke kami, tim yang follow-up sampai deal
+- Tanpa modal, tanpa target bulanan
+- Paket terjangkau dan terima beres: ${paket()}
+- Bahan promosi dan contoh website sudah siap pakai
+- Komisi ${komD()} (cair setelah klien ${cair()})
+
+Cocok untuk yang punya banyak kenalan pemilik bisnis, orang percetakan, konsultan, atau sales lapangan.
+
+Yang serius mau lihat detail dan skema komisinya, komen "INFO" di bawah ya. Nanti saya kirim penjelasan lengkap lewat WhatsApp.`}},
+{t:"Teks untuk poster atau gambar",w:"Latar gelap atau biru dongker, tulisan putih dan kuning terang",f:function(){return `PUNYA BANYAK KENALAN PEMILIK USAHA?
+Ubah jadi komisi ${kom()} per klien!
+
+Dicari Partner Referral Jasa Website & Landing Page
+✅ Tanpa modal, tanpa target
+✅ Cukup kenalkan dan sambungkan ke tim
+✅ Brosur dan contoh website siap pakai
+✅ Paket sudah termasuk domain .com atau .id
+
+Komen "MAU" atau chat WhatsApp sekarang!${$("slot").checked?" Slot terbatas.":""}`}},
+{t:"Balasan untuk yang komen",w:"Balas di kolom komentar",f:function(){return `Siap! Cek inbox ya, saya kirim detail skemanya. Atau langsung WhatsApp ke ${v("wa","nomor WhatsApp")}.`}},
+{t:"Pesan WhatsApp pertama",w:"Kirim saat mereka masuk ke WhatsApp dari Facebook",f:function(){var l=$("link").value.trim()||"[link halaman info]";return `Halo Kak! Terima kasih sudah tertarik jadi partner referral jasa website kami 🚀
+
+Kenapa peluang ini gurih banget? Karena sekarang hampir semua pemilik usaha (toko, klinik, bengkel, kontraktor, sampai lembaga) butuh website biar makin dipercaya pembeli, tapi kebanyakan dari mereka bingung mulai dari mana.
+
+Nah, di sistem referral ini Kakak cukup jadi "pembuka jalan"-nya saja:
+
+💰 Komisi Besar: ${komD()}, cair setelah klien ${cair()}. Komisi hanya untuk klien yang jadi.
+🤝 Kami yang follow-up, menjelaskan teknis, sampai closing. Kakak tinggal menyambungkan kenalan yang berminat.
+💼 Paketnya terjangkau dan terima beres: ${paket()}.
+📲 Brosur digital dan contoh website sudah kami siapkan, tinggal diteruskan ke kenalan.
+
+Hitungan komisi, harga paket, dan contoh website yang bisa Kakak kenalkan ada di halaman khusus mitra ini:
+👉 ${l}
+
+Dibaca dulu ya Kak. Kalau sudah cek dan mau saya kirim brosur siap sebarnya, balas pesan ini dengan "SIAP" 🔥`}},
+{t:"Pesan setelah mereka balas “SIAP”",w:"Lampirkan gambar brosur saat mengirim pesan ini",f:function(){return `Siap Kak, selamat bergabung jadi partner referral kami! 🙌
+
+Langkah pertama yang paling gampang: pasang gambar brosur terlampir di Status WhatsApp, atau kirim pesan singkat ini ke kenalan yang punya usaha:
+
+"Halo Mas/Mbak [nama], sukses terus ya usahanya! Kebetulan ada tim yang membantu pembuatan website dan landing page terima beres, supaya usaha lebih mudah dicari di Google dan terlihat lebih profesional. Kalau suatu saat butuh atau mau lihat contohnya, kabari saja ya, nanti saya sambungkan ke tim-nya."
+
+Kalau ada kenalan yang berminat atau bertanya, kirim nama dan nomor WhatsApp-nya ke saya supaya tercatat sebagai klien dari Kakak. Setelah itu kami yang follow-up sampai deal. Semangat! 💪`}}
+];
+var out=$("out"),R=M.map(function(m){var d=document.createElement("div");d.className="copyb";var h=document.createElement("header");var s=document.createElement("span");s.textContent=m.t;
+var w=document.createElement("span");w.className="when";w.textContent=m.w;var st=document.createElement("span");s.appendChild(w);s.appendChild(st);
+var b=document.createElement("button");b.type="button";b.textContent="Salin";h.appendChild(s);h.appendChild(b);var p=document.createElement("pre");d.appendChild(h);d.appendChild(p);out.appendChild(d);
+b.addEventListener("click",function(){var x=p.textContent,ok=function(){b.textContent="Tersalin";b.className="done";setTimeout(function(){b.textContent="Salin";b.className=""},1800)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(x).then(ok,function(){})}else{var t=document.createElement("textarea");t.value=x;document.body.appendChild(t);t.select();try{document.execCommand("copy");ok()}catch(e){}document.body.removeChild(t)}});
+return{m:m,p:p,st:st}});
+function render(){R.forEach(function(r){var x=r.m.f();r.p.textContent=x;var k=x.match(/\[[^\]]+\]/g);
+if(k){r.st.className="warn";r.st.textContent="Masih ada bagian kosong: "+k.filter(function(a,i){return k.indexOf(a)===i}).join(", ")}else{r.st.className="ok2";r.st.textContent="Siap disalin"}});
+try{var s={slot:$("slot").checked};IDS.forEach(function(i){s[i]=$(i).value});localStorage.setItem(K,JSON.stringify(s))}catch(e){}}
+IDS.concat(["slot"]).forEach(function(i){$(i).addEventListener("input",render);$(i).addEventListener("change",render)});render();
+})();
+</script></body></html>

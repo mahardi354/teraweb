@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabung Jadi Pemasar WarungKlik — Bagi Hasil 50:50 Tiap Closing!</title>
+<meta name="description" content="Cari penghasilan tambahan tanpa modal dan tanpa stok dengan bagi hasil 50:50. Tawarkan Menu QR & Order WA ke warung, angkringan, dan bakulan COD di sekitarmu.">
+<meta property="og:title" content="Gabung Jadi Pemasar WarungKlik — Bagi Hasil 50:50 Tiap Closing!">
+<meta property="og:description" content="Cukup kenalin produknya ke warung & bakulan COD, tim kami yang bikin menunya. Komisi bagi hasil 50:50 langsung cair tiap deal.">
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--p:#0f766e;--pd:#115e59;--ps:#f0fdfa;--ac:#f59e0b;--acd:#b45309;--acs:#fef3c7;--wa:#16a34a;--wad:#15803d;--r:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header .w{display:flex;justify-content:space-between;align-items:center;height:62px}
+.brand{font-weight:800;color:var(--ink);text-decoration:none;display:flex;gap:8px;align-items:center;font-size:1.1rem}
+.brand span{background:var(--p);color:#fff;padding:3px 9px;border-radius:8px;font-size:.85rem;letter-spacing:.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:14px 24px;font:inherit;font-weight:700;text-decoration:none;text-align:center;cursor:pointer;transition:.15s transform,.15s background}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 4px 14px rgba(22,163,74,.25)}.btn-wa:hover{background:var(--wad)}
+.btn-o{background:#fff;color:var(--p);border:2px solid var(--p)}.btn-o:hover{background:var(--ps)}
+.btn-s{padding:9px 16px;font-size:.9rem;box-shadow:none}
+
+.hero{background:linear-gradient(165deg,var(--ps) 0%,#ffffff 100%);padding:54px 0 48px;text-align:center}
+.pill{display:inline-block;background:var(--acs);color:var(--acd);font-weight:800;font-size:.84rem;padding:5px 14px;border-radius:999px;margin-bottom:14px;border:1px solid #fde68a}
+.hero h1{font-size:clamp(1.85rem,5vw,2.8rem);line-height:1.18;margin:0 auto 16px;max-width:800px;letter-spacing:-.02em}
+.hero h1 mark{background:transparent;color:var(--p);text-decoration:underline;text-decoration-color:#99f6e4;text-decoration-thickness:6px;text-underline-offset:4px}
+.hero p{max-width:650px;margin:0 auto 28px;color:var(--mut);font-size:1.08rem}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.trust{margin-top:24px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-size:.88rem;color:var(--mut);font-weight:600}
+
+section{padding:54px 0}
+h2{font-size:clamp(1.5rem,3.5vw,1.9rem);line-height:1.25;margin:0 0 10px;text-align:center;letter-spacing:-.01em}
+.sub{text-align:center;color:var(--mut);margin:0 auto 32px;max-width:640px;font-size:1.02rem}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative}
+.c h3{margin:0 0 8px;font-size:1.12rem}.c p{margin:0;color:var(--mut);font-size:.96rem}
+.ico{width:42px;height:42px;border-radius:12px;background:var(--ps);color:var(--p);display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px;font-weight:800}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Banner Highlight 50:50 */
+.split-banner{max-width:780px;margin:0 auto 26px;background:linear-gradient(135deg,var(--ps),#ecfdf5);border:2px solid #5eead4;border-radius:var(--r);padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.split-badge{background:var(--p);color:#fff;font-weight:900;font-size:1.25rem;padding:8px 16px;border-radius:12px;letter-spacing:.5px;white-space:nowrap}
+.split-text{flex:1;min-width:240px}
+.split-text b{display:block;color:var(--pd);font-size:1.05rem;margin-bottom:2px}
+.split-text span{color:var(--mut);font-size:.92rem;display:block}
+
+/* Komisi Card */
+.k-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));max-width:780px;margin:0 auto}
+.c.hot{border:2px solid var(--p);box-shadow:0 10px 25px rgba(15,118,110,.08)}
+.k{font-size:2.1rem;font-weight:800;color:var(--p);line-height:1.15;margin:8px 0 4px}
+.m{color:var(--mut);font-size:.92rem}
+.tag{display:inline-block;background:var(--acs);color:var(--acd);font-size:.78rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.tag-p{background:var(--p);color:#fff}
+.mini-list{margin:14px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);list-style:none;font-size:.9rem;color:var(--mut);display:grid;gap:6px}
+.mini-list li::before{content:"• ";color:var(--p);font-weight:800}
+
+/* Kalkulator */
+.calc{max-width:660px;margin:0 auto;box-shadow:0 8px 24px rgba(15,23,42,.04)}
+.calc label{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-top:16px;font-size:.96rem}
+.calc input[type=range]{width:100%;height:8px;accent-color:var(--p);margin:10px 0 4px;cursor:pointer}
+.tot{margin-top:22px;background:var(--ps);border:2px solid #99f6e4;border-radius:14px;padding:20px;text-align:center}
+.tot span{font-size:.95rem;font-weight:600;color:var(--pd)}
+.tot b{display:block;font-size:2.3rem;color:var(--pd);line-height:1.2;margin-top:4px}
+
+/* Langkah */
+ol.st{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+ol.st li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 20px 64px;position:relative}
+ol.st li::before{content:counter(s);position:absolute;left:18px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--p);color:#fff;font-weight:800;display:grid;place-items:center}
+ol.st b{display:block;font-size:1.05rem;margin-bottom:4px}
+ol.st span{color:var(--mut);font-size:.94rem;display:block}
+
+/* Contoh Skrip Chat */
+.chat-box{max-width:680px;margin:0 auto;background:#e5ddd5;border-radius:var(--r);padding:20px;border:1px solid var(--line)}
+.bubble{background:#fff;border-radius:12px 12px 12px 2px;padding:14px 16px;max-width:92%;box-shadow:0 1px 2px rgba(0,0,0,.08);font-size:.94rem;color:var(--ink)}
+.bubble b{color:var(--p)}
+.copy-note{text-align:center;font-size:.86rem;color:var(--mut);margin-top:10px}
+
+ul.ck{list-style:none;padding:0;margin:0 auto;max-width:660px;display:grid;gap:12px}
+ul.ck li{background:var(--card);border:1px solid var(--line);padding:14px 18px;border-radius:12px;font-weight:500}
+ul.ck li::before{content:"✓ ";color:var(--wa);font-weight:900;margin-right:6px}
+
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:0 auto 10px;max-width:720px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::after{content:"+";font-size:1.3rem;color:var(--p);font-weight:800}
+details[open] summary::after{content:"−"}
+details p{margin:12px 0 0;color:var(--mut);font-size:.95rem}
+
+.cta{background:linear-gradient(135deg,var(--p),var(--pd));color:#fff;text-align:center}
+.cta h2{color:#fff}.cta .sub{color:#ccfbf1}
+footer{padding:28px 0;text-align:center;color:var(--mut);font-size:.85rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="w">
+    <a class="brand" href="#"><span>QR</span> WarungKlik</a>
+    <a class="btn btn-wa btn-s" data-wa>Gabung Sekarang</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="w">
+      <div class="pill">🔥 Bagi Hasil 50:50 • Cocok buat Mahasiswa & Freelancer</div>
+      <h1>Cuma Modal HP & Ngobrol ke Warung, <mark>Bagi Hasil 50% Tiap Closing!</mark></h1>
+      <p>Bantu warung, angkringan, kedai minuman, sampai bakulan COD punya Menu Digital & Order otomatis ke WA. Kamu cukup tawarin—<strong>tim kami yang kerjakan teknisnya, hasilnya kita bagi rata 50:50!</strong></p>
+      <div class="row">
+        <a class="btn btn-wa" data-wa>Daftar Jadi Pemasar (Gratis)</a>
+        <a class="btn btn-o" href="#hitung">Simulasi Cuan 50%</a>
+      </div>
+      <div class="trust">
+        <span>✓ Komisi Full 50% per Deal</span>
+        <span>✓ Rp 0 Modal & Tanpa Stok</span>
+        <span>✓ Gak Perlu Jago IT</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- KENAPA GAMPANG LAKU -->
+  <section>
+    <div class="w">
+      <h2>Kenapa Produk Ini Gampang Banget Dijual?</h2>
+      <p class="sub">Pedagang kuliner zaman sekarang capek balas chat satu-satu dan sering salah hitung. Solusi kita langsung kena ke masalah mereka.</p>
+      <div class="g">
+        <div class="c">
+          <div class="ico">💸</div>
+          <h3>Harga Ramah Warung (<span id="h1"></span>)</h3>
+          <p>Sekali bayar untuk selamanya. Pemilik warung gak mikir panjang karena harganya jauh lebih murah dibanding cetak buku menu atau banner baru.</p>
+        </div>
+        <div class="c">
+          <div class="ico">🚫</div>
+          <h3>0% Potongan Komisi</h3>
+          <p>Pedagang paling alergi sama aplikasi yang potong 20% per transaksi. Di WarungKlik, uang masuk 100% ke rekening warung tanpa biaya bulanan.</p>
+        </div>
+        <div class="c">
+          <div class="ico">🛵</div>
+          <h3>Bisa "Di Tempat" & "COD / DO"</h3>
+          <p>Bukan cuma buat kafe! Tukang seblak, nasi goreng, dan bakulan rumahan di grup WA/FB butuh banget fitur order COD otomatis masuk WA.</p>
+        </div>
+        <div class="c">
+          <div class="ico">🤝</div>
+          <h3>Skema Adil Bagi Hasil 50:50</h3>
+          <p>Kamu yang cari pembeli di lapangan/online, tim kami yang bikin web menunya dari nol. Omzet masuk langsung dibagi dua sama rata.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KOMISI -->
+  <section class="alt">
+    <div class="w">
+      <h2>Skema Bagi Hasil 50:50 Buat Kamu</h2>
+      <p class="sub">Tanpa potongan biaya admin atau sistem poin ribet. Tiap 1 warung deal dan lunas, <strong>separuh dari harga jual langsung jadi hak kamu!</strong></p>
+      
+      <div class="split-banner">
+        <div class="split-badge">50% : 50%</div>
+        <div class="split-text">
+          <b>Komisi Terbesar di Kelasnya — Dibagi Sama Rata!</b>
+          <span>Kamu fokus kenalin & closing pembeli, tim kami yang input menu, desain QR, dan urus teknisnya sampai beres.</span>
+        </div>
+      </div>
+
+      <div class="k-grid">
+        <div class="c">
+          <span class="tag">Paling Gampang Masuk</span>
+          <h3 id="n1"></h3>
+          <p class="m">Harga ke warung: <b id="ph1"></b> (Sekali bayar)</p>
+          <div class="k" id="k1"></div>
+          <p class="m">Komisi bersih kamu (<b><span id="pc1"></span>%</b> bagi hasil)</p>
+          <ul class="mini-list">
+            <li>Cocok buat warung makan, angkringan & bakulan COD</li>
+            <li>Hingga 30 menu + Mode Antar (DO/COD)</li>
+            <li>File QR Code siap cetak resolusi tinggi</li>
+          </ul>
+        </div>
+        <div class="c hot">
+          <span class="tag tag-p">⭐ Paling Banyak Dipilih</span>
+          <h3 id="n2"></h3>
+          <p class="m">Harga ke warung: <b id="ph2"></b> (Sekali bayar)</p>
+          <div class="k" id="k2"></div>
+          <p class="m">Komisi bersih kamu (<b><span id="pc2"></span>%</b> bagi hasil)</p>
+          <ul class="mini-list">
+            <li>Cocok buat kafe, kedai minuman & resto ramai</li>
+            <li>Hingga 60 menu, foto zoom & pilihan QRIS/Transfer</li>
+            <li>Desain Stiker QR siap cetak pakai nama warung</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KALKULATOR -->
+  <section id="hitung">
+    <div class="w">
+      <h2>Cek Potensi Uang Jajan Tambahanmu</h2>
+      <p class="sub">Dengan bagi hasil 50%, closing beberapa warung saja hasilnya sudah tembus ratusan ribu hingga jutaan. Geser slider di bawah ini:</p>
+      <div class="calc c">
+        <label for="s1"><span id="l1"></span><span><b id="v1">6</b> warung</span></label>
+        <input type="range" id="s1" min="0" max="30" value="6">
+        <label for="s2"><span id="l2"></span><span><b id="v2">4</b> warung</span></label>
+        <input type="range" id="s2" min="0" max="30" value="4">
+        <div class="tot">
+          <span>Estimasi Komisi 50% Kamu / Bulan</span>
+          <b id="tot"></b>
+        </div>
+        <p class="m" style="margin-top:12px;text-align:center">Simulasi berdasarkan jumlah closing. Makin rajin nawarin sambil jajan atau sebar DM, makin besar hasilnya.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA KERJA -->
+  <section class="alt">
+    <div class="w">
+      <h2>Cara Mainnya Simpel Banget</h2>
+      <p class="sub">Gak perlu ngerti coding, desain, atau setting web. Fokus kamu cuma kenalin dan closing.</p>
+      <ol class="st">
+        <li><b>Daftar Gratis via WA</b><span>Klik tombol daftar, kamu langsung dapat link simulasi menu & bahan promosi siap pakai.</span></li>
+        <li><b>Tawarin ke Pedagang</b><span>Bisa langsung pas lagi jajan/nongkrong, atau kirim DM ke akun IG/TikTok/FB kuliner di kotamu.</span></li>
+        <li><b>Kirim Data Menu</b><span>Kalau pedagang minat, minta daftar menu & harganya lalu kirim ke admin kami dengan namamu.</span></li>
+        <li><b>Admin Bikin, Bagi Hasil 50:50</b><span>Kami kerjakan menunya sampai jadi. Begitu pembeli transfer lunas, 50% langsung ditransfer ke kamu!</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTOH PITCHING -->
+  <section>
+    <div class="w">
+      <h2>Bingung Cara Ngomongnya? Tinggal Copas!</h2>
+      <p class="sub">Contoh kalimat pembuka kalau kamu mau nawarin lewat WhatsApp/DM atau pas lagi nongkrong di warung:</p>
+      <div class="chat-box">
+        <div class="bubble">
+          "Halo Kak, salam kenal! Suka lihat menu <b>[Nama Warung]</b> ramai terus. Boleh kenalin sistem <b>Menu QR & Order WA</b> gak Kak? Jadi pembeli tinggal scan QR atau klik link, pilih menu & varian, nanti total harga + alamat COD otomatis masuk rapi ke WA Kakak. <b>Cuma Rp 149 ribu sekali bayar</b>, tanpa biaya bulanan & 0% potongan. Mau saya kirimkan contoh simulasi menunya di HP biar bisa dicoba klik-klik?"
+        </div>
+      </div>
+      <p class="copy-note">💡 Begitu pedagang coba klik simulasi menunya di HP mereka sendiri, biasanya mereka langsung tertarik!</p>
+    </div>
+  </section>
+
+  <!-- FASILITAS PEMASAR -->
+  <section class="alt">
+    <div class="w">
+      <h2>Senjata yang Kamu Dapat Setelah Daftar</h2>
+      <p class="sub">Kamu gak dilepas sendirian. Semua amunisi jualan sudah kami siapkan.</p>
+      <ul class="ck">
+        <li><b>Link Demo Interaktif:</b> Tunjukkan langsung di HP pembeli cara klik tombol + / − dan format pesan WA otomatisnya.</li>
+        <li><b>Bank Skrip Chat & DM:</b> Template pesan untuk nawarin ke warung makan, es teh/kopi, sampai bakulan COD di Facebook.</li>
+        <li><b>Panduan Jawab Keberatan:</b> Cara santai menjawab kalau pedagang bilang <i>"Gak ngerti teknologi"</i> atau <i>"Nanti dulu"</i>.</li>
+        <li><b>Support Admin Fast-Response:</b> Pedagang tanya hal teknis? Lempar ke kami, biar tim kami yang bantu jelaskan.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="w">
+      <h2>Yang Sering Ditanyakan Calon Pemasar</h2>
+      <p class="sub"></p>
+      <details><summary>Beneran bagi hasil 50:50 tanpa potongan tersembunyi?</summary><p>Betul! Dari harga paket Rp 149.000 kamu dapat penuh Rp 74.500, dan dari paket Rp 199.000 kamu dapat penuh Rp 99.500. Tim kami yang menanggung biaya server, pembuatan halaman, hingga desain QR-nya.</p></details>
+      <details><summary>Beneran gratis tanpa uang pendaftaran atau deposit?</summary><p>100% gratis. Kamu gak perlu keluar uang sepeser pun, gak ada target wajib bulanan, dan gak ada sistem tahan dana.</p></details>
+      <details><summary>Kapan komisi 50% saya ditransfer?</summary><p>Komisi langsung ditransfer maksimal 1x24 jam setelah pembeli melakukan pembayaran lunas ke rekening resmi WarungKlik.</p></details>
+      <details><summary>Boleh nawarin ke luar kota secara online?</summary><p>Boleh banget! Karena seluruh proses mulai dari kirim daftar menu sampai serah terima link & file QR Code dilakukan 100% secara online lewat WhatsApp.</p></details>
+    </div>
+  </section>
+
+  <!-- CTA AKHIR -->
+  <section class="cta">
+    <div class="w">
+      <h2>Mumpung Belum Banyak yang Tahu di Kotamu!</h2>
+      <p class="sub">Ribuan warung, angkringan, dan penjual makanan COD butuh solusi ini. Ambil peluang bagi hasil 50:50 ini sekarang sebelum disambar pemasar lain.</p>
+      <a class="btn btn-wa" data-wa>Daftar Pemasar via WhatsApp Sekarang</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w"><b>WarungKlik</b> — Program Kemitraan Pemasar Bagi Hasil 50:50 oleh TeraWeb.id</div>
+</footer>
+
+<script>
+(function () {
+  // ===== Pengaturan Harga & Komisi (Skema 50:50) =====
+  var C = {
+    brand: "WarungKlik",
+    wa: "085227272999",
+    p1: { n: "Paket Warung Sat-Set", h: 149000, k: 74500 },
+    p2: { n: "Paket Juragan Lengkap + Stiker QR", h: 199000, k: 99500 }
+  };
+  // ====================================================
+
+  function rp(n) { return "Rp " + Math.round(n).toLocaleString("id-ID"); }
+  function $(id) { return document.getElementById(id); }
+
+  var wa = String(C.wa).replace(/\D/g, "");
+  if (wa.charAt(0) === "0") wa = "62" + wa.slice(1);
+  var msg = "Halo Admin " + C.brand + ", saya mau daftar jadi pemasar (bagi hasil 50:50).\n\nNama: \nDomisili (Kota/Kecamatan): \nRencana promosi (Offline/Online): ";
+  var link = "https://wa.me/" + wa + "?text=" + encodeURIComponent(msg);
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-wa]"), function (a) {
+    a.href = link;
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  $("h1").textContent = rp(C.p1.h);
+  [["1", C.p1], ["2", C.p2]].forEach(function (x) {
+    var i = x[0], p = x[1];
+    $("n" + i).textContent = p.n;
+    $("ph" + i).textContent = rp(p.h);
+    $("k" + i).textContent = rp(p.k);
+    $("pc" + i).textContent = Math.round(p.k / p.h * 100);
+    $("l" + i).textContent = p.n + " (komisi " + rp(p.k) + ")";
+  });
+
+  function calc() {
+    var a = +$("s1").value, b = +$("s2").value;
+    $("v1").textContent = a;
+    $("v2").textContent = b;
+    $("tot").textContent = rp(a * C.p1.k + b * C.p2.k);
+  }
+  $("s1").addEventListener("input", calc);
+  $("s2").addEventListener("input", calc);
+  calc();
+})();
+</script>
+</body>
+</html>
