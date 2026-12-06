@@ -198,17 +198,17 @@ footer{padding:28px 0;text-align:center;color:var(--mut);font-size:.85rem}
   <section id="hitung">
     <div class="w">
       <h2>Cek Potensi Uang Jajan Tambahanmu</h2>
-      <p class="sub">Dengan bagi hasil 50%, closing beberapa warung saja hasilnya sudah tembus ratusan ribu hingga jutaan. Geser slider di bawah ini:</p>
+      <p class="sub">Dengan bagi hasil 50%, closing beberapa warung per hari saja, hasilnya dalam sebulan sudah kerasa banget. Geser slider di bawah ini:</p>
       <div class="calc c">
-        <label for="s1"><span id="l1"></span><span><b id="v1">6</b> warung</span></label>
-        <input type="range" id="s1" min="0" max="30" value="6">
-        <label for="s2"><span id="l2"></span><span><b id="v2">4</b> warung</span></label>
-        <input type="range" id="s2" min="0" max="30" value="4">
+        <label for="s1"><span id="l1"></span><span><b id="v1">2</b> warung/hari</span></label>
+        <input type="range" id="s1" min="0" max="5" value="2">
+        <label for="s2"><span id="l2"></span><span><b id="v2">1</b> warung/hari</span></label>
+        <input type="range" id="s2" min="0" max="5" value="1">
         <div class="tot">
           <span>Estimasi Komisi 50% Kamu / Bulan</span>
           <b id="tot"></b>
         </div>
-        <p class="m" style="margin-top:12px;text-align:center">Simulasi berdasarkan jumlah closing. Makin rajin nawarin sambil jajan atau sebar DM, makin besar hasilnya.</p>
+        <p class="m" style="margin-top:12px;text-align:center">Simulasi berdasarkan jumlah closing per hari, dihitung selama 30 hari. Makin rajin nawarin sambil jajan atau sebar DM, makin besar hasilnya.</p>
       </div>
     </div>
   </section>
@@ -320,7 +320,7 @@ footer{padding:28px 0;text-align:center;color:var(--mut);font-size:.85rem}
     var a = +$("s1").value, b = +$("s2").value;
     $("v1").textContent = a;
     $("v2").textContent = b;
-    $("tot").textContent = rp(a * C.p1.k + b * C.p2.k);
+    $("tot").textContent = rp((a * C.p1.k + b * C.p2.k) * 30);
   }
   $("s1").addEventListener("input", calc);
   $("s2").addEventListener("input", calc);

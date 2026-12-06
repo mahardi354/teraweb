@@ -55,7 +55,11 @@ footer{padding:0 0 40px;color:var(--mute);font-size:.88rem;text-align:center}
       ["Rekrutmen Marketer Menu QR 99-149", "/marketer-1.html"],
       ["Rekrutmen Marketer Menu QR 149-199", "/marketer-2.html"],
       ["Skrip Marketer Menu QR 99-149", "/skrip-marketer-warungklik-1.html"],
-      ["Skrip Marketer Menu QR 149-199", "/skrip-marketer-warungklik-2.html"]
+      ["Skrip Marketer Menu QR 149-199", "/skrip-marketer-warungklik-2.html"],
+      ["Presentasi QR Menu 1", "https://docs.google.com/presentation/d/18UKbByBJPcVRa7CpN1HPsKtb-F472NaFOat_bxDxqkg/present?slide=id.p1"],
+      ["Presentasi QR Menu 2", "https://docs.google.com/presentation/d/18uyuxPmW_RIcBnPkfo4_vQ8OFOTDFvOwTh7WoV4RN_c/present?slide=id.p1"],
+      ["Presentasi Marketer QR Menu 1", "https://docs.google.com/presentation/d/1NSxcA67hrlX17h6ARjiwVEQAc3-MhCkUsFlDzbzjZlE/present?slide=id.p2"],
+      ["Presentasi Marketer QR Menu 2", "https://docs.google.com/presentation/d/1_8EbI8TCHXpkEWvxiv3gcUhoD6PON9wOA7hvaz2JACo/present?slide=id.p1"]
     ]},
     { h: "Katalog QR", items: [
       ["Penawaran Katalog QR 99-149", "/katalog-qr-1.html"],
@@ -99,9 +103,11 @@ footer{padding:0 0 40px;color:var(--mute);font-size:.88rem;text-align:center}
     var h = el("h2", null, g.h); h.id = id; toc.appendChild(h);
     var ul = el("ul");
     g.items.forEach(function (it) {
-      var url = BASE + it[1];
+      var abs = /^https?:\/\//.test(it[1]);
+      var url = abs ? it[1] : BASE + it[1];
+      var label = abs ? it[1].replace(/^https?:\/\//, "").split("/").slice(0, 2).join("/") : "teraweb.id" + it[1];
       var li = el("li"), t = el("div", "t");
-      t.appendChild(el("b", null, it[0])); t.appendChild(el("span", null, "teraweb.id" + it[1]));
+      t.appendChild(el("b", null, it[0])); t.appendChild(el("span", null, label));
       var act = el("div", "a");
       var open = el("a", null, "Buka"); open.href = url; open.target = "_blank"; open.rel = "noopener";
       var btn = el("button", null, "Salin link"); btn.type = "button";
