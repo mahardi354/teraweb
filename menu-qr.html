@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WarungKlik — Jasa Menu QR &amp; Pesan Otomatis ke WhatsApp</title>
-  <meta name="description" content="Terima orderan warung &amp; COD/DO makin sat-set cuma modal 1 QR Code. Pembeli tinggal klik menu, total harga otomatis, langsung masuk rapi ke WhatsApp tanpa install aplikasi.">
+  <meta name="description" content="Terima orderan warung &amp; COD/DO makin sat-set cuma modal 1 QR Code. Pembeli tinggal klik menu, total harga otomatis, langsung masuk rapi ke WhatsApp tanpa install aplikasi. Tanpa DP, bayar setelah jadi.">
   <meta name="theme-color" content="#0f6e6a">
   <meta property="og:title" content="WarungKlik — Menu QR &amp; Order Otomatis ke WhatsApp">
   <meta property="og:description" content="Pembeli scan QR, pilih menu &amp; varian, total otomatis, pesanan makan di tempat maupun COD/DO langsung terkirim ke WA.">
@@ -278,7 +278,7 @@
     .hero-desc {
       font-size: 1.06rem;
       color: var(--ink-muted);
-      margin-bottom: 26px;
+      margin-bottom: 22px;
       max-width: 56ch;
     }
 
@@ -844,7 +844,7 @@
     }
 
     details.faq-item[open] summary::after {
-      content: "2";
+      content: "\2212";
     }
 
     details.faq-item p {
@@ -965,7 +965,6 @@
       justify-content: flex-end;
     }
 
-
     /* ==========================================================================
        MOCKUP HP CONTOH HASIL (latar transparan)
        ========================================================================== */
@@ -1009,27 +1008,277 @@
       .shot:nth-child(2) { margin-top: 20px; }
     }
 
+    /* Gambar mockup & QR bisa diklik */
+    a.img-link { display: block; cursor: pointer; text-decoration: none; transition: transform .2s ease; }
+    a.img-link:hover { transform: translateY(-4px); }
+    a.img-link:focus-visible { outline: 3px solid var(--brand, #0f766e); outline-offset: 4px; border-radius: 14px; }
+
+    .click-hint { margin: 22px auto 0; max-width: 560px; text-align: center; font-size: 0.9rem; color: var(--ink-muted); }
+
+    /* Kartu QR contoh */
+    .qr-block { margin-top: 56px; padding-top: 44px; border-top: 1px dashed var(--line); text-align: center; }
+    .qr-title { margin: 0 0 8px; font-size: clamp(1.2rem, 2.4vw, 1.5rem); line-height: 1.3; color: var(--ink); }
+    .qr-sub { margin: 0 auto 28px; max-width: 560px; color: var(--ink-muted); font-size: 0.98rem; }
+    .qr-cards { display: flex; justify-content: center; align-items: flex-start; gap: clamp(16px, 4vw, 40px); }
+    .qr-card { margin: 0; flex: 0 1 240px; }
+    .qr-card img {
+      display: block; width: 100%; height: auto; border-radius: 14px;
+      border: 1px solid var(--line); box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+    }
+    .qr-card figcaption { margin-top: 12px; font-size: 0.9rem; color: var(--ink-muted); }
+    .qr-card figcaption strong { display: block; color: var(--ink); font-size: 0.96rem; }
+
+    /* ==========================================================================
+       GARANSI: TANPA DP, BAYAR SETELAH JADI
+       ========================================================================== */
+    .hero-guarantee {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+      border: 1.5px dashed var(--primary);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      max-width: 520px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-guarantee svg {
+      flex: none;
+      color: var(--primary);
+    }
+
+    .hero-guarantee strong {
+      display: block;
+      font-size: 0.98rem;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .hero-guarantee small {
+      display: block;
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+      margin-top: 2px;
+    }
+
+    .guarantee {
+      position: relative;
+      overflow: hidden;
+      padding: 72px 0;
+      color: #ffffff;
+      background:
+        radial-gradient(circle at 90% 0%, rgba(233, 164, 0, 0.22), transparent 42%),
+        linear-gradient(135deg, #0f6e6a, #083f3d);
+    }
+
+    .g-head {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 38px;
+    }
+
+    .g-eyebrow {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffd25e;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .g-head h2 {
+      font-size: clamp(1.9rem, 4.6vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+    }
+
+    .g-head h2 span {
+      display: block;
+      color: #ffc933;
+    }
+
+    .g-head p {
+      font-size: 1.06rem;
+      opacity: 0.93;
+      margin: 0 auto;
+      max-width: 62ch;
+    }
+
+    .g-flow {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+
+    .g-step {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+    }
+
+    .g-step.final {
+      background: #ffffff;
+      color: var(--ink);
+      border-color: #ffffff;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .g-num {
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      opacity: 0.75;
+      margin-bottom: 6px;
+    }
+
+    .g-step h3 {
+      font-size: 1.15rem;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .g-step p {
+      font-size: 0.94rem;
+      margin: 0 0 16px;
+      opacity: 0.92;
+    }
+
+    .g-step.final p {
+      color: var(--ink-muted);
+      opacity: 1;
+    }
+
+    .g-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #ffffff;
+      font-size: 0.86rem;
+      font-weight: 800;
+      padding: 5px 14px;
+      border-radius: 999px;
+    }
+
+    .g-step.final .g-tag {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .g-pills {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .g-pills li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-weight: 700;
+      font-size: 0.93rem;
+      line-height: 1.3;
+    }
+
+    .g-pills li::before {
+      content: "\2713";
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #ffc933;
+      color: var(--accent-ink);
+      font-size: 0.8rem;
+      font-weight: 900;
+    }
+
+    .g-punch {
+      max-width: 760px;
+      margin: 0 auto 26px;
+      padding: 4px 0 4px 18px;
+      border-left: 4px solid #ffc933;
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .g-cta {
+      text-align: center;
+    }
+
+    .pay-later {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      background: #eaf6ee;
+      color: #11693a;
+      border: 1px solid #bfe3cc;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin: -10px 0 18px;
+    }
+
+    @media (max-width: 880px) {
+      .g-flow { grid-template-columns: 1fr; }
+      .g-pills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-guarantee { margin-left: auto; margin-right: auto; text-align: left; }
+    }
+
+    @media (max-width: 520px) {
+      .guarantee { padding: 52px 0; }
+      .g-pills { grid-template-columns: 1fr; }
+    }
 
 
-  /* Gambar mockup & QR bisa diklik */
-  a.img-link { display: block; cursor: pointer; text-decoration: none; transition: transform .2s ease; }
-  a.img-link:hover { transform: translateY(-4px); }
-  a.img-link:focus-visible { outline: 3px solid var(--brand, #0f766e); outline-offset: 4px; border-radius: 14px; }
+    /* ==========================================================================
+       SECTION: SELANGKAH DI DEPAN (NILAI TAMBAH)
+       ========================================================================== */
+    .edge {
+      background: var(--primary-soft);
+      border-top: 1px solid #cfe5e3;
+      border-bottom: 1px solid #cfe5e3;
+    }
 
-  .click-hint { margin: 22px auto 0; max-width: 560px; text-align: center; font-size: 0.9rem; color: var(--ink-muted); }
+    .edge .feat-card {
+      border-color: #cfe5e3;
+    }
 
-  /* Kartu QR contoh */
-  .qr-block { margin-top: 56px; padding-top: 44px; border-top: 1px dashed var(--line); text-align: center; }
-  .qr-title { margin: 0 0 8px; font-size: clamp(1.2rem, 2.4vw, 1.5rem); line-height: 1.3; color: var(--ink); }
-  .qr-sub { margin: 0 auto 28px; max-width: 560px; color: var(--ink-muted); font-size: 0.98rem; }
-  .qr-cards { display: flex; justify-content: center; align-items: flex-start; gap: clamp(16px, 4vw, 40px); }
-  .qr-card { margin: 0; flex: 0 1 240px; }
-  .qr-card img {
-    display: block; width: 100%; height: auto; border-radius: 14px;
-    border: 1px solid var(--line); box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
-  }
-  .qr-card figcaption { margin-top: 12px; font-size: 0.9rem; color: var(--ink-muted); }
-  .qr-card figcaption strong { display: block; color: var(--ink); font-size: 0.96rem; }
+    .edge .feat-icon {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .edge-foot {
+      max-width: 700px;
+      margin: 30px auto 0;
+      text-align: center;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
 
     /* ==========================================================================
        RESPONSIVE BREAKPOINTS
@@ -1107,12 +1356,19 @@
           </div>
           <h1>Terima Orderan &amp; <span>COD</span> Makin Sat-Set Cuma Modal 1 QR Code—Total Otomatis, Langsung Masuk WA!</h1>
           <p class="hero-desc">
-            Gak perlu lagi capek balas chat <em>"Menu apa aja, Kak?"</em> atau salah hitung totalan pas lagi ramai. Cukup bagikan <strong>1 QR Code</strong> atau link, pembeli tinggal klik menu, total harga terhitung otomatis, dan pesanan makan di tempat maupun <strong>Antar (COD/DO)</strong> langsung terkirim rapi ke WhatsApp kamu.
+            Gak perlu lagi capek balas chat <em>"Menu apa aja, Kak?"</em> atau salah hitung totalan pas lagi ramai. Cukup bagikan <strong>1 QR Code</strong> atau link ke meja maupun grup WA sekitar—jangkauan order makin luas, pembeli lebih nyaman pilih menu sendiri, total harga terhitung otomatis, dan pesanan makan di tempat maupun <strong>Antar (COD/DO)</strong> langsung terkirim rapi ke WhatsApp kamu.
           </p>
+          <div class="hero-guarantee">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+            <div>
+              <strong>Tanpa DP &mdash; Menu jadi &amp; cek dulu, baru bayar!</strong>
+              <small>0% risiko penipuan: belum dikerjakan atau belum selesai, kamu tidak bayar sepeser pun.</small>
+            </div>
+          </div>
           <div class="hero-actions">
-            <a href="#paket" class="btn btn-primary" id="hero-wa-btn">
+            <a href="#garansi" class="btn btn-primary" id="hero-wa-btn">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              Pesan Sekarang via WA
+              Pesan Tanpa DP via WA
             </a>
             <a href="#demo-hp" class="btn btn-outline" id="hero-demo-btn">Coba Simulasi Menu</a>
           </div>
@@ -1174,7 +1430,7 @@
             <figcaption><strong>RM. Margasari</strong>Rumah makan</figcaption>
           </figure>
         </div>
-<p class="click-hint">&#128070; Klik gambar HP di atas untuk melihat tampilan menu yang sebenarnya.</p>
+        <p class="click-hint">&#128070; Klik gambar HP di atas untuk melihat tampilan menu yang sebenarnya.</p>
         <div class="qr-block">
           <h3 class="qr-title">Plus Kartu QR Siap Cetak untuk Tiap Meja</h3>
           <p class="qr-sub">Pembeli tinggal scan, menu langsung terbuka. Cukup cetak sekali, harga berubah pun QR tetap sama.</p>
@@ -1188,7 +1444,7 @@
               <figcaption><strong>RM. Margasari</strong>Kartu QR meja</figcaption>
             </figure>
           </div>
-<p class="click-hint">&#128070; Klik kartu QR untuk membuka menu yang sebenarnya, sama seperti saat pembeli scan.</p>
+          <p class="click-hint">&#128070; Klik kartu QR untuk membuka menu yang sebenarnya, sama seperti saat pembeli scan.</p>
         </div>
       </div>
     </section>
@@ -1199,7 +1455,7 @@
         <div class="section-head">
           <span class="eyebrow">Masalah Sehari-Hari di Warung</span>
           <h2>Sering Ngalamin Hal Ini Pas Jualan Lagi Ramai atau Hujan?</h2>
-          <p>Pelanggan makin suka yang serba cepat lewat HP. Jangan sampai orderan kabur gara-gara catat pesanan yang masih ribet.</p>
+          <p>Pelanggan makin suka yang serba cepat lewat HP. Tampil lebih rapi dan praktis bikin pembeli lebih senang, orderan luar/COD makin gampang masuk, dan pelanggan gak kabur gara-gara catat pesanan yang ribet.</p>
         </div>
         <div class="grid-2">
           <div class="pain-card">
@@ -1325,6 +1581,41 @@
       </div>
     </section>
 
+    <!-- 5b. SELANGKAH DI DEPAN (NILAI TAMBAH) -->
+    <section class="section edge" id="keunggulan">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nilai Tambah</span>
+          <h2>Bukan Cuma Rapi, Warungmu Jadi Selangkah di Depan</h2>
+          <p>Menu QR bukan sekadar pengganti kertas. Ini cara supaya warungmu lebih mudah dijangkau pelanggan luar, lebih nyaman dipakai pembeli, dan tampil lebih siap.</p>
+        </div>
+        <div class="grid-3">
+          <div class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+            </div>
+            <h3>Promosi &amp; Order COD Makin Luas</h3>
+            <p>Satu link bisa dibagikan ke status WA, grup warga/kost sekitar, bio Instagram, Google Maps, sampai spanduk. Pelanggan di rumah pun gampang lihat menu dan langsung pesan antar (COD/DO).</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Pembeli Lebih Nyaman, Makin Mudah Balik Lagi</h3>
+            <p>Pembeli bisa cek foto menu yang jelas, pilih varian/level sendiri, lihat total harga otomatis, dan tidak perlu antre atau menunggu balasan chat. Pengalaman yang nyaman bikin pelanggan lebih betah repeat order.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <h3>Tampil Lebih Modern &amp; Siap</h3>
+            <p>Saat daftar menu lain masih berupa foto buram lewat chat, warungmu sudah punya menu digital rapi yang tinggal scan lalu pesan—terlihat lebih profesional dan selangkah lebih maju.</p>
+          </div>
+        </div>
+        <p class="edge-foot">Yang lain masih catat manual. Warungmu sudah sat-set.</p>
+      </div>
+    </section>
+
     <!-- 6. COMPARISON TABLE -->
     <section class="section">
       <div class="container">
@@ -1368,8 +1659,58 @@
                 <td>Tanpa komisi, tapi rekap manual</td>
                 <td class="highlight-col">&#10003; 100% tanpa potongan komisi &amp; format rapi</td>
               </tr>
+              <tr>
+                <td><strong>Kesan Usaha &amp; Kenyamanan Pembeli</strong></td>
+                <td>Terlihat seadanya &amp; pembeli harus tanya/ketik manual</td>
+                <td class="highlight-col">&#10003; Lebih modern, selangkah lebih maju &amp; pembeli lebih nyaman</td>
+              </tr>
             </tbody>
           </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6b. GARANSI: TANPA DP, BAYAR SETELAH JADI -->
+    <section class="guarantee" id="garansi">
+      <div class="container">
+        <div class="g-head">
+          <span class="g-eyebrow">Garansi Anti Tipu-Tipu</span>
+          <h2>Ada Barang, Baru Ada Uang.<span>Kami Kerja Dulu, Kamu Bayar Belakangan.</span></h2>
+          <p>Kapok sama jasa online yang minta DP lalu menghilang? Di sini dibalik. Menu dan QR warungmu kami kerjakan sampai jadi, kamu cek sendiri hasilnya di HP, baru kamu bayar. <strong>0% risiko penipuan!</strong></p>
+        </div>
+
+        <div class="g-flow">
+          <div class="g-step">
+            <div class="g-num">Langkah 1</div>
+            <h3>Kirim Daftar Menu</h3>
+            <p>Kirim nama warung, menu, dan harga lewat WhatsApp. Tidak ada transfer di awal, tidak ada formulir ribet.</p>
+            <span class="g-tag">Kamu bayar: Rp 0</span>
+          </div>
+          <div class="g-step">
+            <div class="g-num">Langkah 2</div>
+            <h3>Kami Kerjakan Sampai Jadi</h3>
+            <p>Kami input menu, rapikan tampilan, dan siapkan QR-nya. Selama belum dikerjakan atau belum selesai, tidak ada tagihan apa pun.</p>
+            <span class="g-tag">Tanpa DP: Rp 0</span>
+          </div>
+          <div class="g-step final">
+            <div class="g-num">Langkah 3</div>
+            <h3>Cek Hasilnya, Baru Bayar</h3>
+            <p>Menu sudah bisa kamu buka dan coba sendiri di HP. Sudah sreg? Baru lakukan pembayaran. Ada barang, ada uang.</p>
+            <span class="g-tag">Bayar setelah jadi</span>
+          </div>
+        </div>
+
+        <ul class="g-pills">
+          <li>Tanpa DP</li>
+          <li>Belum dikerjakan, tidak bayar</li>
+          <li>Belum selesai, tidak bayar</li>
+          <li>Bebas risiko penipuan</li>
+        </ul>
+
+        <p class="g-punch">Yang menanggung risiko itu kami, bukan kamu. Kerja dulu, hasil di depan mata, baru kamu bayar.</p>
+
+        <div class="g-cta">
+          <button type="button" class="btn btn-primary" id="garansi-wa-btn">Mulai Sekarang, Bayar Nanti Setelah Jadi</button>
         </div>
       </div>
     </section>
@@ -1378,9 +1719,9 @@
     <section class="section section-alt" id="paket">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Investasi Sekali Bayar</span>
+          <span class="eyebrow">Sekali Bayar, Setelah Jadi</span>
           <h2>Pilih Paket Terima Beres untuk Warungmu</h2>
-          <p>Kamu tinggal kirim daftar menu lewat WhatsApp—kami yang input, rapikan tampilan, dan siapkan QR-nya sampai siap pakai bertahun-tahun.</p>
+          <p>Kamu tinggal kirim daftar menu lewat WhatsApp—kami yang input, rapikan tampilan, dan siapkan QR-nya sampai siap pakai bertahun-tahun. <strong>Tanpa DP: bayar baru setelah semuanya jadi.</strong></p>
         </div>
         <div class="pricing-grid">
           <!-- Paket Warung Sat-Set -->
@@ -1391,6 +1732,7 @@
             <div class="price-val" data-bind="priceHemat">Rp 149.000</div>
             <p class="price-promo" data-bind="promoNote">Harga promo saat ini, bisa berubah sewaktu-waktu.</p>
             <div class="price-note">Sekali bayar &bull; Tanpa biaya bulanan &bull; Tanpa komisi per transaksi</div>
+            <span class="pay-later">&#128737; Tanpa DP &bull; Bayar setelah menu jadi</span>
             <ul class="price-list">
               <li><span class="check-ico">&#10003;</span> Pembuatan halaman menu digital (hingga 30 menu)</li>
               <li><span class="check-ico">&#10003;</span> Keranjang pesanan &amp; hitung total otomatis ke WA</li>
@@ -1399,7 +1741,7 @@
               <li><span class="check-ico">&#10003;</span> File gambar QR Code siap cetak (PNG resolusi tinggi)</li>
               <li><span class="check-ico">&#10003;</span> Gratis 1x revisi / update daftar menu</li>
             </ul>
-            <button type="button" class="btn btn-outline" data-order-pkg="Paket Warung Sat-Set">Pilih Paket Sat-Set via WA</button>
+            <button type="button" class="btn btn-outline" data-order-pkg="Paket Warung Sat-Set">Buat Paket Sat-Set (Tanpa DP)</button>
           </div>
 
           <!-- Paket Juragan Lengkap -->
@@ -1411,6 +1753,7 @@
             <div class="price-val" data-bind="priceLengkap">Rp 199.000</div>
             <p class="price-promo" data-bind="promoNote">Harga promo saat ini, bisa berubah sewaktu-waktu.</p>
             <div class="price-note">Sekali bayar &bull; Tanpa biaya bulanan &bull; Tanpa komisi per transaksi</div>
+            <span class="pay-later">&#128737; Tanpa DP &bull; Bayar setelah menu jadi</span>
             <ul class="price-list">
               <li><span class="check-ico">&#10003;</span> Semua fasilitas Paket Sat-Set (hingga 60 menu + varian/level)</li>
               <li><span class="check-ico">&#10003;</span> <strong>Catatan per item</strong> di keranjang (contoh: &quot;tanpa pedas&quot;)</li>
@@ -1421,7 +1764,7 @@
               <li><span class="check-ico">&#10003;</span> Desain QR Code siap cetak pakai nama warung + opsi Google Sheets</li>
               <li><span class="check-ico">&#10003;</span> <strong>Gratis 3x update harga / menu</strong> &amp; bantuan teknis prioritas</li>
             </ul>
-            <button type="button" class="btn btn-primary" data-order-pkg="Paket Juragan Lengkap + Stiker QR">Pesan Paket Juragan via WA</button>
+            <button type="button" class="btn btn-primary" data-order-pkg="Paket Juragan Lengkap + Stiker QR">Buat Paket Juragan (Tanpa DP)</button>
           </div>
         </div>
       </div>
@@ -1436,6 +1779,14 @@
         </div>
         <div class="faq-list">
           <details class="faq-item" open>
+            <summary>Apakah harus bayar DP dulu?</summary>
+            <p>Tidak. <strong>Tanpa DP sama sekali.</strong> Kamu kirim daftar menu, kami kerjakan sampai jadi, dan pembayaran baru dilakukan setelah hasilnya selesai dan kamu cek sendiri di HP. Prinsipnya ada barang, ada uang.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Kalau belum selesai atau belum dikerjakan, apakah saya tetap harus bayar?</summary>
+            <p>Tidak. Selama pekerjaan belum dikerjakan atau belum selesai, kamu tidak perlu bayar apa pun. Karena kamu tidak membayar di depan, tidak ada uang yang bisa hilang, jadi <strong>0% risiko penipuan</strong>.</p>
+          </details>
+          <details class="faq-item">
             <summary>Apakah pembeli harus download aplikasi dulu untuk pesan?</summary>
             <p>Tidak perlu sama sekali. Pembeli cukup arahkan kamera HP ke QR Code atau klik link menu, halaman langsung terbuka di browser HP dengan ringan.</p>
           </details>
@@ -1460,9 +1811,9 @@
       <div class="container">
         <div class="cta-box">
           <h2>Siap Bikin Orderan Warung &amp; COD-mu Makin Rapi Hari Ini?</h2>
-          <p>Kirim daftar menumu lewat WhatsApp sekarang—dalam waktu singkat menu digital dan QR code warungmu langsung siap dibagikan ke pelanggan!</p>
+          <p>Kirim daftar menumu lewat WhatsApp sekarang. Kami kerjakan dulu, kamu bayar setelah jadi. Tanpa DP, tanpa risiko, dan menu digital serta QR code warungmu siap dibagikan ke pelanggan!</p>
           <div class="cta-btns">
-            <button type="button" class="btn btn-primary" id="final-wa-btn">Konsultasi &amp; Buat Menu via WhatsApp</button>
+            <button type="button" class="btn btn-primary" id="final-wa-btn">Kirim Daftar Menu via WA (Tanpa DP)</button>
             <a href="#demo-hp" class="btn btn-white-outline">Coba Simulasi Menu Lagi</a>
           </div>
         </div>
@@ -1485,7 +1836,7 @@
       <div class="wa-bubble" id="wa-preview-text"></div>
       <div class="modal-actions">
         <button type="button" class="btn btn-outline btn-sm" id="modal-close">Tutup</button>
-        <button type="button" class="btn btn-teal btn-sm" id="modal-order-now">Bikin yang Seperti Ini</button>
+        <button type="button" class="btn btn-teal btn-sm" id="modal-order-now">Bikin Tanpa DP Sekarang</button>
       </div>
     </div>
   </div>
@@ -1548,22 +1899,26 @@
 
       document.getElementById("nav-wa-btn").addEventListener("click", function (e) {
         e.preventDefault();
-        openWaChat("Halo Admin " + CONFIG.brandName + ", saya tertarik tanya-tanya soal pembuatan Menu QR & Order WA untuk usaha kuliner saya.");
+        openWaChat("Halo Admin " + CONFIG.brandName + ", saya tertarik tanya-tanya soal pembuatan Menu QR & Order WA (yang tanpa DP) untuk usaha kuliner saya.");
       });
 
       document.getElementById("hero-wa-btn").addEventListener("click", function (e) {
         e.preventDefault();
-        openWaChat("Halo Admin " + CONFIG.brandName + ", saya mau bikin Menu QR & Order otomatis ke WhatsApp untuk warung/kedai saya.");
+        openWaChat("Halo Admin " + CONFIG.brandName + ", saya mau bikin Menu QR & Order otomatis ke WhatsApp (tanpa DP, bayar setelah jadi) untuk warung/kedai saya.");
+      });
+
+      document.getElementById("garansi-wa-btn").addEventListener("click", function () {
+        openWaChat("Halo Admin " + CONFIG.brandName + ", saya mau mulai bikin Menu QR & Order WA. Betul ya, tanpa DP dan saya bayar setelah menunya jadi?");
       });
 
       document.getElementById("final-wa-btn").addEventListener("click", function () {
-        openWaChat("Halo Admin " + CONFIG.brandName + ", saya mau konsultasi pembuatan Menu QR & Order WA untuk usaha saya.");
+        openWaChat("Halo Admin " + CONFIG.brandName + ", saya mau kirim daftar menu untuk dibuatkan Menu QR & Order WA (tanpa DP, bayar setelah jadi).");
       });
 
       document.querySelectorAll("[data-order-pkg]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var pkg = btn.getAttribute("data-order-pkg");
-          openWaChat("Halo Admin " + CONFIG.brandName + ", saya mau pesan *" + pkg + "* untuk pembuatan Menu QR & Order WhatsApp warung saya.");
+          openWaChat("Halo Admin " + CONFIG.brandName + ", saya mau pesan *" + pkg + "* untuk pembuatan Menu QR & Order WhatsApp warung saya. Sesuai sistemnya, tanpa DP dan bayar setelah jadi ya.");
         });
       });
 
@@ -1684,7 +2039,7 @@
 
       document.getElementById("modal-order-now").addEventListener("click", function () {
         modal.hidden = true;
-        openWaChat("Halo Admin " + CONFIG.brandName + ", saya sudah coba simulasi demonya dan tertarik bikin Menu QR & Order WA untuk warung saya.");
+        openWaChat("Halo Admin " + CONFIG.brandName + ", saya sudah coba simulasi demonya dan tertarik bikin Menu QR & Order WA (tanpa DP) untuk warung saya.");
       });
 
       renderSimulator();

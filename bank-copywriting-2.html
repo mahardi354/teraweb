@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bank Copywriting WarungKlik — Siap Copas</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --accent-soft: #fff7ed;
+      --ok: #15803d;
+      --ok-soft: #f0fdf4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      min-width: 0;
+      flex: 1 1 260px;
+    }
+
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .copy-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .copy-btn.copied {
+      background: var(--ok-soft);
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+
+    pre.copy-box {
+      margin: 0;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+      line-height: 1.58;
+      background: #f8fafc;
+      border: 1px solid #eef2f6;
+      border-radius: 10px;
+      padding: 14px;
+      color: #1e293b;
+    }
+
+    .note {
+      margin: 10px 0 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 18px 12px 56px;
+      }
+
+      .card {
+        padding: 16px;
+      }
+
+      .copy-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Bank Copywriting WarungKlik</h1>
+      <p class="subtitle">Klik tombol <strong>Salin Teks</strong> lalu paste langsung ke Facebook, Marketplace, atau Instagram. Ganti bagian <code>[Nomor WA]</code> dan <code>[Link Web]</code> sebelum posting.</p>
+    </header>
+
+    <div class="toolbar" role="tablist" aria-label="Filter Platform">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="fb">Facebook</button>
+      <button class="filter-btn" data-filter="mp">FB Marketplace</button>
+      <button class="filter-btn" data-filter="ig">Instagram</button>
+    </div>
+
+    <!-- FB 1 -->
+    <section class="card" data-category="fb">
+      <div class="card-header">
+        <div class="card-meta">
+          <span class="badge">Facebook • Opsi A</span>
+          <h2 class="card-title">Sudut Pandang Orderan Kabur Pas Ramai</h2>
+        </div>
+        <button class="copy-btn" type="button">Salin Teks</button>
+      </div>
+      <pre class="copy-box">Jualan lagi ramai, eh orderan malah kabur gara-gara kelamaan balas chat "Menu apa aja, Kak?" 😭
+
+Pernah ngalamin pas lagi sibuk masak atau bungkus pesanan, WA bunyi terus tapi isinya cuma nanya daftar menu, nanya harga, atau kirim alamat COD setengah-setengah? Giliran dibalas, pembelinya sudah jajan di tempat lain.
+
+Belum lagi kalau pesanan banyak pakai request level pedas atau topping—salah catat sedikit, pelanggan komplain. Mau daftar ke aplikasi ojol, potongannya bikin sesak napas!
+
+Saatnya warung, angkringan, atau kedai kamu naik kelas pakai WarungKlik (Menu QR &amp; Order WA)! 🚀 Bukan cuma bikin rekap rapi, usaha kulinermu juga jadi selangkah di depan—lebih mudah dipromosikan lewat 1 link/QR, bikin pembeli nyaman pilih sendiri lalu balik lagi, dan tampil lebih modern dibanding yang masih kirim menu manual di chat.
+
+Cukup modal 1 Link atau 1 Kartu QR, pembeli tinggal scan/klik:
+✅ Tanpa install aplikasi (langsung buka di browser HP, sinyal pas-pasan tetap ngebut).
+✅ Hitung total otomatis (pembeli klik menu, pilih level pedas/varian, total harga keluar sendiri).
+✅ Orderan masuk WA super rapi (lengkap dengan nomor meja atau nama &amp; alamat lengkap untuk COD/DO).
+✅ 100% Tanpa Potongan Komisi (duit utuh masuk ke kantongmu!).
+✅ Harga naik atau stok habis? Gak perlu cetak ulang menu, tinggal update data, QR tetap sama selamanya!
+
+Terima beres! Kamu cukup kirim daftar menu lewat WA, kami yang rapikan sampai siap pakai—tanpa DP di depan dan bayar setelah jadi. Cek dulu hasilnya, baru bayar (0% risiko penipuan).
+
+🔥 PROMO SPESIAL HARI INI:
+Cukup Rp 149.000 saja (dari harga normal Rp 350.000) — Tanpa DP, bayar setelah jadi &amp; SEKALI BAYAR untuk selamanya! Tanpa biaya bulanan!
+
+Mau coba simulasi menunya dulu atau langsung bikinkan untuk warungmu?
+Klik link di komentar / langsung japri WA: [Nomor WA]</pre>
+      <p class="note">Cocok untuk grup kuliner, grup UMKM lokal, atau beranda pribadi.</p>
+    </section>
+
+    <!-- FB 2 -->
+    <section class="card" data-category="fb">
+      <div class="card-header">
+        <div class="card-meta">
+          <span class="badge">Facebook • Opsi B</span>
+          <h2 class="card-title">Fokus Anti Potongan Komisi &amp; Sekali Bayar</h2>
+        </div>
+        <button class="copy-btn" type="button">Salin Teks</button>
+      </div>
+      <pre class="copy-box">Punya Warung Makan, Angkringan, Kedai Minuman, atau Bakulan COD? Stop bayar biaya bulanan atau potongan komisi yang mencekik! 🛑
+
+Bikin pelangganmu pesan jauh lebih cepat, nyaman, dan gak pakai ribet lewat WarungKlik. Nilai tambahnya kerasa: mudah disebar ke status WA/grup/stiker kemasan, bikin pembeli gampang repeat order, dan bikin jualanmu tampil lebih modern dibanding cara lama.
+
+Bayangkan enaknya jualan kalau sistemmu begini:
+1. Pembeli di meja tinggal scan QR, atau pembeli di rumah tinggal klik link di bio/status WA-mu.
+2. Mereka pilih sendiri foto menu yang menggoda, klik jumlah, pilih mode Makan di Tempat atau Antar (COD/DO).
+3. Keranjang menghitung totalnya otomatis, lalu tinggal klik Pesan via WhatsApp.
+4. Di HP-mu langsung masuk rincian pesanan rapi + total harga + alamat lengkap pembeli. Tinggal masak dan antar!
+
+Gak ada lagi drama salah hitung kalkulator pas ramai, atau kertas catatan pesanan hilang!
+
+🛡️ Tanpa DP &amp; Bayar Setelah Jadi: Menu kami kerjakan dulu sampai selesai, kamu cek hasilnya di HP, baru bayar.
+
+💸 Investasi Sekali Bayar (Tanpa DP • Bayar Setelah Jadi • Tanpa Langganan Bulanan):
+🔹 Paket Sat-Set: Rp 149.000 (Hemat 57% dari Rp 350.000) — Muat s.d. 30 menu + File QR Siap Cetak.
+🔹 Paket Juragan: Rp 199.000 (Hemat 60% dari Rp 4149.000) — Muat s.d. 60 menu + Pilihan pembayaran (Tunai/TF/QRIS) + Desain Stiker QR pakai nama warung!
+
+Kuota harga promo terbatas dan bisa naik sewaktu-waktu.
+Cek contoh tampilan menunya di sini 👉 [Link Web] atau langsung WA: [Nomor WA]</pre>
+    </section>
+
+    <!-- Marketplace Judul -->
+    <section class="card" data-category="mp">
+      <div class="card-header">
+        <div class="card-meta">
+          <span class="badge">Marketplace • Judul</span>
+          <h2 class="card-title">Rekomendasi Judul Listing</h2>
+        </div>
+        <button class="copy-btn" type="button">Salin Teks</button>
+      </div>
+      <pre class="copy-box">Menu Digital QR Code &amp; Order WA Warung Cafe (Tanpa DP Bayar Setelah Jadi)</pre>
+      <p class="note">Alternatif lain: <em>Menu QR &amp; Link Order COD Otomatis ke WA - Tanpa DP, Bayar Setelah Jadi</em></p>
+    </section>
+
+    <!-- Marketplace Deskripsi -->
+    <section class="card" data-category="mp">
+      <div class="card-header">
+        <div class="card-meta">
+          <span class="badge">Marketplace • Deskripsi</span>
+          <h2 class="card-title">Deskripsi Listing (Harga Set: Rp 149.000)</h2>
+        </div>
+        <button class="copy-btn" type="button">Salin Teks</button>
+      </div>
+      <pre class="copy-box">Terima beres pembuatan Menu Digital &amp; Sistem Order Otomatis masuk ke WhatsApp khusus untuk Warung Makan, Angkringan, Kedai Kopi, Bakso, dan Usaha Kuliner COD.
+
+NILAI TAMBAH UNTUK JUALAN ANDA:
+✔ Tanpa DP &amp; Bayar Setelah Jadi: Dikerjakan dulu sampai selesai, Anda cek hasilnya, baru bayar (0% risiko penipuan).
+✔ Tanpa Biaya Bulanan &amp; Tanpa Komisi: Cukup bayar 1x setelah jadi, pakai bertahun-tahun. 100% omzet masuk rekening/kas Anda.
+✔ Jangkauan Order Lebih Luas &amp; Mudah Balik Lagi: 1 link/QR gampang dibagikan, pembeli nyaman pilih menu sendiri sehingga makin mudah repeat order, dan tampilan usaha lebih modern dibanding kirim daftar menu manual di chat.
+✔ Hitung Total Otomatis: Pembeli tinggal klik tombol (+/-) dan pilih varian (pedas, ukuran, dll), total belanja terhitung otomatis.
+✔ Mendukung Mode Makan di Tempat &amp; Antar (COD/DO): Otomatis meminta nama &amp; alamat lengkap pembeli saat pilih COD.
+✔ Tanpa Install Aplikasi: Ringan dibuka lewat browser HP meskipun sinyal pas-pasan.
+✔ QR Code Awet Selamanya: Harga naik atau menu habis tinggal update data tanpa perlu cetak ulang stiker QR meja.
+
+PILIHAN PAKET PROMO (TANPA DP • BAYAR SETELAH JADI • TERIMA BERES):
+1. Paket Warung Sat-Set — Rp 149.000 (Normal Rp 350.000)
+- Input hingga 30 menu + foto
+- Hitung total otomatis ke WhatsApp
+- Mode Di Tempat &amp; Antar (COD/DO)
+- File gambar QR Code siap cetak (PNG resolusi tinggi)
+- Gratis 1x revisi/update menu
+
+2. Paket Juragan Lengkap — Rp 199.000 (Normal Rp 4149.000)
+- Semua fasilitas Paket Sat-Set (hingga 60 menu + varian/level)
+- Fitur catatan per item (misal: "tanpa pedas", "es sedikit")
+- Pilihan metode bayar (Tunai, Transfer, QRIS)
+- Desain Kartu/Stiker QR siap cetak dengan nama warung Anda
+- Gratis 3x update harga/menu + bantuan prioritas
+
+CARA ORDER:
+Cukup kirim daftar menu, harga, dan foto makanan via WA. Kami kerjakan dulu sampai selesai, Anda cek hasilnya, baru bayar!
+
+Chat WhatsApp untuk lihat demo/simulasi langsung: [Nomor WA]</pre>
+    </section>
+
+    <!-- IG Caption -->
+    <section class="card" data-category="ig">
+      <div class="card-header">
+        <div class="card-meta">
+          <span class="badge">Instagram • Caption</span>
+          <h2 class="card-title">Caption Reels / Video Demo</h2>
+        </div>
+        <button class="copy-btn" type="button">Salin Teks</button>
+      </div>
+      <pre class="copy-box">Masih sibuk ketik ulang daftar menu satu-satu tiap ada yang chat di WA? 🫠
+
+Pantesan pas warung lagi ramai, orderan sering keteteran—atau malah kabur karena kelamaan dibalas!
+
+Ganti cara lamamu pakai WarungKlik. Gak cuma bikin orderan rapi, jualanmu juga jadi selangkah di depan: lebih gampang dipromosikan, bikin pembeli nyaman pilih sendiri &amp; balik lagi, plus tampil lebih modern. Cukup sebar 1 Link atau 1 Kartu QR di meja:
+✨ Pembeli klik menu sendiri (tanpa download aplikasi!)
+✨ Total harga kehitung otomatis
+✨ Orderan masuk ke WA-mu sudah rapi beserta nama, nomor meja, atau alamat COD!
+
+Tanpa DP &amp; bayar setelah jadi—cek dulu hasilnya, baru bayar! Gak ada potongan komisi sepeser pun. Harga naik? Gak usah cetak ulang QR!
+
+Cukup Rp 149.000 (tanpa DP, bayar setelah jadi &amp; SEKALI BAYAR selamanya). Kamu tinggal kirim daftar menu lewat WA, kami kerjakan dulu sampai beres! 🤝
+
+👉 Mau coba simulasi menunya? Klik link di bio sekarang atau komen "MAU" nanti mimin DM link demo-nya!
+
+#menudigital #qrcode #umkmkuliner #usahakuliner #warungmakan #angkringan #kedaikopi #bisniskuliner #jastipmakanan #kulinerlokal #kasirgratis #orderwa</pre>
+    </section>
+
+    <!-- IG Carousel -->
+    <section class="card" data-category="ig">
+      <div class="card-header">
+        <div class="card-meta">
+          <span class="badge">Instagram • Carousel</span>
+          <h2 class="card-title">Teks 5 Slide Carousel</h2>
+        </div>
+        <button class="copy-btn" type="button">Salin Teks</button>
+      </div>
+      <pre class="copy-box">Slide 1: Jualan Lagi Ramai, Orderan Malah Kabur Gara-Gara Ribet Catat Pesanan? 😭 (Geser biar omzetmu aman &amp; selangkah di depan 👉)
+
+Slide 2: Capek balas chat "Menu apa aja?", salah hitung totalan manual, alamat COD gak jelas, sampai boncos cetak ulang menu tiap harga bahan naik.
+
+Slide 3: Kenalin WarungKlik: 1 Link &amp; 1 QR Code untuk semua orderan warungmu. Lebih gampang dipromosikan, pembeli nyaman &amp; makin mudah repeat order, plus tampil lebih modern—orderan langsung masuk rapi ke WhatsApp!
+
+Slide 4: Tanpa DP &amp; bayar setelah jadi • Tanpa install aplikasi • Ringan di sinyal pas-pasan • 100% Tanpa Potongan Komisi • Stok habis tinggal tandai tanpa ganti QR.
+
+Slide 5: Terima Beres Mulai Rp 149.000 (Tanpa DP • Bayar Setelah Jadi • Sekali Bayar Selamanya!). Kirim daftar menumu lewat WA sekarang — klik link di bio untuk coba simulasinya! 📲</pre>
+    </section>
+  </div>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.style.display = match ? '' : 'none';
+        });
+      });
+    });
+
+    document.querySelectorAll('.copy-btn').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const card = button.closest('.card');
+        const text = card.querySelector('.copy-box').textContent;
+
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          document.body.appendChild(textarea);
+          textarea.select();
+          document.execCommand('copy');
+          document.body.removeChild(textarea);
+        }
+
+        const originalLabel = button.textContent;
+        button.textContent = 'Tersalin ✓';
+        button.classList.add('copied');
+
+        setTimeout(() => {
+          button.textContent = originalLabel;
+          button.classList.remove('copied');
+        }, 1800);
+      });
+    });
+  </script>
+</body>
+</html>
