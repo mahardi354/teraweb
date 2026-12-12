@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pesan Pengantar Panduan untuk Calon Mitra — WarungKlik</title>
+<meta name="claude:search" content="Tiga pesan pengantar siap salin untuk mengirim panduan cari target ke calon mitra marketer WarungKlik: versi playbook profesional, versi semangat, dan versi singkat untuk chat cepat.">
+<style>
+:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--p:#0f766e;--pd:#115e59;--ps:#f0fdfa;--wa:#16a34a;--msg:#f1f5f9;--r:16px}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#111a2b;--ink:#e5edf7;--mut:#9fb0c6;--line:#24324a;--ps:#0f2a2a;--msg:#0b1424}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#111a2b;--ink:#e5edf7;--mut:#9fb0c6;--line:#24324a;--ps:#0f2a2a;--msg:#0b1424}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{background:var(--ps);border-bottom:1px solid var(--line);padding:34px 0 26px;text-align:center}
+.hero h1{margin:0 0 8px;font-size:clamp(1.45rem,4vw,2rem);line-height:1.2}
+.hero p{margin:0 auto;max-width:560px;color:var(--mut)}
+.list{padding:26px 0 48px;display:grid;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.card h2{margin:0;font-size:1.15rem}
+.hint{margin:4px 0 0;font-size:.88rem;color:var(--mut)}
+.msg{background:var(--msg);border:1px solid var(--line);border-radius:12px;padding:15px 16px;white-space:pre-line;overflow-wrap:anywhere;font-size:.95rem;line-height:1.55}
+.btn{background:var(--p);color:#fff;border:0;border-radius:10px;padding:9px 16px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+.btn:hover{background:var(--pd)}.btn.ok{background:var(--wa)}
+.btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="hero"><div class="w">
+  <h1>Pesan Pengantar Panduan untuk Calon Mitra</h1>
+  <p>Klik <b>Salin Pesan</b>, ganti <b>[Nama]</b> dengan nama calon mitra, lalu kirim.</p>
+</div></div>
+
+<main class="w list">
+  <div class="card">
+    <div class="top"><div><h2>Playbook: rapi &amp; profesional</h2><p class="hint">Meyakinkan untuk calon mitra yang masih menilai pekerjaan ini.</p></div>
+    <button class="btn" onclick="copyText(this,'m1')">📋 Salin Pesan</button></div>
+    <div class="msg" id="m1">Halo Kak [Nama], ini playbook kerja kita ya 📘
+
+Isinya langkah lengkap dari nol: cara cari calon klien di Instagram, kata kunci yang dipakai, cara menemukan nomor WA usahanya, skrip DM dan follow-up, jawaban kalau klien ragu, sampai alur closing. Semuanya tinggal salin dan sesuaikan.
+
+https://teraweb.id/panduan-lengkap-warungklik
+
+Saran saya, mulai dari tab Kata Kunci lalu Cari Target. Kalau ada yang kurang jelas, tanya aja di sini ya Kak 😊</div>
+  </div>
+
+  <div class="card">
+    <div class="top"><div><h2>Senjata: semangat &amp; memotivasi</h2><p class="hint">Cocok untuk mitra yang sudah mantap dan perlu didorong bergerak hari ini.</p></div>
+    <button class="btn" onclick="copyText(this,'m2')">📋 Salin Pesan</button></div>
+    <div class="msg" id="m2">Halo Kak [Nama], ini kit senjata kita buat cari klien 🎯
+
+Di sini ada semuanya: kata kunci buat berburu usaha di Instagram, skrip DM yang sudah teruji enak dibaca, jawaban buat semua keberatan klien, dan alur closing yang simpel. Kakak nggak perlu mikir dari nol, tinggal ikuti urutannya.
+
+https://teraweb.id/panduan-lengkap-warungklik
+
+Coba hari ini cari 10 akun dulu sesuai panduan, nanti kabari hasilnya ya. Kita bantu sampai closing 💪</div>
+  </div>
+
+  <div class="card">
+    <div class="top"><div><h2>Singkat: untuk chat cepat</h2><p class="hint">Ringkas, langsung ke tautan.</p></div>
+    <button class="btn" onclick="copyText(this,'m3')">📋 Salin Pesan</button></div>
+    <div class="msg" id="m3">Kak [Nama], ini panduan lengkap cari klien dari Instagram sampai closing, tinggal salin skripnya:
+
+https://teraweb.id/panduan-lengkap-warungklik
+
+Mulai dari tab Kata Kunci ya. Ada pertanyaan, tanya aja di sini 😊</div>
+  </div>
+</main>
+
+<script>
+function copyText(btn,id){
+  var t=document.getElementById(id).innerText;
+  function done(){var o=btn.innerHTML;btn.classList.add("ok");btn.innerHTML="✓ Tersalin!";setTimeout(function(){btn.classList.remove("ok");btn.innerHTML=o},2000)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+  else{var a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;left:-9999px";document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done()}
+}
+</script>
+</body>
+</html>
