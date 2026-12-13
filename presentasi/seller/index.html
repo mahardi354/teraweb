@@ -28,12 +28,7 @@ nav button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 #n{display:none;bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:6px 12px;font-variant-numeric:tabular-nums}
 @media (orientation:landscape) and (max-height:600px){:root{padding:0}header,.bar,nav{display:none}body,.track{background:#000}.s{padding:0}.s img{width:100%;height:100%;object-fit:contain;border-radius:0;box-shadow:none;background:#000}#n{display:block}}
 #fs{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:10px;z-index:5;min-height:40px;padding:0 14px;background:rgba(0,0,0,.55);color:#fff;border:0;border-radius:20px;font:600 .85rem system-ui,sans-serif;cursor:pointer;display:none}
-#go{position:fixed;inset:0;z-index:10;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
-#go h1{margin:0;font-size:1.4rem}#go p{margin:0;color:var(--mut)}
-#go button{min-height:56px;padding:0 40px;border:0;border-radius:28px;background:var(--acc);color:#fff;font:700 1.15rem system-ui,sans-serif;cursor:pointer}
-body.started #go{display:none}
-@media (orientation:landscape) and (max-height:600px){#fs{display:none!important}}
-</style></head><body>
+body.started </style></head><body>
 <header><b>WarungKlik: Menu QR &amp; Order WA</b><p>Geser ke kiri untuk lanjut</p></header>
 <div class="bar"><i id="p"></i></div>
 <main class="track" id="t">
@@ -47,7 +42,7 @@ body.started #go{display:none}
 <section class="s" id="s8"><img loading="lazy" width="1672" height="941" src="img/slide-08.webp" alt="Slide 8: Paket Sat-Set dan Juragan"></section>
 <section class="s" id="s9"><img loading="lazy" width="1672" height="941" src="img/slide-09.webp" alt="Slide 9: Siap bikin orderan makin sat-set"></section>
 </main>
-<div id="go"><h1>WarungKlik: Menu QR &amp; Order WA</h1><p>Ketuk tombol untuk membuka album</p><button id="go-b" type="button">Mulai</button></div><button id="fs" type="button">Layar penuh</button><div id="n">1 / 9</div>
+<button id="fs" type="button">Layar penuh</button><div id="n">1 / 9</div>
 <nav><button id="b" type="button">Kembali</button><div id="c">1 / 9<small>Putar HP agar lebih besar</small></div><button id="f" type="button">Lanjut</button></nav>
 <script>
 var t=document.getElementById('t'),N=9,cur=0,b=document.getElementById('b'),f=document.getElementById('f'),c=document.getElementById('c'),p=document.getElementById('p');
@@ -60,7 +55,6 @@ window.addEventListener('resize',function(){t.scrollLeft=cur*t.clientWidth});
 upd();
 var fs=document.getElementById('fs'),de=document.documentElement;
 function enter(){if(!de.requestFullscreen)return;de.requestFullscreen().then(function(){try{screen.orientation.lock('landscape')}catch(e){}}).catch(function(){})}
-document.getElementById('go-b').onclick=function(){document.body.classList.add('started');enter();setTimeout(function(){t.scrollLeft=cur*t.clientWidth},200)};
 if(de.requestFullscreen){fs.style.display='block';fs.onclick=function(){if(document.fullscreenElement){document.exitFullscreen()}else{enter()}};
 document.addEventListener('fullscreenchange',function(){fs.textContent=document.fullscreenElement?'Keluar':'Layar penuh';setTimeout(function(){t.scrollLeft=cur*t.clientWidth},150)})}
 </script></body></html>
