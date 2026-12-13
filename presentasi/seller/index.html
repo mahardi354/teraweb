@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>WarungKlik untuk Pedagang</title>
+
+<meta name="theme-color" content="#0d1f15"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f7f2;--ink:#12301f;--mut:#4d6b58;--acc:#1f9d4a;--btn:#ffffff;--bar:#d6e5d9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1f15;--ink:#eaf5ec;--mut:#9fbea9;--acc:#4ccd75;--btn:#17301f;--bar:#254233}}
+:root[data-theme="dark"]{--bg:#0d1f15;--ink:#eaf5ec;--mut:#9fbea9;--acc:#4ccd75;--btn:#17301f;--bar:#254233}
+*{box-sizing:border-box}
+html,body{height:100%;height:100dvh;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column}
+header{padding:14px 16px 8px;text-align:center}
+header b{font-size:1.05rem} header p{margin:2px 0 0;font-size:.85rem;color:var(--mut)}
+.bar{height:4px;background:var(--bar);margin:0 16px;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .25s}
+.track{flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;padding:10px 12px}
+.s img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:12px;box-shadow:0 2px 14px rgba(0,0,0,.18);background:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px 14px}
+nav button{flex:0 0 auto;min-width:104px;min-height:48px;border:0;border-radius:24px;background:var(--acc);color:#fff;font:600 1rem system-ui,sans-serif;cursor:pointer}
+nav button:disabled{background:var(--bar);color:var(--mut);cursor:default}
+nav button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#c{font-weight:600;font-variant-numeric:tabular-nums;text-align:center}
+#c small{display:block;font-weight:400;color:var(--mut);font-size:.75rem}
+#fs,#n{position:fixed;right:10px;z-index:5;background:rgba(0,0,0,.55);color:#fff;border:0;border-radius:20px;font:600 .85rem system-ui,sans-serif}
+#fs{top:calc(10px + env(safe-area-inset-top,0px));min-height:40px;padding:0 14px;cursor:pointer;display:none}
+#n{display:none;bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:6px 12px;font-variant-numeric:tabular-nums}
+@media (orientation:landscape) and (max-height:600px){:root{padding:0}header,.bar,nav{display:none}body,.track{background:#000}.s{padding:0}.s img{width:100%;height:100%;object-fit:contain;border-radius:0;box-shadow:none;background:#000}#n{display:block}}
+</style></head><body>
+<header><b>WarungKlik: Menu QR &amp; Order WA</b><p>Geser ke kiri untuk lanjut</p></header>
+<div class="bar"><i id="p"></i></div>
+<main class="track" id="t">
+<section class="s" id="s1"><img width="1672" height="941" src="img/slide-01.webp" alt="Slide 1: Momen bikin emosi: chat menumpuk"></section>
+<section class="s" id="s2"><img width="1672" height="941" src="img/slide-02.webp" alt="Slide 2: 4 kebocoran omzet"></section>
+<section class="s" id="s3"><img loading="lazy" width="1672" height="941" src="img/slide-03.webp" alt="Slide 3: Pembeli pesan sendiri, Anda tinggal masak"></section>
+<section class="s" id="s4"><img loading="lazy" width="1672" height="941" src="img/slide-04.webp" alt="Slide 4: Alur pesanan dalam hitungan detik"></section>
+<section class="s" id="s5"><img loading="lazy" width="1672" height="941" src="img/slide-05.webp" alt="Slide 5: 0% potongan dan Rp 0 perpanjangan"></section>
+<section class="s" id="s6"><img loading="lazy" width="1672" height="941" src="img/slide-06.webp" alt="Slide 6: Fitur praktis operasional"></section>
+<section class="s" id="s7"><img loading="lazy" width="1672" height="941" src="img/slide-07.webp" alt="Slide 7: Cara lama vs WarungKlik"></section>
+<section class="s" id="s8"><img loading="lazy" width="1672" height="941" src="img/slide-08.webp" alt="Slide 8: Paket Sat-Set dan Juragan"></section>
+<section class="s" id="s9"><img loading="lazy" width="1672" height="941" src="img/slide-09.webp" alt="Slide 9: Siap bikin orderan makin sat-set"></section>
+</main>
+<button id="fs" type="button">Layar penuh</button><div id="n">1 / 9</div>
+<nav><button id="b" type="button">Kembali</button><div id="c">1 / 9<small>Putar HP agar lebih besar</small></div><button id="f" type="button">Lanjut</button></nav>
+<script>
+var t=document.getElementById('t'),N=9,cur=0,b=document.getElementById('b'),f=document.getElementById('f'),c=document.getElementById('c'),p=document.getElementById('p');
+function upd(){cur=Math.round(t.scrollLeft/t.clientWidth);cur=Math.max(0,Math.min(N-1,cur));c.firstChild.nodeValue=(cur+1)+' / '+N;b.disabled=cur===0;f.disabled=cur===N-1;document.getElementById('n').textContent=(cur+1)+' / '+N;p.style.width=((cur+1)/N*100)+'%'}
+function go(i){i=Math.max(0,Math.min(N-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})}
+b.onclick=function(){go(cur-1)};f.onclick=function(){go(cur+1)};
+t.addEventListener('scroll',function(){requestAnimationFrame(upd)});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+window.addEventListener('resize',function(){t.scrollLeft=cur*t.clientWidth});
+upd();
+var fs=document.getElementById('fs'),de=document.documentElement;
+if(de.requestFullscreen){fs.style.display='block';fs.onclick=function(){if(document.fullscreenElement){document.exitFullscreen()}else{de.requestFullscreen().then(function(){try{screen.orientation.lock('landscape')}catch(e){}}).catch(function(){})}};
+document.addEventListener('fullscreenchange',function(){fs.textContent=document.fullscreenElement?'Keluar':'Layar penuh';setTimeout(function(){t.scrollLeft=cur*t.clientWidth},150)})}
+</script></body></html>
