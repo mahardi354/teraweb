@@ -191,6 +191,7 @@ Catatan:</div></div>
   <div class="fgrid">
     <label>Nama pemilik atau admin (opsional)<input class="f-sapa" type="text" placeholder="contoh: Rina" autocomplete="off"></label>
     <label>Nama usaha<input class="f-usaha" type="text" placeholder="contoh: Kedai Es Teh Sinar" autocomplete="off"></label>
+    <label>Contoh menu atau produk andalan (opsional)<input class="f-menu" type="text" placeholder="contoh: es kopi susu" autocomplete="off"></label>
   </div></div>
   <div class="card"><h2>Rumus DM yang tidak terasa spam</h2>
   <ol class="steps"><li><b>Apresiasi spesifik</b> pada menu atau usaha mereka.</li><li><b>Angkat masalah praktis</b>, seperti antre pesan, tanya harga lewat chat, atau cetak ulang menu.</li><li><b>Tawarkan QR Menu secara santai</b>, dengan pertanyaan, bukan paksaan.</li></ol></div>
@@ -243,6 +244,15 @@ Aku lagi bantu kenalin *WarungKlik*, semacam menu digital + keranjang order otom
 
 Enaknya sekali bayar, *tanpa potongan per transaksi*, dan *tanpa DP* (bayar setelah jadi), mulai *Rp 149 ribu* (ada juga paket *Rp 199 ribu* yang lebih lengkap + stiker QR). Coba cek simulasinya dulu yuk Kak, siapa tahu cocok buat bantu rekap orderan harian!</div>
     </div>
+  <h3 class="sub">Alternatif: struktur chat gerilya untuk mitra referral</h3>
+  <div class="card"><p style="margin:0">Pola tiga langkah supaya tidak bingung dan hasilnya konsisten: <b>Observasi &rarr; Solusi ringan &rarr; Izin</b>. Kirim <b>satu langkah per pesan</b>, tunggu balasan, baru lanjut ke langkah berikutnya. Isi kolom &ldquo;Contoh menu&rdquo; di atas dengan menu andalan yang kamu lihat di IG mereka.</p></div>
+  <div class="card"><div class="top"><div><span class="badge">Langkah 1 • Observasi</span><h2>Observasi singkat dari hasil melihat IG</h2><p class="hint">Sebut satu detail nyata dari postingan mereka.</p></div><button class="btn" onclick="copyMsg(this,'g1')">📋 Salin Teks</button></div>
+  <div class="msg" id="g1">Halo {sapa}, tadi lihat IG-nya {usaha}, produk {menu} kelihatan menarik.</div></div>
+  <div class="card"><div class="top"><div><span class="badge">Langkah 2 • Solusi ringan</span><h2>Tawarkan solusi tanpa memaksa</h2><p class="hint">Bukan jualan harga, cukup tawarkan kemudahan.</p></div><button class="btn" onclick="copyMsg(this,'g2')">📋 Salin Teks</button></div>
+  <div class="msg" id="g2">Saya lihat di bio/menu belum pakai menu QR ya? Kebetulan ada teman yang biasa bikin menu QR ringan + langsung masuk order ke WA, jadi pelanggan nggak perlu tanya harga satu-satu.</div></div>
+  <div class="card"><div class="top"><div><span class="badge">Langkah 3 • Izin</span><h2>Tutup dengan izin</h2><p class="hint">Permintaan kecil yang mudah dijawab.</p></div><button class="btn" onclick="copyMsg(this,'g3')">📋 Salin Teks</button></div>
+  <div class="msg" id="g3">Kalau boleh, saya kirimkan contoh demonya sebentar?</div></div>
+  <div class="card"><p style="margin:0">Kalau calon klien bertanya lebih jauh, jawab jujur bahwa kamu mitra yang mendapat komisi dari layanan ini.</p></div>
   <div class="card"><h2>💡 Tips kirim DM IG biar responsnya bagus</h2><ul class="ok-list">
     <li><b>Jangan langsung kirim pitch panjang.</b> Kirim pembuka singkat dulu, jelaskan detail atau link demo setelah mereka membalas.</li>
     <li><b>Sebutkan detail kecil dari postingan mereka</b>, misalnya menu andalan, kemasan, atau suasana tempatnya. Ini membedakan pesanmu dari DM massal.</li>
@@ -507,7 +517,7 @@ document.querySelectorAll(".chips span").forEach(function(c){
 });
 
 (function(){
-  var S={sapa:"",usaha:""},HON=/^(kak|kakak|bang|mas|mbak|mba|bu|ibu|pak|bapak|om|tante|teh|kang|cik)\s/i;
+  var S={sapa:"",usaha:"",menu:""},HON=/^(kak|kakak|bang|mas|mbak|mba|bu|ibu|pak|bapak|om|tante|teh|kang|cik)\s/i;
   function sapaText(){
     var n=S.sapa.trim().replace(/\s+/g," ");
     if(!n)return "";
@@ -516,15 +526,16 @@ document.querySelectorAll(".chips span").forEach(function(c){
   }
   function mk(cls,txt){var m=document.createElement("mark");m.className=cls;m.textContent=txt;return m}
   function render(el){
-    var parts=el.getAttribute("data-tpl").split(/(\{sapa\}|\{usaha\})/);
+    var parts=el.getAttribute("data-tpl").split(/(\{sapa\}|\{usaha\}|\{menu\})/);
     el.textContent="";
     parts.forEach(function(p){
       if(p==="{sapa}"){var s=sapaText();el.appendChild(s?mk("fl",s):document.createTextNode("Kak"))}
       else if(p==="{usaha}"){var u=S.usaha.trim();el.appendChild(u?mk("fl",u):mk("ph","[nama usaha]"))}
+      else if(p==="{menu}"){var mn=S.menu.trim();el.appendChild(mn?mk("fl",mn):mk("ph","[contoh menu]"))}
       else if(p)el.appendChild(document.createTextNode(p));
     });
   }
-  var msgs=[].filter.call(document.querySelectorAll(".msg"),function(e){return /\{(sapa|usaha)\}/.test(e.textContent)});
+  var msgs=[].filter.call(document.querySelectorAll(".msg"),function(e){return /\{(sapa|usaha|menu)\}/.test(e.textContent)});
   msgs.forEach(function(e){e.setAttribute("data-tpl",e.textContent)});
   function renderAll(){msgs.forEach(render)}
   function bind(sel,key){
@@ -537,7 +548,7 @@ document.querySelectorAll(".chips span").forEach(function(c){
       });
     });
   }
-  bind(".f-sapa","sapa");bind(".f-usaha","usaha");
+  bind(".f-sapa","sapa");bind(".f-usaha","usaha");bind(".f-menu","menu");
   renderAll();
 })();
 </script>
