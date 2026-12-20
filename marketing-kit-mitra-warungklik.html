@@ -3,554 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Panduan Cari Target di Instagram — WarungKlik</title>
-<meta name="claude:search" content="Panduan enam tab untuk mitra marketer WarungKlik: kata kunci pencarian Instagram, cara mencari target dan nomor WhatsApp usaha (satu tab), skrip DM dan follow-up, jawaban keberatan, dan alur kerja mitra. Mirip playbook prospecting untuk UMKM.">
+<title>Marketing Kit Mitra WarungKlik</title>
 <style>
-:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--p:#0f766e;--pd:#115e59;--ps:#f0fdfa;--acs:#fef3c7;--acd:#b45309;--wa:#16a34a;--chip:#f1f5f9;--r:16px}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#111a2b;--ink:#e5edf7;--mut:#9fb0c6;--line:#24324a;--ps:#0f2a2a;--acs:#3a2d0b;--acd:#fcd34d;--chip:#0b1424}}
-:root[data-theme="dark"]{--bg:#0b1220;--card:#111a2b;--ink:#e5edf7;--mut:#9fb0c6;--line:#24324a;--ps:#0f2a2a;--acs:#3a2d0b;--acd:#fcd34d;--chip:#0b1424}
+:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--p:#0f766e;--pd:#115e59;--ps:#f0fdfa;--acs:#fef3c7;--acd:#b45309;--chip:#f1f5f9}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2b;--ink:#e5edf7;--mut:#9fb0c6;--line:#24324a;--p:#2dd4bf;--pd:#5eead4;--ps:#0f2a2a;--acs:#3a2d0b;--acd:#fcd34d;--chip:#0b1424}}
 *{box-sizing:border-box}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 .w{max-width:820px;margin:0 auto;padding:0 20px}
-.hero{background:var(--ps);border-bottom:1px solid var(--line);padding:34px 0 26px;text-align:center}
-.hero h1{margin:0 0 8px;font-size:clamp(1.45rem,4vw,2rem);line-height:1.2}
-.hero p{margin:0 auto;max-width:600px;color:var(--mut)}
-.tabs{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
-.tabs .w{display:flex;gap:4px;overflow-x:auto}
-.tab{white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent;padding:13px 14px;font:inherit;font-weight:700;font-size:.93rem;color:var(--mut);cursor:pointer}
-.tab[aria-selected="true"]{color:var(--p);border-bottom-color:var(--p)}
-.tab:focus-visible,.btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
-.panel[hidden]{display:none}
-.list{padding:24px 0 48px;display:grid;gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
-.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px}
-.card h2{margin:0;font-size:1.1rem}
-.hint{margin:3px 0 0;font-size:.88rem;color:var(--mut)}
-.chips{display:flex;flex-wrap:wrap;gap:7px}
-.chips span{cursor:pointer;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:.88rem}
-.steps{margin:6px 0 0;padding-left:22px}.steps li{margin:8px 0}
-.tip{margin:12px 0 0;font-size:.9rem;color:var(--acd);background:var(--acs);border-radius:10px;padding:9px 12px}
-.ok-list,.no-list{margin:8px 0 0;padding-left:20px;font-size:.93rem}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-@media(max-width:640px){.cols{grid-template-columns:1fr}}
-.msg{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:13px 15px;white-space:pre-line;overflow-wrap:anywhere;font-size:.93rem}
-.btn{background:var(--p);color:#fff;border:0;border-radius:10px;padding:8px 14px;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer}
-.btn:hover{background:var(--pd)}.btn.ok{background:var(--wa)}
-.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.93rem}
-td,th{border:1px solid var(--line);padding:8px 11px;text-align:left}th{background:var(--chip)}
-.sub{margin:6px 0 -6px;font-size:1rem;color:var(--mut)}
-.angles{padding:24px 20px 0;display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
-@media(max-width:640px){.angles{grid-template-columns:1fr}}
-.angle-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
-.angle-card.dp{border-color:#fde68a}.angle-card.nt{border-color:#99f6e4}
-.angle-tag{display:inline-block;font-size:.75rem;font-weight:800;padding:2px 10px;border-radius:999px;margin-bottom:8px;background:var(--acs);color:var(--acd)}
-.angle-card.nt .angle-tag{background:var(--ps);color:var(--p)}
-.angle-card h3{margin:0 0 6px;font-size:1.05rem}.angle-card p{margin:0;font-size:.9rem;color:var(--mut)}
-.badge{display:inline-block;background:var(--ps);color:var(--p);font-size:.78rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:6px;border:1px solid var(--line)}
-.badge-warm{background:var(--acs);color:var(--acd)}.badge-obj{background:#fee2e2;color:#991b1b;border-color:#fecaca}
-.ans-label{font-size:.82rem;font-weight:700;color:var(--mut);margin:0 0 6px}
-.btn-copy{background:var(--p);color:#fff;border:0;border-radius:10px;padding:8px 14px;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer}
-.btn-copy:hover{background:var(--pd)}.btn-copy.ok{background:var(--wa)}.btn-copy:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
-.eg{display:block;margin-top:6px;padding:8px 10px;border-radius:8px;background:rgba(31,157,74,.10);font-size:.92em;line-height:1.5}
-.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
-@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
-.fillcard label{display:block;font-size:.85rem;font-weight:700;color:var(--mut)}
-.fillcard input{display:block;width:100%;margin-top:5px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem;font-weight:400}
-.fillcard input:focus-visible{outline:3px solid #f59e0b;outline-offset:1px}
-.msg mark{color:inherit;border-radius:4px;padding:0 3px}
-.msg mark.fl{background:var(--ps);border-bottom:2px solid var(--p)}
-.msg mark.ph{background:var(--acs);color:var(--acd);font-weight:700}
+.hero{background:var(--ps);border-bottom:1px solid var(--line);padding:36px 0 28px}
+.hero h1{margin:0 0 8px;font-size:clamp(1.5rem,4.5vw,2.1rem);line-height:1.2}
+.hero p{margin:0;max-width:600px;color:var(--mut)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;gap:6px;overflow-x:auto;padding-top:9px;padding-bottom:9px}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px 13px;font-size:.88rem;font-weight:600}
+.nav a:hover{border-color:var(--p);color:var(--p)}
+a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.tip{margin:22px 0 0;font-size:.93rem;color:var(--acd);background:var(--acs);border-radius:10px;padding:10px 14px}
+section{padding-top:30px}
+section h2{margin:0 0 2px;font-size:1.25rem;line-height:1.3}
+.sub{margin:0 0 14px;color:var(--mut);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.item{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.item:hover{border-color:var(--p)}
+.item b{font-size:1.02rem}
+.item span{color:var(--mut);font-size:.92rem;flex:1}
+.item em{font-style:normal;font-weight:700;font-size:.88rem;color:var(--p);margin-top:6px}
+.item.wide{grid-column:1/-1}
+.sec-h{margin:20px 0 10px;font-size:1.02rem;color:var(--mut)}
+.mini h2{font-size:1.05rem;color:var(--mut)}.mini .item{padding:12px 14px}.mini .item b{font-size:.95rem}.mini .item span{font-size:.85rem}
+footer{padding:36px 0 48px;color:var(--mut);font-size:.88rem;text-align:center}
 </style>
 </head>
 <body>
-<div class="hero"><div class="w">
-  <h1>Panduan Cari Target di Instagram</h1>
-  <p>Dari menemukan akun yang cocok, mencari nomor WhatsApp yang dicantumkan sendiri oleh usahanya, sampai pesan pertama, skrip closing, dan alur kerja.</p>
-</div></div>
+<header class="hero"><div class="w">
+  <h1>Marketing Kit Mitra WarungKlik</h1>
+  <p>Semua bahan untuk menawarkan WarungKlik ada di satu halaman ini: penjelasan produk, skrip chat, teks posting, sampai catatan prospek. Tinggal buka, salin, dan pakai.</p>
+</div></header>
 
-<div class="tabs"><div class="w" role="tablist">
-  <button class="tab" role="tab" id="t1" aria-selected="true" aria-controls="p1" onclick="showTab(1)">Kata Kunci</button>
-  <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" onclick="showTab(2)">Cari Target &amp; Nomor</button>
-  <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" onclick="showTab(3)">Hubungi</button>
-  <button class="tab" role="tab" id="t4" aria-selected="false" aria-controls="p4" onclick="showTab(4)">Skrip</button>
-  <button class="tab" role="tab" id="t5" aria-selected="false" aria-controls="p5" onclick="showTab(5)">Keberatan</button>
-  <button class="tab" role="tab" id="t6" aria-selected="false" aria-controls="p6" onclick="showTab(6)">Alur Kerja</button>
-</div></div>
+<nav class="nav" aria-label="Loncat ke bagian"><div class="w">
+  <a href="#produk">1. Kenali produk</a>
+  <a href="#untung">2. Untung mitra</a>
+  <a href="#chat">3. Cari &amp; hubungi klien</a>
+  <a href="#medsos">4. Posting di medsos</a>
+  <a href="#bantuan">5. Bantuan mitra</a>
+  <a href="#komunitas">Grup &amp; saluran</a>
+</div></nav>
 
-<main>
-<section class="panel" id="p1" role="tabpanel" aria-labelledby="t1"><div class="w list">
-  <div class="card"><p style="margin:0">Tambahkan <b>nama kota atau kecamatan</b> di setiap kata kunci, misalnya <b>esteh [kota]</b>, <b>#jajan[kota]</b>, <b>#kuliner[kota]</b>. Klik <b>satu kata</b> untuk menyalin kata itu saja, atau tombol <b>Salin Semua</b> untuk satu kelompok. Cari di tab <b>Akun</b>, <b>Tempat</b>, dan <b>Hashtag</b>, lalu buka hasil <b>Terbaru</b>.</p></div>
+<main class="w">
+  <p class="tip">💡 Baru bergabung? Ikuti urutan 1 sampai 5. Sudah berjalan? Langsung loncat ke bagian yang kamu butuhkan lewat menu di atas.</p>
 
-  <div class="card"><div class="top"><div><h2>🥤 Booth &amp; kedai minuman kekinian</h2><p class="hint">Menu QR • paling cepat closing, banyak varian dan topping</p></div><button class="btn" onclick="copyChips(this,'k1')">📋 Salin Semua</button></div>
-  <div class="chips" id="k1"><span>esteh</span><span>boba</span><span>thai tea</span><span>kopi literan</span><span>kopi susu</span><span>matcha</span><span>minuman kekinian</span><span>es buah</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>🍢 Jajanan &amp; makanan kekinian</h2><p class="hint">Menu QR • sering pakai order lewat WA</p></div><button class="btn" onclick="copyChips(this,'k2')">📋 Salin Semua</button></div>
-  <div class="chips" id="k2"><span>seblak</span><span>dimsum</span><span>corndog</span><span>kebab</span><span>ayam geprek</span><span>cilok</span><span>takoyaki</span><span>pisang nugget</span><span>booth makanan</span><span>street food</span><span>jajanan viral</span><span>takjil (musiman)</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>🍜 Warung makan &amp; angkringan</h2><p class="hint">Menu QR • cocok untuk pembeli dine-in dan antar</p></div><button class="btn" onclick="copyChips(this,'k3')">📋 Salin Semua</button></div>
-  <div class="chips" id="k3"><span>warung makan</span><span>angkringan</span><span>bakso</span><span>mie ayam</span><span>soto</span><span>nasi goreng</span><span>pecel lele</span><span>rumah makan</span><span>rumah makan padang</span><span>warkop</span><span>warung prasmanan</span><span>bakmi</span><span>cafe</span><span>coffee shop</span><span>kedai kopi</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>🍱 Kuliner rumahan &amp; katering</h2><p class="hint">Menu QR • COD dan pesanan sistem PO</p></div><button class="btn" onclick="copyChips(this,'k4')">📋 Salin Semua</button></div>
-  <div class="chips" id="k4"><span>nasi box</span><span>catering</span><span>frozen food</span><span>kue pesanan</span><span>snack box</span><span>jajan pasar</span><span>bakery rumahan</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>💄 Skincare &amp; kecantikan</h2><p class="hint">Katalog QR • pembeli sering tanya harga dan stok</p></div><button class="btn" onclick="copyChips(this,'k5')">📋 Salin Semua</button></div>
-  <div class="chips" id="k5"><span>skincare</span><span>toko skincare</span><span>drw skincare</span><span>agen skincare</span><span>beauty care</span><span>perawatan wajah</span><span>kosmetik</span><span>parfum refill</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>📦 Reseller, grosir &amp; pre order</h2><p class="hint">Katalog QR • distributor atau supplier biasanya sudah besar, prioritaskan reseller dan toko kecil</p></div><button class="btn" onclick="copyChips(this,'k7')">📋 Salin Semua</button></div>
-  <div class="chips" id="k7"><span>reseller</span><span>open reseller</span><span>agen resmi</span><span>katalog produk</span><span>pre order</span><span>po</span><span>pusat grosir</span><span>supplier</span><span>distributor skincare</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>👗 Fashion &amp; produk harian</h2><p class="hint">Katalog QR • kirim foto produk lewat chat atau story</p></div><button class="btn" onclick="copyChips(this,'k8')">📋 Salin Semua</button></div>
-  <div class="chips" id="k8"><span>hijab</span><span>gamis</span><span>baju anak</span><span>sepatu</span><span>aksesoris</span><span>parfum</span><span>madu</span><span>herbal</span><span>oleh-oleh</span><span>thrift</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>🔎 Kata di bio atau caption</h2><p class="hint">Tanda usaha yang order lewat chat</p></div><button class="btn" onclick="copyChips(this,'k6')">📋 Salin Semua</button></div>
-  <div class="chips" id="k6"><span>order via WA</span><span>pesan via WA</span><span>ready stock</span><span>open PO</span><span>delivery</span><span>bisa COD</span><span>open order</span><span>katalog WA</span><span>delivery order</span><span>home industry</span><span>harga cek DM</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>#️⃣ Tagar yang sering dipakai akun usaha</h2><p class="hint">Cari di tab Hashtag lalu buka Terbaru</p></div><button class="btn" onclick="copyChips(this,'k9')">📋 Salin Semua</button></div>
-  <div class="chips" id="k9"><span>#kulinerlokal</span><span>#jajanankekinian</span><span>#cafehits</span><span>#skincareaman</span><span>#openreseller</span><span>#umkmindonesia</span></div></div>
-
-  <div class="card"><div class="top"><div><h2>📍 Pola produk + kota</h2><p class="hint">Ganti dengan kota atau daerahmu. Contoh dari pencarian lokal:</p></div><button class="btn" onclick="copyChips(this,'k10')">📋 Salin Semua</button></div>
-  <div class="chips" id="k10"><span>kuliner cilacap</span><span>cafe purwokerto</span><span>skincare bandung</span><span>jajanan jogja</span><span>open reseller jateng</span></div></div>
-</div></section>
-
-<section class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden><div class="w list">
-  <div class="card"><h2>Langkah mencari target</h2>
-  <ol class="steps">
-    <li><b>Pilih satu niche dulu.</b> Mulai dari kedai minuman kekinian atau kuliner rumahan di kotamu.</li>
-    <li><b>Cari lewat kolom pencarian.</b> Ketik kata kunci plus kota, lalu buka tab <b>Akun</b> dan <b>Tempat</b>.<span class="eg"><b>Contoh:</b> ketik <b>esteh purwokerto</b> di kolom pencarian Instagram, lalu buka tab <b>Akun</b>. Muncul akun kedai es teh di kota itu. Buka tab <b>Tempat</b> untuk melihat lokasi usaha yang sudah di-tag orang. Ulangi dengan kata kunci lain, misalnya <b>seblak purwokerto</b> atau <b>catering purwokerto</b>.</span></li>
-    <li><b>Cari lewat hashtag dan tag lokasi.</b> Pilih hasil <b>Terbaru</b>, karena akun kecil lebih banyak di sana daripada di Populer.<span class="eg"><b>Contoh hashtag:</b> ketik <b>#kulinerpurwokerto</b> atau <b>#jajanpurwokerto</b>, pilih tab <b>Hashtag</b>, lalu buka <b>Terbaru</b>. Postingan paling baru berasal dari usaha yang aktif.<br><b>Contoh tag lokasi:</b> di tab <b>Tempat</b>, pilih lokasi seperti nama pasar atau kawasan kuliner di kotamu, lalu lihat postingan yang di-tag di sana. Buka profil pemilik postingan yang tampak seperti usaha.<br><i>Ganti &ldquo;purwokerto&rdquo; dengan kotamu.</i></span></li>
-    <li><b>Buka profilnya dan cek tandanya</b> (lihat kolom di bawah).</li>
-    <li><b>Cari nomor WhatsApp-nya</b> (caranya ada di kartu di bawah). Kalau tidak ketemu, nanti kirim lewat DM Instagram.</li>
-    <li><b>Catat di spreadsheet atau Catatan HP</b> agar tidak dihubungi dua kali.</li>
-  </ol></div>
-  <div class="cols">
-    <div class="card"><h2>✅ Layak dihubungi</h2><ul class="ok-list">
-      <li>Posting dalam 1 bulan terakhir</li>
-      <li>Ada nomor WA di bio atau tulisan “order via WA”</li>
-      <li>Menu atau harga masih berupa foto</li>
-      <li>Komentar sering “harganya berapa?” atau “menunya apa aja?”</li>
-      <li>Belum ada menu digital atau katalog</li></ul></div>
-    <div class="card"><h2>⏭️ Lewati</h2><ul class="no-list">
-      <li>Akun yang sudah lama tidak aktif</li>
-      <li>Franchise atau brand besar</li>
-      <li>Yang sudah punya menu digital</li>
-      <li>Akun pribadi tanpa tanda usaha</li></ul></div>
-  </div>
-  <div class="card"><h2>Cara mencari nomor WhatsApp-nya</h2>
-  <p class="hint">Hanya pakai nomor yang <b>dicantumkan sendiri oleh usahanya</b>. Cek berurutan:</p>
-  <ol class="steps">
-    <li><b>Bio Instagram.</b> Banyak yang menulis “WA: 08xx”.</li>
-    <li><b>Tombol Kontak atau Hubungi</b> di akun bisnis.</li>
-    <li><b>Link di bio</b>, seperti Linktree atau tautan wa.me.</li>
-    <li><b>Highlight</b> bernama “Order”, “Cara Pesan”, atau “Kontak”.</li>
-    <li><b>Caption postingan</b>, terutama bagian pemesanan.</li>
-    <li><b>Google Maps.</b> Cari nama usahanya, nomor biasanya ada di profil tempat.</li>
-    <li><b>Facebook Page atau TikTok</b> milik usaha yang sama.</li>
-  </ol>
-  <p class="tip">⚠️ Jangan menebak nomor, jangan pakai alat pengambil nomor massal, dan jangan menghubungi nomor pribadi yang tidak dicantumkan sebagai nomor usaha. Kalau nomor tidak ketemu, kirim saja lewat DM Instagram.</p></div>
-  <div class="card"><div class="top"><div><h2>Template catatan target</h2><p class="hint">Tempel ke spreadsheet atau Catatan HP, lalu isi tiap baris.</p></div><button class="btn" onclick="copyMsg(this,'c1')">📋 Salin</button></div>
-  <div class="msg" id="c1">Nama usaha:
-Username IG:
-Niche:
-Nomor WA:
-Status: belum dihubungi / sudah dichat / follow-up / demo / closing / menolak
-Catatan:</div></div>
-</div></section>
-
-<section class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden><div class="w list">
-  <div class="card"><h2>Langkah menghubungi</h2>
-  <ol class="steps">
-    <li><b>Pemanasan 1 menit (opsional).</b> Follow, like beberapa postingan, atau beri komentar tulus.</li>
-    <li><b>Pilih skrip</b> yang sesuai niche dari tab <b>Skrip</b> (pembuka, follow-up, dan nilai tambah).</li>
-    <li><b>Personalisasi.</b> Isi <b>nama usaha</b> (dan nama pemiliknya kalau tahu) di kolom isian pada tab <b>Skrip</b>, lalu tambahkan satu kalimat spesifik, misalnya soal menu andalan mereka. Jangan kirim teks yang persis sama ke semua orang.</li>
-    <li><b>Kirim lewat WA</b> kalau nomornya ada, kalau tidak lewat <b>DM Instagram</b>.</li>
-    <li><b>Belum dibalas?</b> Follow-up setelah 2–3 hari memakai skrip bagian <b>Follow-up</b> di tab <b>Skrip</b>. Maksimal 2 kali.</li>
-    <li><b>Ada keberatan?</b> Buka tab <b>Keberatan</b> dan salin jawaban yang cocok.</li>
-    <li><b>Tertarik?</b> Kirim contoh simulasi, lalu lanjut alur closing: minta nama usaha, daftar harga, dan foto produk.</li>
-    <li><b>Menolak?</b> Balas sopan (“siap Kak, terima kasih ya”), catat statusnya, dan jangan dihubungi lagi.</li>
-  </ol></div>
-
-  <div class="card"><h2>Aturan supaya akun aman</h2>
-  <ul class="ok-list">
-    <li>Target wajar: <b>10–20 akun per hari</b> dengan jeda antar pesan. Kirim massal dalam waktu singkat bisa membuat akun dibatasi.</li>
-    <li>Jangan kirim berulang ke yang sudah menolak.</li>
-    <li>Gunakan bahasa sopan dan jelaskan alasan menghubungi.</li>
-    <li>Jangan menjanjikan hasil yang tidak ada di materi resmi.</li></ul></div>
-
-  <div class="card"><h2>Contoh rutinitas harian (±1 jam)</h2>
-  <div class="tbl"><table>
-    <tr><th>Waktu</th><th>Kegiatan</th></tr>
-    <tr><td>20 menit</td><td>Cari 10–15 akun baru dan catat</td></tr>
-    <tr><td>25 menit</td><td>Kirim pesan pertama ke 10 akun</td></tr>
-    <tr><td>15 menit</td><td>Follow-up dan balas yang sudah merespons</td></tr>
-  </table></div></div>
-</div></section>
-<section class="panel" id="p4" role="tabpanel" aria-labelledby="t4" hidden><div class="w list">
-  <div class="card fillcard"><h2>Isi dulu, kalimat di bawah otomatis berubah</h2>
-  <p class="hint">Semua skrip di tab ini ikut menyesuaikan. Belum tahu nama pemiliknya? Kosongkan saja, sapaannya jadi &ldquo;Halo Kak&rdquo;.</p>
-  <div class="fgrid">
-    <label>Nama pemilik atau admin (opsional)<input class="f-sapa" type="text" placeholder="contoh: Rina" autocomplete="off"></label>
-    <label>Nama usaha<input class="f-usaha" type="text" placeholder="contoh: Kedai Es Teh Sinar" autocomplete="off"></label>
-    <label>Contoh menu atau produk andalan (opsional)<input class="f-menu" type="text" placeholder="contoh: es kopi susu" autocomplete="off"></label>
-  </div></div>
-  <div class="card"><h2>Rumus DM yang tidak terasa spam</h2>
-  <ol class="steps"><li><b>Apresiasi spesifik</b> pada menu atau usaha mereka.</li><li><b>Angkat masalah praktis</b>, seperti antre pesan, tanya harga lewat chat, atau cetak ulang menu.</li><li><b>Tawarkan QR Menu secara santai</b>, dengan pertanyaan, bukan paksaan.</li></ol></div>
-  <h3 class="sub">1. Pesan pertama</h3>
-  <div class="card"><div class="top"><div><span class="badge">Cafe • Coffee Shop • Kedai Kekinian</span><h2>Pembuka untuk cafe dan kedai</h2><p class="hint">Cocok saat usaha sering menerima tanya menu lewat WA.</p></div><button class="btn" onclick="copyMsg(this,'d1')">📋 Salin Teks</button></div>
-  <div class="msg" id="d1">Halo {sapa}, salfok sama menu di {usaha}—tampilan menunya bikin ngiler banget.
-
-Boleh tanya sedikit kak, kalau lagi ramai atau ada pembeli yang nanya menu lewat WA, biasanya suka repot kirim foto atau rekap pesanan satu per satu nggak?
-
-Aku lagi bantuin beberapa kedai pakai QR Menu digital yang bisa di-scan di meja dan langsung terhubung ke WA order, jadi nggak perlu cetak ulang menu kalau ada update harga/item. Tanpa DP juga kak, bayarnya setelah jadi. Kalau berkenan, boleh aku kirimin contoh tampilannya ya kak?</div></div>
-  <div class="card"><div class="top"><div><span class="badge">Warung Makan • Rumah Makan • Kuliner Harian</span><h2>Pembuka untuk warung dan rumah makan</h2><p class="hint">Cocok untuk usaha yang melayani makan di tempat dan antar lewat WA.</p></div><button class="btn" onclick="copyMsg(this,'d2')">📋 Salin Teks</button></div>
-  <div class="msg" id="d2">Halo {sapa}, salam kenal. Mampir lihat feed-nya, menunya kelihatan lengkap dan cocok buat makan siang/keluarga.
-
-Biasanya kalau pembeli datang atau pesan antar lewat WA, sering ada yang bingung pilih menu atau nanya harga satu per satu nggak kak?
-
-Aku ada layanan bikin QR Menu khusus warung/rumah makan—pembeli tinggal scan atau buka link, pilih menu, lalu pesanan otomatis masuk ke WA. Simpel dan praktis tanpa ribet cetak ulang, dan tanpa DP (bayar setelah jadi). Boleh aku share contoh demonya kak?</div></div>
-  <div class="card"><div class="top"><div><span class="badge">Booth Makanan • Jajanan • Street Food</span><h2>Pembuka untuk booth dan jajanan</h2><p class="hint">Cocok saat antrean panjang di jam ramai.</p></div><button class="btn" onclick="copyMsg(this,'d3')">📋 Salin Teks</button></div>
-  <div class="msg" id="d3">Halo {sapa}, keren nih konsep booth-nya, kelihatan gampang dikenali di feed.
-
-Kalau pas jam ramai atau antrean mulai panjang, biasanya pembeli suka lama nanya-nanya menu di depan booth nggak kak?
-
-Pakai QR Menu, calon pembeli bisa cek daftar menu dan harga duluan sambil antre atau lewat link bio/WA, jadi order-nya lebih cepat. Kalau mau lihat contohnya seperti apa, kabari saja ya kak—gratis lihat demonya dulu, dan tanpa DP (bayar setelah jadi).</div></div>
-  <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge">Bakulan COD • Kuliner Rumahan</span>
-          <h2>Pembuka untuk bakulan COD dan kuliner rumahan</h2>
-          <p class="hint">Pas untuk penjual seblak, dimsum, atau jajanan rumahan di grup WA/FB/IG.</p>
-        </div>
-        <button class="btn" onclick="copyMsg(this,'s3')">📋 Salin Teks</button>
-      </div>
-      <div class="msg" id="s3">Halo {sapa}, izin ngobrol bentar soal orderan COD/antar {usaha}!
-
-Biasanya kalau orderan COD masuk lewat chat, suka bolak-balik nanya menu, harga, sama alamat lengkap. Pakai *WarungKlik*, pembeli cukup klik link yang Kakak bagikan, pilih item, isi nama & alamat antar, terus pesanannya langsung tersusun rapi ke WA Kakak.
-
-Gak wajib punya warung fisik kok Kak, bakulan COD rumahan juga enak banget pakainya—satu link bisa di-share ke status WA, grup sekitar, atau bio medsos biar order makin luas. *Tanpa DP* & bayar setelah jadi, mulai *Rp 149 ribu* (atau *Rp 199 ribu* paket lengkap). Boleh saya kirimkan contoh simulasinya?</div>
+  <section id="produk">
+    <h2>1. Kenali produknya dulu</h2>
+    <p class="sub">Supaya percaya diri saat menjelaskan ke pemilik warung atau kedai.</p>
+    <div class="grid">
+      <a class="item" href="https://bisnisly.com/menu-qr.html" target="_blank" rel="noopener"><b>📄 Halaman produk</b><span>Penjelasan lengkap WarungKlik. Kirim link ini kalau calon klien ingin tahu lebih detail.</span><em>Buka halaman</em></a>
+      <a class="item" href="https://bisnisly.com/presentasi/seller" target="_blank" rel="noopener"><b>🖼️ Slide presentasi produk</b><span>Versi slide yang ringkas dan visual. Cocok untuk dipresentasikan langsung atau dibagikan.</span><em>Buka slide</em></a>
+      <a class="item" href="https://www.youtube.com/shorts/LaOf_auvl4g" target="_blank" rel="noopener"><b>🎬 Video untuk warung &amp; cafe makan di tempat</b><span>Video singkat untuk usaha yang pembelinya makan di tempat: scan QR, pilih menu, pesanan masuk ke WA.</span><em>Tonton di YouTube</em></a>
+      <a class="item" href="https://www.youtube.com/shorts/Q31kgX3uRV4" target="_blank" rel="noopener"><b>🛵 Video untuk usaha pesan antar</b><span>Video singkat untuk usaha yang melayani pesan antar: pembeli klik link, pilih menu, isi alamat, pesanan masuk ke WA.</span><em>Tonton di YouTube</em></a>
     </div>
-  <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge">Gaya Santai • Anak Muda / Seumuran</span>
-          <h2>Pembuka santai seperti teman nongkrong</h2>
-          <p class="hint">Cocok untuk DM IG atau WA personal ke kenalan/usaha anak muda.</p>
-        </div>
-        <button class="btn" onclick="copyMsg(this,'s4')">📋 Salin Teks</button>
-      </div>
-      <div class="msg" id="s4">{sapa}, salfok sama {usaha}—keren banget jualannya!
+  </section>
 
-Aku lagi bantu kenalin *WarungKlik*, semacam menu digital + keranjang order otomatis ke WA. Jadi pembeli gak perlu nanya _"Menu apa aja, Kak?"_ satu-satu, tinggal klik-klik di HP, total langsung keitung, dan orderannya masuk rapi ke WA.
-
-Enaknya sekali bayar, *tanpa potongan per transaksi*, dan *tanpa DP* (bayar setelah jadi), mulai *Rp 149 ribu* (ada juga paket *Rp 199 ribu* yang lebih lengkap + stiker QR). Coba cek simulasinya dulu yuk Kak, siapa tahu cocok buat bantu rekap orderan harian!</div>
+  <section id="untung">
+    <h2>2. Kenali untungmu sebagai mitra</h2>
+    <p class="sub">Biar jelas apa yang kamu dapat, dan bisa menjelaskannya ke teman yang tertarik ikut.</p>
+    <div class="grid">
+      <a class="item" href="https://bisnisly.com/marketer-2.html" target="_blank" rel="noopener"><b>💰 Keuntungan jadi mitra</b><span>Bagi hasil 50:50 tiap closing, tanpa modal dan tanpa stok. Ada juga simulasi penghasilan per bulan dan jawaban atas pertanyaan calon mitra.</span><em>Buka halaman</em></a>
+      <a class="item" href="https://bisnisly.com/presentasi/mitra" target="_blank" rel="noopener"><b>🖼️ Slide presentasi untuk mitra</b><span>Versi slide-nya, ringkas dan mudah dibagikan ke teman yang ingin jadi mitra.</span><em>Buka slide</em></a>
     </div>
-  <h3 class="sub">Alternatif: struktur chat gerilya untuk mitra referral</h3>
-  <div class="card"><p style="margin:0">Pola tiga langkah supaya tidak bingung dan hasilnya konsisten: <b>Observasi &rarr; Solusi ringan &rarr; Izin</b>. Kirim <b>satu langkah per pesan</b>, tunggu balasan, baru lanjut ke langkah berikutnya. Isi kolom &ldquo;Contoh menu&rdquo; di atas dengan menu andalan yang kamu lihat di IG mereka.</p></div>
-  <div class="card"><div class="top"><div><span class="badge">Langkah 1 • Observasi</span><h2>Observasi singkat dari hasil melihat IG</h2><p class="hint">Sebut satu detail nyata dari postingan mereka.</p></div><button class="btn" onclick="copyMsg(this,'g1')">📋 Salin Teks</button></div>
-  <div class="msg" id="g1">Halo {sapa}, tadi lihat IG-nya {usaha}, produk {menu} kelihatan menarik.</div></div>
-  <div class="card"><div class="top"><div><span class="badge">Langkah 2 • Solusi ringan</span><h2>Tawarkan solusi tanpa memaksa</h2><p class="hint">Bukan jualan harga, cukup tawarkan kemudahan.</p></div><button class="btn" onclick="copyMsg(this,'g2')">📋 Salin Teks</button></div>
-  <div class="msg" id="g2">Saya lihat di bio/menu belum pakai menu QR ya? Kebetulan ada teman yang biasa bikin menu QR ringan + langsung masuk order ke WA, jadi pelanggan nggak perlu tanya harga satu-satu.</div></div>
-  <div class="card"><div class="top"><div><span class="badge">Langkah 3 • Izin</span><h2>Tutup dengan izin</h2><p class="hint">Permintaan kecil yang mudah dijawab.</p></div><button class="btn" onclick="copyMsg(this,'g3')">📋 Salin Teks</button></div>
-  <div class="msg" id="g3">Kalau boleh, saya kirimkan contoh demonya sebentar?</div></div>
-  <div class="card"><p style="margin:0">Kalau calon klien bertanya lebih jauh, jawab jujur bahwa kamu mitra yang mendapat komisi dari layanan ini.</p></div>
-  <div class="card"><h2>💡 Tips kirim DM IG biar responsnya bagus</h2><ul class="ok-list">
-    <li><b>Jangan langsung kirim pitch panjang.</b> Kirim pembuka singkat dulu, jelaskan detail atau link demo setelah mereka membalas.</li>
-    <li><b>Sebutkan detail kecil dari postingan mereka</b>, misalnya menu andalan, kemasan, atau suasana tempatnya. Ini membedakan pesanmu dari DM massal.</li>
-    <li><b>Batasi jumlah DM per sesi.</b> Kirim bertahap, misalnya 10–15 DM lalu jeda, agar akun IG tetap aman.</li></ul></div>
-  <h3 class="sub">2. Follow-up</h3>
-  <div class="card"><p style="margin:0">Follow-up sebaiknya singkat, tidak menagih balasan, dan memberi pintu keluar yang santai. Kirim <b>2–3 hari</b> setelah pesan pertama, di luar jam sibuk operasional, misalnya <b>09.30–10.30</b> pagi atau <b>15.00–16.30</b> sore.</p></div>
-  <div class="card"><div class="top"><div><span class="badge">Follow-up • Cafe / Kedai</span><h2>Santai dan ringan</h2></div><button class="btn" onclick="copyMsg(this,'f1')">📋 Salin Teks</button></div>
-  <div class="msg" id="f1">Halo {sapa}, izin follow up chatku sebelumnya ya—kebetulan pasti lagi sibuk ngurus operasional kedai.
+  </section>
 
-Kalau memang belum butuh atau lagi fokus ke hal lain, santai aja kak. Tapi kalau suatu saat mau lihat contoh tampilan QR Menu buat perbandingan, kabari aja ya kak. Oh ya, tanpa DP kok, bayar setelah jadi. Sukses terus buat {usaha}!</div></div>
-  <div class="card"><div class="top"><div><span class="badge">Follow-up • Warung / Rumah Makan</span><h2>Praktis dan langsung ke manfaat</h2></div><button class="btn" onclick="copyMsg(this,'f2')">📋 Salin Teks</button></div>
-  <div class="msg" id="f2">Halo {sapa}, maaf mengganggu waktunya sebentar. Cuma mau menyambung pesan sebelumnya soal QR Menu untuk bantu pembeli cek daftar harga & pesan lewat WA biar lebih praktis.
-
-Tanpa DP ya kak, bayar setelah jadi. Jika berkenan lihat contoh jadinya seperti apa, balas "boleh" saja nanti aku kirimkan link demonya ya kak. Terima kasih!</div></div>
-  <div class="card"><div class="top"><div><span class="badge">Follow-up • Booth / Jajanan</span><h2>Singkat</h2></div><button class="btn" onclick="copyMsg(this,'f3')">📋 Salin Teks</button></div>
-  <div class="msg" id="f3">Halo {sapa}, izin up chatku kemarin ya kak. Barangkali tenggelam di antara chat orderan.
-
-Kalau masih penasaran soal contoh QR Menu buat bantu antrean di booth biar makin cepat, kabari aja ya—kalau belum butuh juga nggak apa-apa kok kak. Tanpa DP juga, bayar setelah jadi.</div></div>
-  <div class="card"><h2>Aturan main follow-up</h2><ul class="ok-list">
-    <li><b>Cukup 1–2 kali follow-up.</b> Kalau tetap belum ada respons, hentikan dan pindah ke prospek berikutnya.</li>
-    <li><b>Jangan pakai nada menyalahkan.</b> Hindari kalimat seperti “kok belum dibalas kak?” atau “ditunggu kabarnya segera”.</li>
-    <li><b>Pakai quick reply.</b> Minta prospek membalas satu kata, misalnya “boleh” atau “mau”, supaya mereka mudah merespons.</li></ul></div>
-  <h3 class="sub">3. Setelah dibalas</h3>
-  <div class="card"><p style="margin:0">Kalau pedagang sudah membalas, kirim contoh demo dulu. Jika mereka ragu (harga, takut ketipu, pembeli gaptek, dan sebagainya), buka tab <b>Keberatan</b> dan salin jawaban yang cocok. Kalau mereka tertarik tapi belum yakin manfaatnya, pakai skrip nilai tambah di bawah.</p></div>
-  <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge">Nilai Tambah • Setelah Dibalas</span>
-          <h2>Tonjolkan nilai tambah: promosi luas, nyaman, modern</h2>
-          <p class="hint">Dipakai untuk menunjukkan bahwa Menu QR bikin warung lebih mudah dijangkau, bikin pembeli betah balik lagi, dan tampil selangkah di depan.</p>
-        </div>
-        <button class="btn" onclick="copyMsg(this,'s7')">📋 Salin Teks</button>
-      </div>
-      <div class="msg" id="s7">Halo {sapa}, izin share info buat {usaha} ya!
-
-Selain bikin rekap order sat-set, *Menu QR &amp; Order WA* ini bikin warung selangkah di depan:
-1. Link menunya gampang di-share ke status WA, grup sekitar, atau bio medsos, jadi order COD/antar makin luas.
-2. Pembeli bisa lihat foto menu jelas, pilih varian/level sendiri, dan cek total otomatis tanpa nunggu lama—lebih nyaman dan bikin pembeli makin mudah balik lagi.
-3. Tampilannya juga lebih rapi dan modern dibanding kirim foto menu lewat chat.
-
-*Tanpa DP* (bayar setelah jadi), sekali bayar mulai *Rp 149 ribu* (atau *Rp 199 ribu* paket lengkap + stiker QR), 0% potongan. Mau coba lihat contoh demonya dulu Kak?</div>
+  <section id="chat">
+    <h2>3. Cari dan hubungi calon klien</h2>
+    <p class="sub">Ada dua cara: online dan offline. Pilih yang paling cocok untukmu, atau jalankan keduanya.</p>
+    <h3 class="sec-h">Cara online: lewat Instagram dan WhatsApp</h3>
+    <div class="grid">
+      <a class="item wide" href="https://www.youtube.com/shorts/E4dvJ2-zk9o" target="_blank" rel="noopener"><b>▶️ Video 1: Cari target dan nomor WhatsApp di Instagram</b><span>Sekitar 7 menit. Setelah menonton, kamu bisa mengumpulkan 5 calon pedagang lengkap dengan nomor WhatsApp-nya. Materinya sama dengan tab Kata Kunci dan tab Cari Target &amp; Nomor di bank skrip.</span><em>Tonton di YouTube</em></a>
+      <a class="item wide" href="https://www.youtube.com/watch?v=wpNPVVo9wjc" target="_blank" rel="noopener"><b>▶️ Video 2: Mengirim pesan pertama dan follow-up</b><span>Sekitar 7 menit. Kamu belajar mengirim pesan pertama yang tidak terasa spam, lalu follow-up dengan sopan. Materinya sama dengan tab Hubungi dan tab Skrip.</span><em>Tonton di YouTube</em></a>
+      <a class="item wide" href="https://www.youtube.com/shorts/0AWcCWJMEBo" target="_blank" rel="noopener"><b>▶️ Video 3: Menghadapi keberatan sampai closing</b><span>Sekitar 8 menit. Kamu tahu cara menjawab lima keberatan paling umum dan memahami alur dari deal sampai selesai. Materinya sama dengan tab Keberatan dan tab Alur Kerja.</span><em>Tonton di YouTube</em></a>
+      <a class="item wide" href="https://bisnisly.com/panduan-lengkap-warungklik" target="_blank" rel="noopener"><b>💬 Bank skrip chat WhatsApp</b><span>Isinya: cara mencari calon klien, pesan pertama, follow-up, jawaban kalau pemilik warung ragu, dan alur kerja sampai closing. Tinggal salin lalu kirim.</span><em>Buka panduan</em></a>
     </div>
-</div></section>
+    <h3 class="sec-h">Cara offline: bertemu langsung</h3>
+    <div class="grid">
+      <a class="item wide" href="https://www.youtube.com/shorts/Q7ulMf_JBh4" target="_blank" rel="noopener"><b>🚶 Video pemasaran offline</b><span>Video singkat tentang cara memasarkan WarungKlik secara langsung, bertemu pemilik usaha di sekitarmu.</span><em>Tonton di YouTube</em></a>
+    </div>
+    <h3 class="sec-h">Untuk dua-duanya</h3>
+    <div class="grid">
+      <a class="item wide" href="https://bisnisly.com/catatan-mitra.xlsx" target="_blank" rel="noopener"><b>📒 Buku catatan prospek (Excel)</b><span>File kosong untuk mencatat siapa saja yang sudah dihubungi dan kapan harus di-follow-up. Unduh, lalu isi tiap hari.</span><em>Unduh file</em></a>
+    </div>
+  </section>
 
-<section class="panel" id="p5" role="tabpanel" aria-labelledby="t5" hidden>
-  <div class="hero"><div class="w">
-    <h1>9 Keberatan Pemilik Warung &amp; Cara Menjawabnya</h1>
-    <p>Pilih keberatan yang sedang dihadapi, salin jawabannya, lalu kirim. Nada jawaban tetap ramah dan tidak memaksa.</p>
-  </div></div>
-  <div class="w list">
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 1 • Keberatan soal harga / belum butuh</span>
-          <h2>“Harganya mahal, saya belum butuh.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j1')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j1">Kak, wajar kalau dihitung dulu. Bayarnya cuma sekali, mulai *Rp 149 ribu*, tanpa biaya bulanan dan *0% potongan* per pesanan. Jadi tidak ada biaya yang jalan terus tiap bulan.
+  <section id="medsos">
+    <h2>4. Promosi di media sosial</h2>
+    <p class="sub">Teks siap pakai supaya calon klien datang sendiri, tanpa kamu harus chat satu-satu.</p>
+    <div class="grid">
+      <a class="item wide" href="https://bisnisly.com/bank-copywriting-2.html" target="_blank" rel="noopener"><b>✍️ Bank teks posting (siap copas)</b><span>Tulisan jadi untuk Facebook, FB Marketplace, dan Instagram. Sebelum posting, ganti bagian [Nomor WA] dan [Link Web] dengan milikmu.</span><em>Buka bank teks</em></a>
+    </div>
+  </section>
 
-Dan karena *tanpa DP*, Kakak bisa lihat dulu hasil menunya sampai jadi. Kalau belum cocok, Kakak tidak rugi apa-apa. Boleh saya kirim contoh simulasinya dulu?</div>
-      <p class="tip">💡 Arahkan ke “tanpa biaya bulanan” dan “bayar setelah jadi”, jangan langsung menurunkan harga.</p>
+  <section id="bantuan">
+    <h2>5. Bantuan khusus mitra</h2>
+    <p class="sub">Layanan gratis yang hanya bisa dipakai oleh mitra.</p>
+    <div class="grid">
+      <a class="item wide" href="https://docs.google.com/forms/d/e/1FAIpQLScbOkFZhBVpIIGj-En3t3wVEOrdJMqzQfz69adbtPMJAEmE5Q/viewform?usp=publish-editor" target="_blank" rel="noopener"><b>🎁 Minta dibuatkan landing page gratis untukmu</b><span>Mau punya halaman sendiri sebagai mitra? Isi formulirnya, nanti kami buatkan landing page tanpa biaya.</span><em>Isi formulir</em></a>
     </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 2 • Ragu transfer duluan</span>
-          <h2>“Takut ketipu, transfer duluan itu risiko.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j2')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j2">Sangat wajar, Kak. Makanya di *WarungKlik* sistemnya *tanpa DP*. Kakak kirim daftar menu dan harga, kami bikinkan sampai jadi, Kakak cek langsung di HP. Kalau sudah beres dan cocok, baru bayar (*Rp 149 ribu* atau *Rp 199 ribu*, sekali bayar).
+  </section>
 
-Jadi Kakak tidak perlu bayar apa pun di depan. Boleh saya kirim contoh tampilannya dulu?</div>
-      <p class="tip">💡 Tekankan “tanpa DP”: pedagang bisa cek hasilnya dulu sebelum membayar.</p>
+  <section id="komunitas" class="mini">
+    <h2>Grup dan saluran WhatsApp mitra</h2>
+    <div class="grid">
+      <a class="item" href="https://chat.whatsapp.com/DvRifZRS0IO6qF2XJjlnur" target="_blank" rel="noopener"><b>👥 Grup WhatsApp</b><span>Tempat bertanya dan berbagi pengalaman dengan mitra lain.</span><em>Gabung grup</em></a>
+      <a class="item" href="https://whatsapp.com/channel/0029VbEidbX1NCrPVr64vr1O" target="_blank" rel="noopener"><b>📢 Saluran WhatsApp (Channel)</b><span>Fitur WhatsApp untuk menerima pengumuman dari tim. Satu arah: kamu hanya membaca, tidak ada obrolan, dan nomormu tidak terlihat orang lain. Setelah mengikuti, salurannya ada di tab Pembaruan.</span><em>Ikuti saluran</em></a>
     </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 3 • Khawatir pembeli gaptek</span>
-          <h2>“Pembeli saya gaptek, nanti malah bingung.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j3')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j3">Tenang, Kak. Pembeli tidak perlu instal aplikasi atau daftar akun. Cukup scan QR atau klik link, pilih menu, lalu pesanan masuk ke WhatsApp Kakak. Alurnya mirip chat biasa, jadi lebih ringkas daripada tanya menu satu per satu.
-
-Kalau ada pembeli yang lebih nyaman chat, Kakak tetap bisa melayani lewat WA seperti biasa.</div>
-      <p class="tip">💡 Tekankan bahwa cara lama tetap bisa jalan berdampingan.</p>
-    </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 4 • Sudah ada aplikasi pesan-antar</span>
-          <h2>“Saya sudah pakai GoFood / GrabFood / ShopeeFood.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j4')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j4">Bagus, Kak, itu tetap bisa jalan. *WarungKlik* bukan pengganti, tapi tambahan untuk pembeli langganan dan orderan langsung lewat WA atau QR di tempat. Di sini *0% potongan komisi*, jadi hasil penjualan tidak dipotong per transaksi.
-
-Linknya juga bisa dibagikan ke status WA, grup sekitar, dan bio medsos. Boleh saya kirim contoh demonya?</div>
-      <p class="tip">💡 Jangan menjelekkan aplikasi lain. Posisikan sebagai pelengkap.</p>
-    </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 5 • Merasa cara lama sudah cukup</span>
-          <h2>“Order lewat WA biasa saja sudah cukup.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j5')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j5">Betul, Kak, WA memang sudah jalan. Bedanya, dengan *WarungKlik* pembeli melihat menu, memilih varian atau level sendiri, dan totalannya otomatis. Pesanan yang masuk ke WA Kakak sudah tersusun rapi, jadi tidak perlu bolak-balik tanya menu, harga, dan alamat.
-
-Tampilannya juga lebih rapi dan modern dibanding kirim foto menu lewat chat. Mau lihat contohnya dulu, Kak?</div>
-      <p class="tip">💡 Cocok untuk warung yang sering kewalahan membalas chat di jam ramai.</p>
-    </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 6 • Menu sering ganti / habis</span>
-          <h2>“Menu dan harga saya sering berubah.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j6')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j6">Justru itu salah satu keunggulannya, Kak. Kalau ada varian habis atau harga geser, menunya tinggal diperbarui, tidak perlu cetak ulang QR dari awal. Pembeli selalu melihat menu yang terbaru.</div>
-      <p class="tip">💡 Cocok untuk kedai minuman dan jajanan yang sering ganti varian.</p>
-    </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 7 • Usaha rumahan / COD</span>
-          <h2>“Saya cuma jualan kecil-kecilan, tidak punya warung.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j7')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j7">Tidak masalah, Kak. Justru bakulan COD rumahan sangat cocok. Satu link bisa dibagikan ke status WA, grup sekitar, atau bio medsos. Pembeli pilih item, isi nama dan alamat antar, lalu pesanan masuk rapi ke WA Kakak.
-
-Mulai *Rp 149 ribu* sekali bayar dan *tanpa DP*. Boleh saya kirim contoh simulasinya?</div>
-      <p class="tip">💡 Tidak perlu punya warung fisik, cukup nomor WA aktif.</p>
-    </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 8 • Bingung memilih paket</span>
-          <h2>“Bedanya paket 149 ribu dan 199 ribu apa?”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j8')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j8">Dua-duanya sekali bayar. Paket *Rp 149 ribu* untuk menu digital dan order ke WA. Paket *Rp 199 ribu* sudah termasuk desain stiker QR dan fitur yang lebih lengkap.
-
-Kalau Kakak mau pembeli scan langsung di tempat, paket *Rp 199 ribu* biasanya lebih pas. Kalau cukup bagikan link, yang *Rp 149 ribu* sudah cukup. Kakak lebih sering terima order dari mana?</div>
-      <p class="tip">💡 Tanyakan kebiasaan order dulu, baru sarankan paket.</p>
-    </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge badge-obj">Keberatan 9 • Menunda keputusan</span>
-          <h2>“Nanti dulu ya, saya pikir-pikir.”</h2>
-          <p class="hint">Jawaban siap salin, ganti kata dalam tanda kurung siku jika ada.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'j9')">📋 Salin Jawaban</button>
-      </div>
-      <p class="ans-label">Jawaban pemasar:</p>
-      <div class="msg" id="j9">Siap, Kak, santai saja. Supaya Kakak punya bahan pertimbangan, boleh saya kirim 1 link demo singkat? Bisa dicek kapan saja pas senggang. Karena *tanpa DP*, tidak ada tekanan untuk bayar sebelum Kakak lihat hasilnya.</div>
-      <p class="tip">💡 Kirim demo, lalu follow-up dengan skrip nomor 5 setelah 1–2 hari.</p>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p6" role="tabpanel" aria-labelledby="t6" hidden>
-  <div class="hero"><div class="w">
-    <h1>Alur Kerja Mitra: Dari Calon Klien sampai Closing</h1>
-    <p>Tujuh langkah sederhana. Kalau ada mitra yang masih bingung, kirim saja pesan di bagian bawah.</p>
-  </div></div>
-  <div class="w list">
-    <div class="card">
-      <h2>Langkah-langkahnya</h2>
-      <ol class="steps">
-        <li><b>Tawarkan</b> ke calon klien memakai skrip di tab Skrip. Tegaskan bahwa <i>tanpa DP</i>, bayar setelah jadi.</li>
-        <li><b>Minta 3 data</b> dari klien yang setuju: nama usaha, daftar harga, dan foto produk.</li>
-        <li><b>Kirim data itu ke kami</b>, sebutkan juga paket yang dipilih klien.</li>
-        <li><b>Kami kerjakan.</b> Setelah selesai, mitra menerima link warung dan gambar QR Menu siap cetak.</li>
-        <li><b>Teruskan ke klien untuk dicek.</b> Kalau ada yang kurang, kabari kami untuk diperbaiki.</li>
-        <li><b>Klien membayar</b> ke QRIS WarungKlik setelah merasa cocok. Kami kirimkan QRIS-nya ke mitra untuk diteruskan ke klien.</li>
-        <li><b>Kami transfer 50%</b> dari harga paket ke mitra setelah pembayaran diterima, lalu mengirim bukti transfernya.</li>
-      </ol>
-      <p class="tip">💡 Pesanan masuk ke WA klien, jadi pastikan nomor WA tujuan pesanan sudah ada di chat dengan klien. Halaman yang dibuat tanpa atribut TeraWeb, jadi klien mengenalnya sebagai layanan dari mitra.</p>
-    </div>
-    <div class="card">
-      <div class="top">
-        <div>
-          <span class="badge">Jawaban untuk mitra yang bingung</span>
-          <h2>Cara Daftarkan Klien WarungKlik</h2>
-          <p class="hint">Siap kirim ke mitra lewat WA.</p>
-        </div>
-        <button class="btn-copy" onclick="copyText(this, 'a1')">📋 Salin Teks</button>
-      </div>
-      <div class="msg" id="a1">Mudah sekali, Kak. Alurnya begini:
-
-1. Tawarkan ke calon klien. Ingatkan bahwa *tanpa DP*, bayar setelah jadi.
-2. Kalau klien setuju, minta dari klien hanya 3 hal:
-   • Nama usaha
-   • Daftar harga
-   • Foto produk
-3. Kirimkan data itu ke kami, beserta paket yang dipilih klien.
-4. Kami kerjakan. Setelah selesai, Kakak menerima link warung dan gambar QR Menu siap cetak.
-5. Teruskan ke klien untuk dicek. Kalau ada yang kurang, kabari kami untuk diperbaiki.
-6. Kalau klien sudah cocok, kabari kami. Kami kirimkan QRIS WarungKlik untuk diteruskan ke klien, lalu klien membayar lewat QRIS itu.
-7. Setelah pembayaran kami terima, kami transfer 50% dari harga paket ke Kakak, lalu kami kirim bukti transfernya.
-
-Halaman yang dibuat bersih tanpa atribut TeraWeb, jadi klien mengenalnya sebagai layanan dari Kakak. Kalau masih ada yang bingung, tanya saja ya, Kak 😊</div>
-    </div>
-  </div>
-</section>
+  </section>
 </main>
 
-<script>
-function showTab(n){
-  for(var i=1;i<=6;i++){
-    document.getElementById("p"+i).hidden=(i!==n);
-    document.getElementById("t"+i).setAttribute("aria-selected",i===n?"true":"false");
-  }
-  window.scrollTo(0,0);
-}
-function doCopy(btn,t){
-  function done(){var o=btn.innerHTML;btn.classList.add("ok");btn.innerHTML="✓ Tersalin!";setTimeout(function(){btn.classList.remove("ok");btn.innerHTML=o},2000)}
-  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
-  else{var a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;left:-9999px";document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done()}
-}
-function copyMsg(btn,id){doCopy(btn,document.getElementById(id).innerText)}
-function copyText(btn,id){copyMsg(btn,id)}
-function copyChips(btn,id){
-  var s=document.getElementById(id).querySelectorAll("span"),a=[];
-  for(var i=0;i<s.length;i++)a.push(s[i].innerText);
-  doCopy(btn,a.join("\n"));
-}
-
-document.querySelectorAll(".chips span").forEach(function(c){
-  c.tabIndex=0;c.setAttribute("role","button");
-  function go(){
-    var o=c.textContent;
-    function done(){c.textContent="✓ "+o;setTimeout(function(){c.textContent=o},1200)}
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(o).then(done)}
-    else{var a=document.createElement("textarea");a.value=o;a.style.cssText="position:fixed;left:-9999px";document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done()}
-  }
-  c.addEventListener("click",go);
-  c.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
-});
-
-(function(){
-  var S={sapa:"",usaha:"",menu:""},HON=/^(kak|kakak|bang|mas|mbak|mba|bu|ibu|pak|bapak|om|tante|teh|kang|cik)\s/i;
-  function sapaText(){
-    var n=S.sapa.trim().replace(/\s+/g," ");
-    if(!n)return "";
-    if(HON.test(n+" "))return n.charAt(0).toUpperCase()+n.slice(1);
-    return "Kak "+n;
-  }
-  function mk(cls,txt){var m=document.createElement("mark");m.className=cls;m.textContent=txt;return m}
-  function render(el){
-    var parts=el.getAttribute("data-tpl").split(/(\{sapa\}|\{usaha\}|\{menu\})/);
-    el.textContent="";
-    parts.forEach(function(p){
-      if(p==="{sapa}"){var s=sapaText();el.appendChild(s?mk("fl",s):document.createTextNode("Kak"))}
-      else if(p==="{usaha}"){var u=S.usaha.trim();el.appendChild(u?mk("fl",u):mk("ph","[nama usaha]"))}
-      else if(p==="{menu}"){var mn=S.menu.trim();el.appendChild(mn?mk("fl",mn):mk("ph","[contoh menu]"))}
-      else if(p)el.appendChild(document.createTextNode(p));
-    });
-  }
-  var msgs=[].filter.call(document.querySelectorAll(".msg"),function(e){return /\{(sapa|usaha|menu)\}/.test(e.textContent)});
-  msgs.forEach(function(e){e.setAttribute("data-tpl",e.textContent)});
-  function renderAll(){msgs.forEach(render)}
-  function bind(sel,key){
-    var els=document.querySelectorAll(sel);
-    [].forEach.call(els,function(i){
-      i.addEventListener("input",function(){
-        S[key]=i.value;
-        [].forEach.call(els,function(o){if(o!==i)o.value=i.value});
-        renderAll();
-      });
-    });
-  }
-  bind(".f-sapa","sapa");bind(".f-usaha","usaha");bind(".f-menu","menu");
-  renderAll();
-})();
-</script>
+<footer><div class="w">Ada yang masih bingung? Tanyakan di <a href="https://chat.whatsapp.com/DvRifZRS0IO6qF2XJjlnur" target="_blank" rel="noopener" style="color:var(--p);font-weight:700">grup WhatsApp mitra</a>.</div></footer>
 </body>
 </html>
